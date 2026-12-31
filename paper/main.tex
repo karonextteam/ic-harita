@@ -3,19 +3,29 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=2.4cm]{geometry}
+\usepackage[margin=2.2cm]{geometry}
 \usepackage{microtype}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{amsmath,amssymb}
-\usepackage{xcolor}
+\usepackage[table]{xcolor}
 \usepackage{caption}
 \usepackage{enumitem}
 \usepackage{listings}
 \usepackage{fancyhdr}
-\usepackage[hidelinks]{hyperref}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{hyperref}
 
+% ---------- renkler ----------
+\definecolor{ana}{HTML}{1F4E79}
+\definecolor{anaacik}{HTML}{EAF1F8}
+\definecolor{vurgu}{HTML}{C0392B}
+\definecolor{yesil}{HTML}{1E8449}
+\hypersetup{colorlinks=true, linkcolor=ana, citecolor=yesil, urlcolor=vurgu}
+
+% ---------- Turkce adlar ----------
 \renewcommand{\figurename}{Şekil}
 \renewcommand{\tablename}{Tablo}
 \renewcommand{\refname}{Kaynaklar}
@@ -24,26 +34,49 @@
 \renewcommand{\appendixname}{Ek}
 \renewcommand{\lstlistingname}{Kod}
 
+% ---------- renkli baslik bicimleri ----------
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{ana}}{\thesection}{0.7em}{}
+  [\vspace{1pt}{\color{ana!35}\titlerule[1pt]}]
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{ana!85!black}}{\thesubsection}{0.6em}{}
+
+% ---------- renkli kutular ----------
+\newtcolorbox{bulgu}[1]{enhanced,breakable,colback=anaacik,colframe=ana,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=ana,title={#1}}
+\newtcolorbox{uyari}[1]{enhanced,breakable,colback=vurgu!4,colframe=vurgu,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=vurgu,title={#1}}
+\newtcolorbox{oneri}[1]{enhanced,breakable,colback=yesil!5,colframe=yesil,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=yesil,title={#1}}
+
+% ---------- ustbilgi ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ana}İç Harita --- Türkçe Dil Modelinde Seyrek Özellik Atlası}
+\fancyhead[R]{\small\color{ana}YZM423}
+\fancyfoot[C]{\small\color{ana}\thepage}
+
 \captionsetup{font=small,labelfont=bf}
 \setlist[itemize]{leftmargin=*}
-
 \lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,numbers=left,
   numberstyle=\tiny,columns=fullflexible,keepspaces=true,showstringspaces=false}
 
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small İç Harita: Türkçe Dil Modelinde Seyrek Özellik Atlası}
-\fancyhead[R]{\small YZM423}
-\fancyfoot[C]{\thepage}
-
-\title{\textbf{İç Harita: Seyrek Otomatik Kodlayıcılar ile Türkçe Bir Dil Modelinin\
-İçindeki Morfolojik Özelliklerin Keşfi ve Nedensel Doğrulanması}}
-\author{Rabia Sıla Karaca \\ \small Öğrenci No: 230212028 \\
-  \small Ostim Teknik Üniversitesi \\ \small \texttt{230212028@ostimteknik.edu.tr}}
-\date{Aralık 2026 \quad \small YZM423 --- Büyük Dil Modelleri}
-
+\title{İç Harita}
+\author{Rabia Sıla Karaca}
+\date{Aralık 2026}
 \begin{document}
-\maketitle
+\begin{tcolorbox}[enhanced,colback=ana,colframe=ana!80!black,coltext=white,arc=2mm,boxrule=0pt,left=6mm,right=6mm,top=5mm,bottom=5mm]
+\centering
+{\small YZM423 --- Büyük Dil Modelleri}\\[3mm]
+{\Huge\bfseries İç Harita}\\[3mm]
+{\large Seyrek Otomatik Kodlayıcılar ile Türkçe Bir Dil Modelinin İçindeki Morfolojik Özelliklerin Keşfi ve Nedensel Doğrulanması}\\[5mm]
+{\normalsize Rabia Sıla Karaca \quad$\cdot$\quad 230212028}\\[1mm]
+{\small Ostim Teknik Üniversitesi \quad$\cdot$\quad \texttt{230212028@ostimteknik.edu.tr}}\\[1mm]
+{\small Aralık 2026}
+\end{tcolorbox}
 
 \begin{abstract}
 Bu çalışmada Türkçe bir dil modelinin (DistilBERT-TR) iç aktivasyonları seyrek otomatik
@@ -119,7 +152,7 @@ yapılan taramaları özetler. SAE ve Türkçe birlikte ele alınmamıştır; ç
 \small
 \begin{tabular}{lrl}
 \toprule
-Sorgu & Sonuç & Yorum \\
+\rowcolor{ana!14} Sorgu & Sonuç & Yorum \\
 \midrule
 \texttt{sparse autoencoder} + Turkish & 0 & Tamamen boş \\
 \texttt{interpretability} + Turkish & 32 & 1994--97 dilbilim; LLM yorumlanabilirliği yok \\
@@ -155,7 +188,7 @@ biçimlerle). Böylece 7.758 tekil cümle ve etiketli bir olgu dağılımı elde
 \small
 \begin{tabular}{llr}
 \toprule
-Olgu & Örnek cümle & Cümle sayısı \\
+\rowcolor{ana!14} Olgu & Örnek cümle & Cümle sayısı \\
 \midrule
 Belirtme (accusative) & Ali kitabı aldı. & 1800 \\
 Olumsuzluk (negation) & Ali kitabı almadı. & 1800 \\
@@ -250,7 +283,17 @@ Aktivasyonlar 5. indeksten (son katmandan bir önceki) alınmıştır; ikinci bi
 \paragraph{Sonda kümeleri.} Her olgudan 12 cümle (8$\times$12 = 96 cümle), sabit tohumla
 ($\mathrm{seed}=0$) seçilmiştir. Değerlendirme tek tohumludur; istatistiksel belirsizlik
 için çoklu tohum ve güven aralığı hesapları gelecek çalışmaya bırakılmıştır.
+
 \section{Bulgular}
+\begin{bulgu}{Üç maddede sonuçlar}
+\begin{itemize}[nosep]
+  \item 54.005 token aktivasyonu; 512 sözlüklü TopK-SAE varyansın \textbf{\%96,3}'ünü açıklıyor.
+  \item En sık kullanılan 15 özellikten 9'u ünlü uyumu, 1'i belirtme hâli eki etiketiyle; \texttt{f0355} yalnızca \emph{mı} token'ında aktif.
+  \item Ablasyonda \texttt{f0417} en çok belirtme hâli kümesini bozuyor (özgüllük 0,97); ancak 6 özellikte etiket sızıntısı var (bkz. Bölüm~6).
+\end{itemize}
+\end{uyari}
+\end{bulgu}
+
 \subsection{SAE eğitimi ve hiperparametre duyarlılığı}
 Aynı 54.005 aktivasyon üzerinde iki konfigürasyon karşılaştırılmıştır (Tablo~\ref{tab:sae}).
 Sözlüğü 2048'den 512'ye indirmek ölü özellik oranını \%77,6'dan \%62,7'ye düşürmüş, ancak
@@ -264,7 +307,7 @@ açıklanan varyansı 0,972'den 0,963'e geriletmiştir: sözlük büyüklüğü 
 \small
 \begin{tabular}{lrr}
 \toprule
-Metrik & Koşu A & Koşu B (raporlanan) \\
+\rowcolor{ana!14} Metrik & Koşu A & Koşu B (raporlanan) \\
 \midrule
 Sözlük boyutu $D$ & 2048 & 512 \\
 $k$ (token başına aktif özellik) & 24 & 16 \\
@@ -292,7 +335,7 @@ belirtme ekini taşıyan farklı adları (\textit{köpeği, kuşu, çiçeği}) a
 \small
 \begin{tabular}{lll}
 \toprule
-Özellik & Kullanım / Etiket & Tetikleyici token'lar \\
+\rowcolor{ana!14} Özellik & Kullanım / Etiket & Tetikleyici token'lar \\
 \midrule
 \texttt{f0209} & 0,856 unlu-uyumu:on & gördü, gördü, gördü \\
 \texttt{f0015} & 0,856 unlu-uyumu:art & okudu, okudu, okudu \\
@@ -326,7 +369,7 @@ yani özelliğin o olgu için gerekli olduğunu gösterir.}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{llllrrrrrrrrr}
 \toprule
-Özellik & Atlas & Olgu & Nedensel & Özg. & acc & dat & loc & abl & plu & pos & que & neg \\
+\rowcolor{ana!14} Özellik & Atlas & Olgu & Nedensel & Özg. & acc & dat & loc & abl & plu & pos & que & neg \\
 \midrule
 \texttt{f0209} & uu:on & acc & possessive & 0,90 & 1,78 & 1,01 & 1,66 & 0,45 & 0,50 & 1,94 & 0,11 & 0,86 \\
 \texttt{f0015} & uu:art & plu & negation & 1,61 & 0,87 & 0,81 & 0,75 & 1,07 & 0,29 & 1,09 & 0,66 & 2,64 \\
@@ -348,17 +391,19 @@ yani özelliğin o olgu için gerekli olduğunu gösterir.}
 \end{tabular}}
 \end{table}
 
-\paragraph{Örnek vaka: \texttt{f0417}.} Bu özellik \textit{köpeği}, \textit{kuşu},
+\begin{bulgu}{Örnek vaka: \texttt{f0417}} Bu özellik \textit{köpeği}, \textit{kuşu},
 \textit{çiçeği} gibi belirtme hâli ekini taşıyan sözcüklerde tetiklenir. Ablasyon
 uygulandığında kayıp en çok belirtme hâli kümesinde artar ($\Delta=1{,}27$; özgüllük 0,97),
 ikinci en yüksek artış 0,38 ile bulunma kümesindedir. Bu, özelliğin ilgili morfolojik işlem
 için \emph{gerekli} olduğuna dair nedensel kanıttır.
+\end{bulgu}
 
 \paragraph{Yönlendirme.} $\alpha=4.0$ ile yapılan yönlendirme sonuçları iki yönlüdür.
 \texttt{f0015} için olumsuzluk kümesinde $\Delta=-1{,}36$ (kayıp azalır), \texttt{f0312} için
 $\Delta=+1{,}76$ (kayıp artar), diğer özelliklerde etkiler küçük ve kararsızdır. Bu dağılım, yönlendirmenin tüm pozisyonlara sabit bir yön eklemek gibi kaba bir
 müdahale olmasından kaynaklanır; hedef token'a özgü, katman ve norm duyarlı yönlendirme
 gereklidir.
+
 \subsection{Özellik makbuzu}
 Atlas ve SAE birlikte, bir cümlenin işlenmesi sırasında hangi özelliklerin aktif olduğunu
 raporlayan bir arayüz (\emph{ozellik makbuzu}) sunar (Kod~\ref{lst:receipt}).
@@ -390,65 +435,74 @@ ancak etiket sızıntısı ölçüme gölge düşürmektedir).
 \footnotesize
 \begin{tabular}{p{1.5cm} p{3.2cm} p{3.4cm} p{5.2cm}}
 \toprule
-Soru & Ölçüm & Sonuç & Değerlendirme \\
+\rowcolor{ana!14} Soru & Ölçüm & Sonuç & Değerlendirme \\
 \midrule
-RQ1 Ne var? & 512 özellik; ilk 15'i incelendi & 9 ünlü uyumu, 1 ek, 1 sözcüksel, 4 nötr & Kısmen olumlu: 10/15 morfolojik içerik; ölü oran yüksek \\
-RQ2 Nerede? & Tek katman ($l=5$) & Katman karşılaştırması yapılmadı & Yetersiz: soru bu koşuda yanıtlanmadı \\
-RQ3 Nedensel mi? & 16 özellik $\times$ 8 olgu ablasyon/steering & 3 acc, 6 neg, 2 dat, 2 abl, 2 plu, 1 pos & Kısmen olumlu: \texttt{f0417} net; etiket sızıntısı var \\
+\cellcolor{ana!10} RQ1 Ne var? & 512 özellik; ilk 15'i incelendi & 9 ünlü uyumu, 1 ek, 1 sözcüksel, 4 nötr & Kısmen olumlu: 10/15 morfolojik içerik; ölü oran yüksek \\
+\cellcolor{ana!10} RQ2 Nerede? & Tek katman ($l=5$) & Katman karşılaştırması yapılmadı & Yetersiz: soru bu koşuda yanıtlanmadı \\
+\cellcolor{ana!10} RQ3 Nedensel mi? & 16 özellik $\times$ 8 olgu ablasyon/steering & 3 acc, 6 neg, 2 dat, 2 abl, 2 plu, 1 pos & Kısmen olumlu: \texttt{f0417} net; etiket sızıntısı var \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{Önceden belirlenen kriterler.} Proje planında üç başarı kriteri tanımlanmıştı:
+\begin{bulgu}{Önceden belirlenen kriterler} Proje planında üç başarı kriteri tanımlanmıştı:
 M1 açıklanan varyans $\ge$ 0,6; M2 en az 5 morfolojik etiketli özellik; M3 en az bir
 nedensel olarak doğrulanmış özellik. Üç ölçüt de sağlanmıştır (EV 0,963; 10 etiketli
 özellik; \texttt{f0417}). Öte yandan M3'ün güvenilirliği, aşağıda tartışılan ölçüm
 sorunları nedeniyle sınırlıdır.
+\end{bulgu}
+
 \subsection{Ölçüm yönteminin değerlendirilmesi}
 Bu alt bölüm, çalışmanın en öğretici kısmıdır: ölçüm aracının kendisi nasıl değiştirildi ve bu
 değişiklik sonuçları nasıl etkiledi. Altı bulgu sıralanmıştır.
 
-\paragraph{(a) Maskeleme stratejisi sonucu doğrudan değiştirir.}
+\begin{bulgu}{(a) Maskeleme stratejisi sonucu doğrudan değiştirir}
 İlk denemede MLM kaybı, her cümlede rastgele \%15 token maskelenerek hesaplandı; bu durumda
 atlas ve nedensel etiketler arasındaki örtüşme 0/16 idi ve özgüllük değerleri 0,04--0,49
 bandında sıkışıyordu. Hedefli maskelemeye (ekin son token'ı) geçildiğinde örtüşme 2/16'ya
 çıktı, özgüllük aralığı 0,10--1,61'e yayıldı. Yani \emph{ölçüm aracı} bulguyu üretmekte veya
 bozmaktadır; nedensel yorumlanabilirlikte metrik seçimi en az model seçimi kadar belirleyicidir.
+\end{bulgu}
 
-\paragraph{(b) Etiket tanımları kıyaslanabilir değildi.}
+\begin{bulgu}{(b) Etiket tanımları kıyaslanabilir değildi}
 Atlas etiketi bir \emph{token} özelliğini (tetikleyici sözcük), nedensel etiket ise bir
 \emph{olgu} etiketini ifade eder. İlk sürümde bu iki etiketin metinsel örtüşmesi ölçülmüş ve
 tanım gereği 0/16 bulunmuştu; bu karşılaştırma kavramsal olarak geçersizdi. Çözüm olarak
 üçüncü bir eksen (cümle-düzeyi olgu etiketi) eklendi ve karşılaştırma bu eksen üzerinden
 yapıldı (2/16). Düşük örtüşme, bir özelliğin bir token'da aktive olmasının o token'ın
 ablasyonunun aynı olguyu en çok bozacağı anlamına gelmediğini gösterir.
+\end{bulgu}
 
-\paragraph{(c) Etiket sızıntısı (confounding).}
+\begin{uyari}{(c) Etiket sızıntısı (confounding)}
 Olumsuzluk ve soru şablonları da belirtme nesnesi içermektedir (\emph{Ali kitabı almadı};
 \emph{Ali kitabı aldı mı}). Bu nedenle belirtme hâli ekini temsil eden bir özelliğin ablasyonu,
 olumsuzluk ve soru kümelerinde de kaybı artırır. Sonuçta 16 özelliğin 6'sının nedensel etiketi
 \emph{negation} olmuştur. Bu bir keşif değil, şablon tasarımından kaynaklanan bir yapıntıdır ve
 sonda (probe) literatüründeki \emph{confounded probe} sorununun somut bir örneğidir.
+\end{uyari}
 
-\paragraph{(d) Ölçüm doygunluğu.}
+\begin{bulgu}{(d) Ölçüm doygunluğu}
 Soru kümesinde temel kayıp 0,068 gibi çok düşük bir değerdir: hedef token (\textit{mı}) bağlam
 gereği neredeyse deterministiktir. Bu kümede $\Delta$ değerleri yorumlanamaz niteliktedir.
 Hedefli maskeleme bazı olguları fazla kolay hâle getirdiğinden, sonda kümeleri zorluk dengesi
 gözetilerek (ör. temel kaybı hedef bir aralığa kalibre ederek) seçilmelidir.
+\end{bulgu}
 
-\paragraph{(e) EV / ölü özellik ödünleşimi.}
+\begin{bulgu}{(e) EV / ölü özellik ödünleşimi}
 Tablo~\ref{tab:sae}'deki iki koşu, sözlük boyutunun yorumlanabilirlik üzerindeki etkisini
 ölçer: küçük sözlük ölü özellik oranını \%77,6'dan \%62,7'ye düşürürken açıklanan varyansı
 0,972'den 0,963'e indirir. Bu, makalenin sınırının sayısal ifadesidir: mevcut 54.005 token
 ile 512 özellikli sözlüğün bile üçte ikisi hiç kullanılmamaktadır.
+\end{bulgu}
 
-\paragraph{(f) İstatistiksel güç.}
+\begin{bulgu}{(f) İstatistiksel güç}
 Değerlendirme tek tohumludur, sonda kümeleri 12'şer cümledir ve hiçbir anlamlılık testi
 yapılmamıştır. 16 özellik $\times$ 8 olgu matrisindeki sıralamalar için bootstrap güven
 aralığı ve permütasyon testi zorunludur; bu nedenle sayısal sonuçlar keşifsel (exploratory)
 olarak değerlendirilmelidir.
+\end{bulgu}
 
 \subsection{Geçerlilik tehditleri}
+\begin{uyari}{Beş geçerlilik tehdidi}
 \begin{itemize}
   \item \textbf{İç geçerlilik:} Korpus sentetik ve şablon tabanlıdır. Sonuçlar, modelin bu
 yapay dağılımdaki davranışını ölçer; doğal metindeki dağılım farklı olabilir.
@@ -462,6 +516,7 @@ küçük örneklemlidir.
 bakar; ek türü, kişi, zaman ve bileşik yapı gibi diğer morfosentaktik özellikleri kapsamaz.
 \end{itemize}
 \subsection{İyileştirme önerileri}
+\begin{oneri}{Yedi somut öneri}
 \begin{enumerate}[label=\textbf{\arabic*.},itemsep=2pt]
   \item \textbf{Olgu izolasyonu (minimal çiftler).} Olumsuzluk için nesnesiz (geçişsiz)
   şablonlar kullanmak (\emph{Ali gelmedi} / \emph{Ali geldi}), soru için tek ek içeren
@@ -482,6 +537,7 @@ bakar; ek türü, kişi, zaman ve bileşik yapı gibi diğer morfosentaktik öze
   tekrar; ardından aynı olguları İngilizce'de sınayarak \emph{özellik paylaşımı} sorusunu
   yanıtlamak (motor dilbilgisi özellikleri diller arasında ortak mı?).
 \end{enumerate}
+\end{oneri}
 
 \section{Sonuç ve Gelecek Çalışmalar}
 Bu çalışmada, küçük bir Türkçe dil modelinin iç aktivasyonları TopK-SAE ile ayrıştırılmış;

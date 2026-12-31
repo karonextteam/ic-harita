@@ -62,3 +62,29 @@ olmadigini denetler.
 Tum tablo ve metin icindeki sayilar `results/report.md`, `results/causal.json` ve
 `results/summary.json` dosyalarindan alinmistir (tek kosu, seed=0,
 model: `dbmdz/distilbert-base-turkish-cased`, katman indeksi 5).
+## Gorsel stil (renkli surum)
+
+Rapor renkli olarak duzenlenmistir:
+
+- **Renkler:** koyu mavi `ana` (#1F4E79) basliklar ve tablo basliklari, kirmizi
+  `vurgu` (#C0392B) uyarilar, yesil `yesil` (#1E8449) oneriler.
+- **Renkli kutular (tcolorbox):**
+  - `bulgu` (mavi) - bulgular ve olcum degerlendirmeleri
+  - `uyari` (kirmizi) - etiket sizintisi ve gecerlilik tehditleri
+  - `oneri` (yesil) - iyilestirme onerileri
+- **Renkli basliklar:** `titlesec` ile bolum basliklari mavi ve alti cizgili.
+- **Renkli tablo basliklari:** `\rowcolor{ana!14}`; RQ tablosunun ilk sutunu
+  `\cellcolor{ana!10}` ile vurgulanmistir.
+- **Renkli baglantilar:** `hyperref` (link mavi, cite yesil, url kirmizi).
+- **Renkli baslik blogu:** kapak yerine mavi tcolorbox.
+
+Gerekli ek paketler Overleaf'te hazir gelir: `xcolor`, `tcolorbox`, `titlesec`,
+`booktabs`, `fancyhdr`, `listings`.
+
+> Duz (renksiz) surum git gecmisinde durur: `git show 5f89164:paper/main.tex`
+
+Stili yeniden uygulamak gerekirse (yalnizca duz surum uzerinde calisir):
+
+```bash
+py scripts/style_paper.py
+```

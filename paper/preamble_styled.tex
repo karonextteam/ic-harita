@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage[table]{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{hyperref}
+
+% ---------- renkler ----------
+\definecolor{ana}{HTML}{1F4E79}
+\definecolor{anaacik}{HTML}{EAF1F8}
+\definecolor{vurgu}{HTML}{C0392B}
+\definecolor{yesil}{HTML}{1E8449}
+\hypersetup{colorlinks=true, linkcolor=ana, citecolor=yesil, urlcolor=vurgu}
+
+% ---------- Turkce adlar ----------
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\refname}{Kaynaklar}
+\renewcommand{\contentsname}{İçindekiler}
+\renewcommand{\abstractname}{Özet}
+\renewcommand{\appendixname}{Ek}
+\renewcommand{\lstlistingname}{Kod}
+
+% ---------- renkli baslik bicimleri ----------
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{ana}}{\thesection}{0.7em}{}
+  [\vspace{1pt}{\color{ana!35}\titlerule[1pt]}]
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{ana!85!black}}{\thesubsection}{0.6em}{}
+
+% ---------- renkli kutular ----------
+\newtcolorbox{bulgu}[1]{enhanced,breakable,colback=anaacik,colframe=ana,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=ana,title={#1}}
+\newtcolorbox{uyari}[1]{enhanced,breakable,colback=vurgu!4,colframe=vurgu,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=vurgu,title={#1}}
+\newtcolorbox{oneri}[1]{enhanced,breakable,colback=yesil!5,colframe=yesil,
+  boxrule=0.6pt,arc=1.5mm,left=2mm,right=2mm,top=1.5mm,bottom=1.5mm,
+  fonttitle=\bfseries,coltitle=white,colbacktitle=yesil,title={#1}}
+
+% ---------- ustbilgi ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ana}İç Harita --- Türkçe Dil Modelinde Seyrek Özellik Atlası}
+\fancyhead[R]{\small\color{ana}YZM423}
+\fancyfoot[C]{\small\color{ana}\thepage}
+
+\captionsetup{font=small,labelfont=bf}
+\setlist[itemize]{leftmargin=*}
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,numbers=left,
+  numberstyle=\tiny,columns=fullflexible,keepspaces=true,showstringspaces=false}
+
+\title{İç Harita}
+\author{Rabia Sıla Karaca}
+\date{Aralık 2026}
