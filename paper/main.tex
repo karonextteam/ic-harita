@@ -1,0 +1,562 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\renewcommand{\figurename}{Şekil}
+\renewcommand{\tablename}{Tablo}
+\renewcommand{\refname}{Kaynaklar}
+\renewcommand{\contentsname}{İçindekiler}
+\renewcommand{\abstractname}{Özet}
+\renewcommand{\appendixname}{Ek}
+\renewcommand{\lstlistingname}{Kod}
+
+\captionsetup{font=small,labelfont=bf}
+\setlist[itemize]{leftmargin=*}
+
+\lstset{basicstyle=\ttfamily\small,breaklines=true,frame=single,numbers=left,
+  numberstyle=\tiny,columns=fullflexible,keepspaces=true,showstringspaces=false}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small İç Harita: Türkçe Dil Modelinde Seyrek Özellik Atlası}
+\fancyhead[R]{\small YZM423}
+\fancyfoot[C]{\thepage}
+
+\title{\textbf{İç Harita: Seyrek Otomatik Kodlayıcılar ile Türkçe Bir Dil Modelinin\
+İçindeki Morfolojik Özelliklerin Keşfi ve Nedensel Doğrulanması}}
+\author{Rabia Sıla Karaca \\ \small Öğrenci No: 230212028 \\
+  \small Ostim Teknik Üniversitesi \\ \small \texttt{230212028@ostimteknik.edu.tr}}
+\date{Aralık 2026 \quad \small YZM423 --- Büyük Dil Modelleri}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bu çalışmada Türkçe bir dil modelinin (DistilBERT-TR) iç aktivasyonları seyrek otomatik
+kodlayıcı (TopK-SAE) ile ayrıştırılmış; morfolojik olguları kodlayan nöral özellikler
+bulunmuş ve bu özellikler ablasyon ve yönlendirme (steering) müdahaleleriyle nedensel
+olarak sınanmıştır. 7.758 etiketli Türkçe cümleden toplanan 54.005 token aktivasyonu
+üzerinde eğitilen 512 sözlüklü SAE, aktivasyon varyansının \%96,3'ünü açıklamaktadır.
+Atlas; soru eki (\textit{mı}), belirtme hâli (\textit{-ı/-i/-u/-ü}), geçmiş zaman
+(\textit{-dı}) ve ünlü uyumu gibi olguları tetikleyen özellikler ortaya çıkarmıştır.
+Hedefli maskeleme ile yapılan ablasyon testinde 16 özellikten 3'ü belirtme hâli,
+6'sı olumsuzluk kümelerinde en yüksek kayıp artışını göstermiştir; \texttt{f0417}
+özelliği (\textit{köpeği, kuşu, çiçeği}) belirtme hâli kümesinde 1,27 $\Delta$loss ile
+en yüksek özgüllüğe (0,97) ulaşmıştır. Rapor ayrıca ölçüm yönteminin kendisini de
+değerlendirmektedir: rastgele maskeleme 0/16 etiket örtüşmesi verirken hedefli maskeleme
+bunu 2/16'ya çıkarmış; olumsuzluk ve soru şablonlarının belirtme nesnesi içermesi nedeniyle
+etiket sızıntısı gözlenmiştir. Tüm kod, veri ve sonuçlar açık kaynak olarak sunulmuştur.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+\section{Giriş}
+Büyük dil modellerinin (LLM) davranışını açıklamak için yalnızca girdi--çıktı gözlemi
+yeterli değildir; modelin iç temsillerine bakmak gerekir. Ders kapsamında işlenen
+\emph{Büyük Dil Modellerinin İçine Bakış} başlığı, dikkat mekanizmasının ve katman
+çıktılarının nasıl yorumlanacağını kavramsal olarak ele alır. Bu proje o çerçeveyi bir adım
+ileri taşır: modelin içinden toplanan aktivasyonları \emph{seyrek otomatik kodlayıcı}
+(sparse autoencoder, SAE) ile ayrıştırıp, tek tek nöral özellikleri insan tarafından
+okunabilir hâle getirir ve bu özelliklerin davranış üzerinde \emph{nedensel} etkisi olup
+olmadığını ölçer \cite{cunningham2023,bricken2023,templeton2024,gao2024}. Söz konusu iç temsiller Transformer mimarisine \cite{vaswani2017} dayanır; dersin ana kaynağı \cite{alammar2024} bu bileşenleri ayrıntılı biçimde ele alır.
+
+Türkçe bu tür bir çalışma için özellikle uygundur: eklemeli bir dildir ve ünlü uyumu gibi
+kurallar neredeyse tamamen biçimseldir. Bu durum, etiketsiz metinden \emph{nesnel} ve
+tekrarlanabilir altın etiket üretmeyi mümkün kılar; dolayısıyla "modelin içinde bu kural
+var mı?" sorusu tahmine değil ölçüme dayanarak yanıtlanabilir.
+
+\paragraph{Araştırma soruları.}
+\begin{enumerate}[label=\textbf{RQ\arabic*},itemsep=2pt]
+  \item \textbf{Ne var?} Küçük bir Türkçe dil modelinde SAE hangi morfolojik özellikleri
+        ayrık hâle getirir?
+  \item \textbf{Nerede?} Bu özellikler hangi katmanda ve hangi bağlamlarda belirginleşir?
+  \item \textbf{Nedensel mi?} Özelliği silmek veya güçlendirmek çıktıyı ölçülebilir biçimde
+        değiştirir mi?
+\end{enumerate}
+
+\paragraph{Katkılar.}
+(1) Türkçe için SAE tabanlı bir özellik atlası ve bunu üreten tekrarlanabilir, CPU üzerinde
+çalışan açık kaynak bir hat (\texttt{ic-harita}); (2) hedefli maskeleme tabanlı bir nedensel
+doğrulama protokolü ve ablasyon/yönlendirme matrisi; (3) ölçüm yönteminin kendisini
+sınayan bir değerlendirme (Bölüm~\ref{sec:eval}).
+
+\section{İlgili Çalışmalar ve Yenilik Konumu}
+\paragraph{SAE ve yorumlanabilirlik.} Seyrek otomatik kodlayıcılar, dil modellerinin
+aktivasyon uzayını yorumlanabilir ve büyük ölçüde ayrık özelliklere ayırmak için
+kullanılmaktadır \cite{cunningham2023}. Bu yaklaşım büyük ölçekte yürütülmüş
+\cite{bricken2023,templeton2024}, eğitim nesnel işlevi içinde top-k seçimiyle standartlaştırılmış
+\cite{gao2024} ve hazır sözlükler (ör. Gemma Scope) yayımlanmıştır \cite{lieberum2024}.
+Bu literatür ağırlıklı olarak İngilizce ve 7--9 milyar parametreli modellerle çalışır.
+
+\paragraph{Probing ve dilbilimsel yapı.} Modellerin dilbilgisel yapıyı katmanlar boyunca
+temsil ettiği, sonda (probe) yöntemleriyle gösterilmiştir \cite{tenney2019,hewitt2019,rogers2020}.
+Probing korelasyonel kanıt sunar; SAE ise adlandırılabilir özellikler ve müdahale için
+yön vektörleri verir \cite{zou2023,marks2023}.
+
+\paragraph{Yenilik konumu.} Tablo~\ref{tab:lit}, 31 Aralık 2026'da arXiv API üzerinde
+yapılan taramaları özetler. SAE ve Türkçe birlikte ele alınmamıştır; çok dilli yönlendirme
+çalışmaları ise İbranice/Rusça gibi diller ve büyük modellerle sınırlıdır.
+\begin{table}[h]
+\centering
+\caption{arXiv tarama sonuçları (31 Aralık 2026) ve projenin konumu. Tüm sorgular
+\texttt{all:} alanında yapılmıştır.}
+\label{tab:lit}
+\small
+\begin{tabular}{lrl}
+\toprule
+Sorgu & Sonuç & Yorum \\
+\midrule
+\texttt{sparse autoencoder} + Turkish & 0 & Tamamen boş \\
+\texttt{interpretability} + Turkish & 32 & 1994--97 dilbilim; LLM yorumlanabilirliği yok \\
+\texttt{activation steering} + multilingual & 12 & İbranice/Rusça, 9B; Türkçe ve morfoloji yok \\
+\texttt{sparse autoencoder} + \texttt{small language model} & 1 & Küçük model + SAE az, Türkçe yok \\
+\texttt{feature atlas} + \texttt{language model} & 1 & 7--9B modeller \\
+\midrule
+\texttt{tokenizer} + Turkish + morphology & 27 & 2026'da iki makale; bu fikir alınmış \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Yakın çalışmalar.} Çok dilli aktivasyon yönlendirmesi \cite{clas2026,langsteer2026}
+ve küçük modellerde SAE tabanlı belirsizlik incelemeleri \cite{confab2026} mevcuttur; SAE
+müdahalelerinin yan etkilerini önceden kestirmeye çalışan çalışmalar \cite{sideeffect2026} ve
+referans özellik atlasları \cite{refatlas2026} da güncel yönelimlerdir. Türkçe tokenizasyonu
+üzerine morfoloji duyarlı yaklaşımlar 2026'da yayımlanmıştır \cite{afm2026,tokensmeaning2026};
+bu nedenle bu proje tokenizer tasarımı değil, \emph{iç temsilin yorumlanması} sorusuna odaklanır.
+\section{Veri ve Yöntem}
+\subsection{Korpus: kural tabanlı altın etiket}
+Korpus, Türkçe ad--nesne--yüklem şablonlarından deterministik olarak üretilmiştir: 18 ad
+(her biri yalın, belirtme, yönelme, bulunma, ayrılma, çoğul ve iyelik biçimleriyle), 10 özne,
+10 geçmiş zaman fiili ve 10 olumsuz fiil. Üretim sırasında her cümleye (i) taşıyıcı ek kelimesi
+ve (ii) o kelimenin ünlü uyumu sınıfı (ön/art) etiketi eklenir. Ünlü uyumu kuralı son ünlüye
+bakılarak belirlenir: art sınıf \textit{a, ı, o, u}, ön sınıf \textit{e, i, ö, ü} (noktalı/noktasız
+biçimlerle). Böylece 7.758 tekil cümle ve etiketli bir olgu dağılımı elde edilir
+(Tablo~\ref{tab:corpus}).
+
+\begin{table}[h]
+\centering
+\caption{Korpusun olgu dağılımı (toplam 7.758 tekil cümle; ünlü uyumu: 3.017 art, 4.741 ön).}
+\label{tab:corpus}
+\small
+\begin{tabular}{llr}
+\toprule
+Olgu & Örnek cümle & Cümle sayısı \\
+\midrule
+Belirtme (accusative) & Ali kitabı aldı. & 1800 \\
+Olumsuzluk (negation) & Ali kitabı almadı. & 1800 \\
+Çoğul (plural) & Ali kitaplar aldı. & 1800 \\
+Soru (question) & Ali kitabı aldı mı? & 1800 \\
+Yönelme (dative) & Ali kitaba baktı. & 180 \\
+Bulunma (locative) & Ali kitapta durdu. & 180 \\
+Ayrılma (ablative) & Ali kitaptan geldi. & 180 \\
+İyelik (possessive) & Kitabım masada durdu. & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Aktivasyon toplama}
+Metin $x$, token dizisi $t_1,\dots,t_n$ olarak kodlanır ve modelin $l$. katman çıktısındaki
+artık akış temsilleri toplanır:
+\begin{equation}
+  h^{(l)}_i = f_{\theta,\le l}(x)_i \in \mathbb{R}^{768}, \qquad i = 1,\dots,n .
+\end{equation}
+Uygulamada $l=5$ (6 katmanlı modelde son katmandan bir önceki, \texttt{hidden\_states[5]}),
+$d=768$ ve toplam 54.005 token aktivasyonu elde edilmiştir. Yalnızca dikkat maskesi 1 olan
+(gerçek) token'lar alınır; her aktivasyonun hangi token'a ve hangi cümleye ait olduğu kaydedilir.
+\subsection{TopK seyrek otomatik kodlayıcı}
+\mathrm{ReLU} ve top-$k$ seçimini birleştiren TopK-SAE kullanılmıştır \cite{gao2024}
+(Gao ve ark., 2024). Girdi $h\in\mathbb{R}^{768}$ için kodlama ve çözme:
+\begin{align}
+  z &= \mathrm{TopK}\left(\mathrm{ReLU}\left((h-b_{dec})W_{enc}^{\top}+b_{enc}\right),\, k\right), \\
+  \hat{h} &= z\,W_{dec}^{\top}+b_{dec}, \qquad
+  \mathcal{L} = \frac{1}{N}\sum_{i=1}^{N} \| h_i - \hat{h}_i \|_2^2 .
+\end{align}
+Her optimizasyon adımından sonra $W_{dec}$ sütunları birim norma çekilir. Kodlama katmanı
+$W_{enc}\in\mathbb{R}^{D\times d}$, kod çözme $W_{dec}\in\mathbb{R}^{d\times D}$; $D$ sözlük
+boyutudur. Raporlanan koşuda $D=512$, $k=16$, öğrenme oranı $10^{-3}$, 12 epoch ve toplu
+işlem boyutu 512'dir.
+
+\paragraph{Metrikler.} Açıklanan varyans (EV), ölü özellik sayısı ve token başına aktif özellik
+sayısı ($L_0$):
+\begin{equation}
+  \mathrm{EV} = 1 - \frac{\mathrm{Var}(h-\hat{h})}{\mathrm{Var}(h)}, \qquad
+  L_0 = \frac{1}{N}\sum_{i=1}^{N} \| z_i \|_0, \qquad
+  \mathrm{olu} = \left|\{j : \max_i z_{ij} = 0\}\right| .
+\end{equation}
+
+\subsection{Özellik atlası ve otomatik etiketleme}
+Her özellik $f$ için (i) kullanım sıklığı (kaç token'da aktif), (ii) en yüksek aktivasyonlu
+$k$ token ve bunların ait olduğu cümleler, (iii) bu token'ların ünlü uyumu saflığı hesaplanır:
+\begin{equation}
+  p_f = \frac{\max(c_{\mathrm{art}}, c_{\mathrm{on}})}{c_{\mathrm{art}} + c_{\mathrm{on}}}.
+\end{equation}
+Burada $c_{\mathrm{art}}$ ve $c_{\mathrm{on}}$, tetikleyici token'ların son ünlüsüne göre
+sayılan art/ön sınıf sayılarıdır. $p_f \ge 0{,}8$ ise özellik \textbf{unlu-uyumu:art} veya
+\textbf{unlu-uyumu:on} olarak, aksi hâlde tetikleyicisi en sık geçen \textbf{token:$<$sözcük$>$}
+ikonuyla etiketlenir. Ayrıca üçüncü bir eksen olarak tetikleyici cümlelerin ait olduğu olgu
+\textbf{cumle-olgu} etiketi, korpus etiketlerinden geri eşlenerek eklenir.
+\subsection{Nedensel müdahale: ablasyon ve yönlendirme}
+Nedensellik, $l$. katman çıkışına bir \emph{forward hook} takılarak sınanır. İki müdahale
+türü vardır:
+\begin{align}
+  \text{Ablasyon:}\quad & h' = h - z_f\, d_f, \label{eq:ablate} \\
+  \text{Yönlendirme:}\quad & h' = h + \alpha\, d_f, \label{eq:steer}
+\end{align}
+burada $d_f = W_{dec}[:,f]\in\mathbb{R}^{768}$ özelliğin kod çözme yönü, $z_f$ o token'daki
+aktivasyonudur. Denklem~\eqref{eq:ablate} özelliğin katmana kattığı bileşeni çıkarır;
+Denklem~\eqref{eq:steer} yönü $\alpha=4.0$ gücünde ekler.
+
+\paragraph{Hedefli maskeleme.} Etki, her olgu için ayrı bir maskeli dil modeli (MLM) kaybıyla
+ölçülür. Yüzeysel bir maskeleme yaklaşımı yerine, o olgunun taşıyıcısı olan ekin (ör. belirtme
+hâli için \textit{-ı}, soru için \textit{mi}, olumsuzluk için \textit{-ma}) \emph{son} token'
+maskelenir. Bunun için jeton hizalama (offset mapping) kullanılır; hedef bulunamazsa rastgele
+\%15 maskelemeye düşülür. Etki büyüklüğü:
+\begin{equation}
+  \Delta_{f,p} = \mathcal{L}_{p}(h') - \mathcal{L}_{p}(h), \qquad
+  \text{nedensel etiket}(f) = \arg\max_{p} \Delta_{f,p}^{\text{ablasyon}},
+\end{equation}
+\begin{equation}
+  \mathrm{ozgulluk}(f) = \max_p \Delta_{f,p} - \frac{1}{|P|}\sum_{p} \Delta_{f,p} .
+\end{equation}
+$\Delta_{f,p} > 0$ ilgili olguda kaybın arttığını (özelliğin o iş için gerekli olduğunu),
+$\Delta_{f,p} < 0$ ise azaldığını (yönlendirmenin işe yaradığını) gösterir.
+
+\section{Deneysel Kurulum}
+\paragraph{Donanım ve yazılım.} Tüm deneyler GPU'suz bir dizüstü bilgisayarda (Windows, CPU)
+çalıştırılmıştır. Yazılım: Python 3.14.2, PyTorch 2.16.0, Transformers 5.27.1, NumPy 2.5.1.
+Uçtan uca hat (korpus üretimi, aktivasyon toplama, SAE eğitimi, atlas, nedensel testler, rapor)
+yaklaşık 5 dakikada tamamlanır; SAE eğitimi tek başına 20,3 saniyedir.
+
+\paragraph{Model.} \texttt{dbmdz/distilbert-base-turkish-cased} (6 katman, $d=768$,
+32.000 sözcüklü WordPiece sözlüğü) kullanılmıştır \cite{sanh2019,schweter2020}.
+Aktivasyonlar 5. indeksten (son katmandan bir önceki) alınmıştır; ikinci bir yedek model
+(\texttt{dbmdz/bert-base-turkish-cased}) yapılandırmada tanımlıdır.
+
+\paragraph{Sonda kümeleri.} Her olgudan 12 cümle (8$\times$12 = 96 cümle), sabit tohumla
+($\mathrm{seed}=0$) seçilmiştir. Değerlendirme tek tohumludur; istatistiksel belirsizlik
+için çoklu tohum ve güven aralığı hesapları gelecek çalışmaya bırakılmıştır.
+\section{Bulgular}
+\subsection{SAE eğitimi ve hiperparametre duyarlılığı}
+Aynı 54.005 aktivasyon üzerinde iki konfigürasyon karşılaştırılmıştır (Tablo~\ref{tab:sae}).
+Sözlüğü 2048'den 512'ye indirmek ölü özellik oranını \%77,6'dan \%62,7'ye düşürmüş, ancak
+açıklanan varyansı 0,972'den 0,963'e geriletmiştir: sözlük büyüklüğü ile yorumlanabilirlik
+(ölü özellik) arasında bir ödünleşim gözlenmiştir. Raporlanan koşu $D=512$ olan Koşu B'dir.
+
+\begin{table}[h]
+\centering
+\caption{İki SAE konfigürasyonunun karşılaştırması (aynı aktivasyonlar, CPU).}
+\label{tab:sae}
+\small
+\begin{tabular}{lrr}
+\toprule
+Metrik & Koşu A & Koşu B (raporlanan) \\
+\midrule
+Sözlük boyutu $D$ & 2048 & 512 \\
+$k$ (token başına aktif özellik) & 24 & 16 \\
+Epoch & 8 & 12 \\
+Açıklanan varyans & 0,972 & 0,963 \\
+MSE & 0,0079 & 0,0106 \\
+Ölü özellik & 1589/2048 (\%77,6) & 321/512 (\%62,7) \\
+Eğitim süresi (sn) & 56,3 & 20,3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Özellik atlası}
+Tablo~\ref{tab:atlas} en sık kullanılan 15 özelliği ve tetikleyicilerini gösterir. On beş
+özelliğin 9'u ünlü uyumu etiketi, 1'i belirtme hâli eki (\texttt{f0417}), 1'i sözcüksel
+(\texttt{köpek}), 4'ü ise noktalama veya \texttt{[CLS]} token'ı almıştır. Dikkat çeken
+örnekler: \texttt{f0355} yalnızca \textit{mı} token'ında aktifleşir; \texttt{f0417} aynı
+belirtme ekini taşıyan farklı adları (\textit{köpeği, kuşu, çiçeği}) aynı özellikte toplar;
+\texttt{f0097} geçmiş zaman eki \textit{-dı} parçasına karşılık gelir.
+
+\begin{table}[h]
+\centering
+\caption{En sık kullanılan 15 özellik (kullanım = aktif olduğu token oranı).}
+\label{tab:atlas}
+\small
+\begin{tabular}{lll}
+\toprule
+Özellik & Kullanım / Etiket & Tetikleyici token'lar \\
+\midrule
+\texttt{f0209} & 0,856 unlu-uyumu:on & gördü, gördü, gördü \\
+\texttt{f0015} & 0,856 unlu-uyumu:art & okudu, okudu, okudu \\
+\texttt{f0312} & 0,623 token:köpek & köpek, köpek, kuş \\
+\texttt{f0417} & 0,489 token:köpeği & köpeği, kuşu, çiçeği \\
+\texttt{f0107} & 0,465 unlu-uyumu:on & köpeği, sözü, sözü \\
+\texttt{f0355} & 0,426 unlu-uyumu:art & mı, mı, mı \\
+\texttt{f0169} & 0,377 unlu-uyumu:on & gül, kalem, kalem \\
+\texttt{f0132} & 0,322 unlu-uyumu:art & kapıyı, kapıyı \\
+\texttt{f0097} & 0,299 unlu-uyumu:art & ##dı, ##dı, ##dı \\
+\texttt{f0319} & 0,288 token:[CLS] & [CLS], [CLS] \\
+\texttt{f0375} & 0,288 token:[CLS] & [CLS], [CLS] \\
+\texttt{f0254} & 0,283 token:. & ., ., . \\
+\texttt{f0170} & 0,278 unlu-uyumu:on & Ayşe, Ayşe, Ayşe \\
+\texttt{f0433} & 0,276 token:? & ?, ?, ? \\
+\texttt{f0280} & 0,240 unlu-uyumu:art & aldı, aldı, aldı \\
+\bottomrule
+\end{tabular}
+\end{table}
+\subsection{Nedensel testler}
+Tablo~\ref{tab:causal}, 16 özellik için ablasyon etkisini ($\Delta$loss) ve türetilen etiketleri
+vermektedir. Temel MLM kayıpları olgu başına: belirtme 7,12; yönelme 4,71; bulunma 7,23;
+ayrılma 5,79; çoğul 9,87; iyelik 5,04; soru 0,068; olumsuzluk 3,80.
+
+\begin{table}[h]
+\centering
+\caption{Ablasyon etkisi ($\Delta$loss) ve nedensel etiketler. Pozitif değer kaybın arttığını,
+yani özelliğin o olgu için gerekli olduğunu gösterir.}
+\label{tab:causal}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llllrrrrrrrrr}
+\toprule
+Özellik & Atlas & Olgu & Nedensel & Özg. & acc & dat & loc & abl & plu & pos & que & neg \\
+\midrule
+\texttt{f0209} & uu:on & acc & possessive & 0,90 & 1,78 & 1,01 & 1,66 & 0,45 & 0,50 & 1,94 & 0,11 & 0,86 \\
+\texttt{f0015} & uu:art & plu & negation & 1,61 & 0,87 & 0,81 & 0,75 & 1,07 & 0,29 & 1,09 & 0,66 & 2,64 \\
+\texttt{f0312} & token:köpek & loc & dative & 0,74 & 0,10 & 0,52 & -0,16 & -0,65 & -0,05 & -0,00 & 0,00 & -1,53 \\
+\texttt{f0417} & token:köpeği & acc & accusative & 0,97 & 1,27 & 0,10 & 0,38 & -0,03 & 0,33 & 0,21 & 0,01 & 0,15 \\
+\texttt{f0107} & uu:on & acc & ablative & 0,45 & 0,43 & 0,20 & 0,23 & 0,63 & -0,31 & 0,08 & 0,07 & 0,10 \\
+\texttt{f0355} & uu:art & que & negation & 0,84 & 0,12 & 0,09 & -0,04 & -0,27 & -0,42 & 0,38 & 0,08 & 0,96 \\
+\texttt{f0169} & uu:on & plu & negation & 0,42 & 0,27 & 0,13 & -0,10 & -0,83 & -0,08 & 0,12 & -0,01 & 0,40 \\
+\texttt{f0132} & uu:art & que & ablative & 0,28 & 0,02 & 0,05 & -0,10 & 0,28 & -0,13 & 0,04 & -0,01 & -0,16 \\
+\texttt{f0097} & uu:art & neg & plural & 0,35 & 0,03 & -0,13 & -0,06 & 0,20 & 0,26 & -0,05 & -0,02 & -0,91 \\
+\texttt{f0319} & token:[CLS] & que & plural & 0,40 & -0,04 & 0,39 & 0,23 & -0,33 & 0,49 & -0,27 & -0,01 & 0,25 \\
+\texttt{f0375} & token:[CLS] & plu & dative & 0,51 & 0,02 & 0,60 & 0,22 & 0,06 & -0,06 & -0,10 & 0,09 & -0,08 \\
+\texttt{f0254} & token:. & plu & accusative & 0,46 & 0,45 & -0,00 & 0,07 & -0,22 & 0,02 & -0,13 & 0,03 & -0,32 \\
+\texttt{f0170} & uu:on & plu & negation & 0,10 & 0,10 & 0,03 & 0,07 & 0,02 & -0,07 & 0,10 & -0,00 & 0,15 \\
+\texttt{f0433} & token:? & que & negation & 0,66 & 0,05 & 0,06 & 0,05 & -0,25 & -0,26 & -0,02 & 0,31 & 0,74 \\
+\texttt{f0280} & uu:art & acc & accusative & 0,30 & 0,52 & 0,08 & 0,15 & 0,26 & -0,07 & 0,37 & -0,01 & 0,49 \\
+\texttt{f0205} & token:? & que & negation & 0,23 & 0,01 & -0,04 & -0,03 & -0,08 & 0,03 & 0,03 & 0,00 & 0,25 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\paragraph{Örnek vaka: \texttt{f0417}.} Bu özellik \textit{köpeği}, \textit{kuşu},
+\textit{çiçeği} gibi belirtme hâli ekini taşıyan sözcüklerde tetiklenir. Ablasyon
+uygulandığında kayıp en çok belirtme hâli kümesinde artar ($\Delta=1{,}27$; özgüllük 0,97),
+ikinci en yüksek artış 0,38 ile bulunma kümesindedir. Bu, özelliğin ilgili morfolojik işlem
+için \emph{gerekli} olduğuna dair nedensel kanıttır.
+
+\paragraph{Yönlendirme.} $\alpha=4.0$ ile yapılan yönlendirme sonuçları iki yönlüdür.
+\texttt{f0015} için olumsuzluk kümesinde $\Delta=-1{,}36$ (kayıp azalır), \texttt{f0312} için
+$\Delta=+1{,}76$ (kayıp artar), diğer özelliklerde etkiler küçük ve kararsızdır. Bu dağılım, yönlendirmenin tüm pozisyonlara sabit bir yön eklemek gibi kaba bir
+müdahale olmasından kaynaklanır; hedef token'a özgü, katman ve norm duyarlı yönlendirme
+gereklidir.
+\subsection{Özellik makbuzu}
+Atlas ve SAE birlikte, bir cümlenin işlenmesi sırasında hangi özelliklerin aktif olduğunu
+raporlayan bir arayüz (\emph{ozellik makbuzu}) sunar (Kod~\ref{lst:receipt}).
+\begin{lstlisting}[language=bash,caption={Ozellik makbuzu: bir cumlenin ic makbuzu.},label={lst:receipt}]
+py -m ic_harita.cli receipt --model models/distilbert-tr --text "Ali kitabi aldi."
+Metin: Ali kitabi aldi.
+  f0015  13.0853  unlu-uyumu:art    okudu, okudu, okudu, okudu
+  f0209  12.1173  unlu-uyumu:on     gordu, gordu, gordu, gordu
+  f0417  11.0555  token:kitabi      kopegi, kusu, kopegi, cicegi
+  f0109  10.1760  unlu-uyumu:art    aldi, aldi, aldi, aldi
+  f0312   9.2806  token:kopek       kopek, kopek, kopek, kus
+\end{lstlisting}
+
+\section{Değerlendirme}\label{sec:eval}
+Bu bölüm üç katmanlıdır: (i) araştırma sorularına karşılık gelen bulguların
+değerlendirilmesi, (ii) ölçüm yönteminin kendisinin değerlendirilmesi, (iii) geçerlilik
+tehditleri ve iyileştirme önerileri.
+
+\subsection{Araştırma sorularına göre değerlendirme}
+Tablo~\ref{tab:rq} her araştırma sorusu için ölçüm, sonuç ve değerlendirmeyi özetler. Kısa
+sonuç: RQ1 kısmen olumlu (anlamlı özellikler var, ancak yarısı nötr ve ölü oranı yüksek),
+RQ2 yanıtsız kalmıştır (tek katman), RQ3 kısmen olumlu (en az bir net nedensel doğrulama;
+ancak etiket sızıntısı ölçüme gölge düşürmektedir).
+
+\begin{table}[h]
+\centering
+\caption{Araştırma soruları, ölçüm, sonuç ve değerlendirme.}
+\label{tab:rq}
+\footnotesize
+\begin{tabular}{p{1.5cm} p{3.2cm} p{3.4cm} p{5.2cm}}
+\toprule
+Soru & Ölçüm & Sonuç & Değerlendirme \\
+\midrule
+RQ1 Ne var? & 512 özellik; ilk 15'i incelendi & 9 ünlü uyumu, 1 ek, 1 sözcüksel, 4 nötr & Kısmen olumlu: 10/15 morfolojik içerik; ölü oran yüksek \\
+RQ2 Nerede? & Tek katman ($l=5$) & Katman karşılaştırması yapılmadı & Yetersiz: soru bu koşuda yanıtlanmadı \\
+RQ3 Nedensel mi? & 16 özellik $\times$ 8 olgu ablasyon/steering & 3 acc, 6 neg, 2 dat, 2 abl, 2 plu, 1 pos & Kısmen olumlu: \texttt{f0417} net; etiket sızıntısı var \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Önceden belirlenen kriterler.} Proje planında üç başarı kriteri tanımlanmıştı:
+M1 açıklanan varyans $\ge$ 0,6; M2 en az 5 morfolojik etiketli özellik; M3 en az bir
+nedensel olarak doğrulanmış özellik. Üç ölçüt de sağlanmıştır (EV 0,963; 10 etiketli
+özellik; \texttt{f0417}). Öte yandan M3'ün güvenilirliği, aşağıda tartışılan ölçüm
+sorunları nedeniyle sınırlıdır.
+\subsection{Ölçüm yönteminin değerlendirilmesi}
+Bu alt bölüm, çalışmanın en öğretici kısmıdır: ölçüm aracının kendisi nasıl değiştirildi ve bu
+değişiklik sonuçları nasıl etkiledi. Altı bulgu sıralanmıştır.
+
+\paragraph{(a) Maskeleme stratejisi sonucu doğrudan değiştirir.}
+İlk denemede MLM kaybı, her cümlede rastgele \%15 token maskelenerek hesaplandı; bu durumda
+atlas ve nedensel etiketler arasındaki örtüşme 0/16 idi ve özgüllük değerleri 0,04--0,49
+bandında sıkışıyordu. Hedefli maskelemeye (ekin son token'ı) geçildiğinde örtüşme 2/16'ya
+çıktı, özgüllük aralığı 0,10--1,61'e yayıldı. Yani \emph{ölçüm aracı} bulguyu üretmekte veya
+bozmaktadır; nedensel yorumlanabilirlikte metrik seçimi en az model seçimi kadar belirleyicidir.
+
+\paragraph{(b) Etiket tanımları kıyaslanabilir değildi.}
+Atlas etiketi bir \emph{token} özelliğini (tetikleyici sözcük), nedensel etiket ise bir
+\emph{olgu} etiketini ifade eder. İlk sürümde bu iki etiketin metinsel örtüşmesi ölçülmüş ve
+tanım gereği 0/16 bulunmuştu; bu karşılaştırma kavramsal olarak geçersizdi. Çözüm olarak
+üçüncü bir eksen (cümle-düzeyi olgu etiketi) eklendi ve karşılaştırma bu eksen üzerinden
+yapıldı (2/16). Düşük örtüşme, bir özelliğin bir token'da aktive olmasının o token'ın
+ablasyonunun aynı olguyu en çok bozacağı anlamına gelmediğini gösterir.
+
+\paragraph{(c) Etiket sızıntısı (confounding).}
+Olumsuzluk ve soru şablonları da belirtme nesnesi içermektedir (\emph{Ali kitabı almadı};
+\emph{Ali kitabı aldı mı}). Bu nedenle belirtme hâli ekini temsil eden bir özelliğin ablasyonu,
+olumsuzluk ve soru kümelerinde de kaybı artırır. Sonuçta 16 özelliğin 6'sının nedensel etiketi
+\emph{negation} olmuştur. Bu bir keşif değil, şablon tasarımından kaynaklanan bir yapıntıdır ve
+sonda (probe) literatüründeki \emph{confounded probe} sorununun somut bir örneğidir.
+
+\paragraph{(d) Ölçüm doygunluğu.}
+Soru kümesinde temel kayıp 0,068 gibi çok düşük bir değerdir: hedef token (\textit{mı}) bağlam
+gereği neredeyse deterministiktir. Bu kümede $\Delta$ değerleri yorumlanamaz niteliktedir.
+Hedefli maskeleme bazı olguları fazla kolay hâle getirdiğinden, sonda kümeleri zorluk dengesi
+gözetilerek (ör. temel kaybı hedef bir aralığa kalibre ederek) seçilmelidir.
+
+\paragraph{(e) EV / ölü özellik ödünleşimi.}
+Tablo~\ref{tab:sae}'deki iki koşu, sözlük boyutunun yorumlanabilirlik üzerindeki etkisini
+ölçer: küçük sözlük ölü özellik oranını \%77,6'dan \%62,7'ye düşürürken açıklanan varyansı
+0,972'den 0,963'e indirir. Bu, makalenin sınırının sayısal ifadesidir: mevcut 54.005 token
+ile 512 özellikli sözlüğün bile üçte ikisi hiç kullanılmamaktadır.
+
+\paragraph{(f) İstatistiksel güç.}
+Değerlendirme tek tohumludur, sonda kümeleri 12'şer cümledir ve hiçbir anlamlılık testi
+yapılmamıştır. 16 özellik $\times$ 8 olgu matrisindeki sıralamalar için bootstrap güven
+aralığı ve permütasyon testi zorunludur; bu nedenle sayısal sonuçlar keşifsel (exploratory)
+olarak değerlendirilmelidir.
+
+\subsection{Geçerlilik tehditleri}
+\begin{itemize}
+  \item \textbf{İç geçerlilik:} Korpus sentetik ve şablon tabanlıdır. Sonuçlar, modelin bu
+yapay dağılımdaki davranışını ölçer; doğal metindeki dağılım farklı olabilir.
+  \item \textbf{Ölçüm geçerliliği:} Benimsediğimiz $\Delta$loss, \emph{olgu} düzeyinde bir
+tek-token maske kaybıdır; bir özelliğin o olguyu temsil ettiğine dair tek kanıt değildir.
+  \item \textbf{Dış geçerlilik:} Tek model (DistilBERT-TR, 6 katman), tek katman ($l=5$) ve tek
+tohum; sonuçlar daha büyük modellere veya üretken (decoder-only) modellere genellenemez.
+  \item \textbf{Sonuç geçerliliği:} Anlamlılık testi yok; 16 özellikten çıkarılan oranlar
+küçük örneklemlidir.
+  \item \textbf{Yapı geçerliliği:} \emph{unlu-uyumu} etiketi yalnızca son ünlünün sınıfına
+bakar; ek türü, kişi, zaman ve bileşik yapı gibi diğer morfosentaktik özellikleri kapsamaz.
+\end{itemize}
+\subsection{İyileştirme önerileri}
+\begin{enumerate}[label=\textbf{\arabic*.},itemsep=2pt]
+  \item \textbf{Olgu izolasyonu (minimal çiftler).} Olumsuzluk için nesnesiz (geçişsiz)
+  şablonlar kullanmak (\emph{Ali gelmedi} / \emph{Ali geldi}), soru için tek ek içeren
+  tümceler kurmak; böylece belirtme eki ile karışma ortadan kalkar ve nedensel etiketler
+  anlam kazanır. Bu değişikliğin en büyük tek etkiye sahip olması beklenir.
+  \item \textbf{Katman karşılaştırması.} Aynı hattı $l\in\{2,4,6\}$ için üç kez koşmak;
+  yapılandırmadaki tek bir alanı değiştirmek yeterlidir ve RQ2'yi doğrudan yanıtlar.
+  \item \textbf{Hedefe özgü ve norm-kontrollu yönlendirme.} Yönü yalnızca hedef token
+  pozisyonuna eklemek, $\alpha\in[1,8]$ taraması yapmak ve rastgele/ortogonal yön kontrol
+  gruplarını raporlamak.
+  \item \textbf{Ölü özellik sorunu.} Gao ve ark. (2024)'nin ölü özellik yeniden örnekleme
+  ek kaybını uygulamak; ayrıca sözlük boyutu için 256/512/1024/2048 taraması yapmak.
+  \item \textbf{İstatistiksel sağlamlaştırma.} En az 5 tohum, bootstrap güven aralığı ve
+  permütasyon testi; özgüllük değerleri için de aralık raporlamak.
+  \item \textbf{İnsan değerlendirmesi.} 100 özelliğin iki kişi tarafından etiketlenmesi ve
+  Cohen $\kappa$; otomatik etiketlerin kesinliğinin ölçülmesi.
+  \item \textbf{Doğal metin ve ikinci dil.} Türkçe Vikipedi'den toplanan gerçek korpusla
+  tekrar; ardından aynı olguları İngilizce'de sınayarak \emph{özellik paylaşımı} sorusunu
+  yanıtlamak (motor dilbilgisi özellikleri diller arasında ortak mı?).
+\end{enumerate}
+
+\section{Sonuç ve Gelecek Çalışmalar}
+Bu çalışmada, küçük bir Türkçe dil modelinin iç aktivasyonları TopK-SAE ile ayrıştırılmış;
+54.005 token'lık aktivasyon kümesi üzerinde 512 sözlüklü bir SAE'nin
+aktivasyon varyansının \%96,3'ünü açıkladığı gösterilmiştir. Atlas, soru eki, belirtme hâli,
+geçmiş zaman eki ve ünlü uyumu gibi olguları tetikleyen özellikler açığa çıkarmıştır.
+Nedensel testlerde \texttt{f0417} özelliği belirtme hâli kümesinde en yüksek ablasyon etkisini
+(özgüllük 0,97) göstermiş; böylece bir özelliğin yalnızca korelasyonel değil, nedensel olarak
+da anlamlı olduğu gösterilmiştir.
+
+Çalışmanın en önemli dersi metodolojiktir: sonuçlar, maskeleme stratejisinin (rastgele vs.
+hedefli), etiket tanımının (token vs. olgu) ve probe tasarımının (etiket sızıntısı,
+doygunluk) doğrudan fonksiyonudur. Bu nedenle gelecek çalışmada öncelik, minimal çiftlerle
+kurulmuş, izole edilmiş olgu kümeleri ve çok tohumlu istatistiksel değerlendirmedir. Ardından
+katman karşılaştırması, doğal metin ve diller arası özellik paylaşımı deneyleri gelecektir.
+
+\paragraph{Beyan.} Bu raporun kod, deney ve yazım aşamalarında yapay zekâ destekli araçlardan
+faydalanılmıştır; rapordaki tüm sayısal sonuçlar depodaki kod çalıştırılarak üretilmiş ve
+doğrulanmıştır. Kod ve sonuç dosyaları açık kaynaktadır:
+\url{https://github.com/karonextteam/ic-harita}.
+
+\begin{thebibliography}{99}
+\bibitem{alammar2024} J. Alammar and M. Grootendorst, \emph{Hands-On Large Language Models}.
+  O'Reilly Media, 2024.
+\bibitem{vaswani2017} A. Vaswani, N. Shazeer, N. Parmar et al., ``Attention Is All You Need'',
+  NeurIPS, 2017.
+\bibitem{sanh2019} V. Sanh, L. Debut, J. Chaumond, T. Wolf, ``DistilBERT, a distilled version of
+  BERT: smaller, faster, cheaper and lighter'', arXiv:1910.01108, 2019.
+\bibitem{schweter2020} S. Schweter, ``BERTurk: BERT models for Turkish and transformer
+  pipelines for Turkish NLP'', LREC, 2020.
+\bibitem{tenney2019} I. Tenney, D. Das, E. Pavlick, ``BERT Rediscovers the Classical NLP
+  Pipeline'', ACL, 2019.
+\bibitem{hewitt2019} J. Hewitt, C. D. Manning, ``A Structural Probe for Finding Syntax in Word
+  Representations'', NAACL, 2019.
+\bibitem{rogers2020} A. Rogers, O. Kovaleva, A. Rumshisky, ``A Primer in BERTology: What We Know
+  About How BERT Works'', TACL, 2020.
+\bibitem{cunningham2023} H. Cunningham, A. Ewart, L. Riggs, R. Huben, S. Sharkey, ``Sparse
+  Autoencoders Find Highly Interpretable Features in Language Models'', arXiv:2309.08600, 2023.
+\bibitem{bricken2023} T. Bricken et al., ``Towards Monosemanticity: Decomposing Language Models
+  With Dictionary Learning'', Transformer Circuits Thread, Anthropic, 2023.
+\bibitem{templeton2024} A. Templeton et al., ``Scaling Monosemanticity: Extracting
+  Interpretable Features from Claude 3 Sonnet'', Transformer Circuits Thread, Anthropic, 2024.
+\bibitem{gao2024} L. Gao, T. D. la Tour, T. Tillman, G. Goh, N. Troll, ``Scaling and Evaluating
+  Sparse Autoencoders'', arXiv:2406.04093, 2024.
+\bibitem{lieberum2024} T. Lieberum et al., ``Gemma Scope: Open Sparse Autoencoders Everywhere All
+  At Once on Gemma 2'', arXiv:2408.05147, 2024.
+\bibitem{zou2023} A. Zou et al., ``Representation Engineering: A Top-Down Approach to AI
+  Transparency'', arXiv:2310.01405, 2023.
+\bibitem{marks2023} S. Marks, M. Tegmark, ``The Geometry of Truth: Emergent Linear Structure in
+  Large Language Model Representations of True/False Datasets'', arXiv:2310.06824, 2023.
+\bibitem{clas2026} R. Pokharel, A. Agrawal, T. Nagar, ``Cross-Lingual Activation Steering for
+  Multilingual Language Models'', INLG 2026, arXiv:2601.16390.
+\bibitem{langsteer2026} ``Target-Language Generation in Multilingual Models: Activation Steering
+  and Optimal Control'', EMNLP 2026, arXiv:2609.16967.
+\bibitem{confab2026} V. Kazei, ``Geometry of Confabulation and Refusal in Small Language
+  Models'', arXiv:2611.01272, 2026.
+\bibitem{sideeffect2026} E. Duan et al., ``Pre-Intervention Prediction of Sparse Autoencoder
+  Steering Side Effects'', arXiv:2606.08365, 2026.
+\bibitem{refatlas2026} R. Wu, T. Che, ``Reference Feature Atlases for Mechanistic Auditing of
+  Language Models'', arXiv:2607.22570, 2026.
+\bibitem{afm2026} M. A. Aytekin, E. Kıymık, ``An Optimized Tokenization Method for Turkish Based
+  on Frequency and Morphological Rules'', arXiv:2612.32311, 2026.
+\bibitem{tokensmeaning2026} ``Tokens with Meaning: A Hybrid Tokenization Approach for Turkish'',
+  arXiv:2508.14292, 2025.
+\end{thebibliography}
+
+\appendix
+\section{Komutlar ve Tekrarlanabilirlik}
+\begin{lstlisting}[language=bash,caption={Hattin bastan sona calistirilmasi.},label={lst:run}]
+git clone https://github.com/karonextteam/ic-harita.git
+cd ic-harita
+py -m pip install -r requirements.txt
+powershell -File scripts/download_model.ps1      # modeli models/distilbert-tr altina indirir
+py run_all.py --model models/distilbert-tr      # korpus - aktivasyon - SAE - atlas - nedensel - rapor
+py -m pytest -q                                 # 16 test
+\end{lstlisting}
+
+\end{document}

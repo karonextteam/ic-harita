@@ -107,7 +107,7 @@ GPU gerekmez; tüm hat CPU'da birkaç dakikada çalışır.
 | Korpus | 7.758 etiketli cümle, 8 olgu |
 | Aktivasyon | 54.005 token × 768 boyut |
 | TopK-SAE (512 sözlük, k=16) | açıklanan varyans **0.963**, L0 = 16, ölü özellik 321/512 |
-| Atlas | 15 özellikten 12'si morfolojik olarak etiketlendi |
+| Atlas | en çok kullanılan 15 özellikten 9'u ünlü uyumu, 1'i ek (belirtme) etiketiyle |
 | Nedensel | ablasyon + steering, 16 özellik × 8 olgu |
 
 ### Bulunan örnek özellikler
