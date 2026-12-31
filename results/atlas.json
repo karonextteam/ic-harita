@@ -1,0 +1,8318 @@
+[
+  {
+    "feature": 0,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 1,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.31678661704063416,
+    "top_tokens": [
+      "."
+    ],
+    "top_texts": [
+      "Kadın bebekler aldı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 2,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 3,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 4,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 5,
+    "usage": 0.029349134339413017,
+    "max_activation": 10.343161582946777,
+    "top_tokens": [
+      "taşıdı",
+      "taşıdı",
+      "taşıdı",
+      "taşıdı",
+      "taşıdı",
+      "taşıdı"
+    ],
+    "top_texts": [
+      "Ali sözü taşıdı.",
+      "Kadın sözü taşıdı.",
+      "Murat sözü taşıdı.",
+      "Öğretmen sözü taşıdı.",
+      "Çocuk sözü taşıdı.",
+      "Kedi sözü taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 6,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 7,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 8,
+    "usage": 0.05903157115081937,
+    "max_activation": 7.310388565063477,
+    "top_tokens": [
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı"
+    ],
+    "top_texts": [
+      "Ali evi satmadı.",
+      "Murat evi satmadı.",
+      "Ayşe evi satmadı.",
+      "Zeynep evi satmadı.",
+      "Zeynep kalemi satmadı.",
+      "Murat arabayı satmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 9,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 10,
+    "usage": 0.019572261827608555,
+    "max_activation": 10.419814109802246,
+    "top_tokens": [
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü"
+    ],
+    "top_texts": [
+      "Kedi gülü açtı mı?",
+      "Kedi gülü aldı mı?",
+      "Öğrenci gülü açtı mı?",
+      "Kedi gülü okudu mu?",
+      "Kedi gülü almadı.",
+      "Kedi gülü aldı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 11,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 12,
+    "usage": 0.14367188223312657,
+    "max_activation": 7.359069347381592,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam köpeği aldı.",
+      "Adam köpeği almadı.",
+      "Adam köpeği taşıdı.",
+      "Adam arabayı almadı.",
+      "Adam köpeği sattı.",
+      "Adam arabayı aldı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 13,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 14,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 15,
+    "usage": 0.8563466345708731,
+    "max_activation": 14.367189407348633,
+    "top_tokens": [
+      "okudu",
+      "okudu",
+      "okudu",
+      "okudu",
+      "okudu",
+      "okudu"
+    ],
+    "top_texts": [
+      "Ayşe kitaplar okudu.",
+      "Zeynep kitaplar okudu.",
+      "Murat kitaplar okudu.",
+      "Çocuk kitaplar okudu.",
+      "Öğretmen kitaplar okudu.",
+      "Öğrenci kitaplar okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 16,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 17,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 18,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.4019337594509125,
+    "top_tokens": [
+      "arabalar"
+    ],
+    "top_texts": [
+      "Öğretmen arabalar buldu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 19,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 20,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 21,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 22,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 23,
+    "usage": 0.17713174706045737,
+    "max_activation": 7.826937675476074,
+    "top_tokens": [
+      "mu",
+      "mu",
+      "mu",
+      "mu",
+      "mu",
+      "mu"
+    ],
+    "top_texts": [
+      "Murat kağıdı okudu mu?",
+      "Ali kuşu okudu mu?",
+      "Kedi evi okudu mu?",
+      "Murat çiçeği okudu mu?",
+      "Murat kuşu okudu mu?",
+      "Kedi kalemi okudu mu?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 24,
+    "usage": 0.14380149986112398,
+    "max_activation": 4.773386001586914,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Öğretmen köyü açtı mı?",
+      "Ali köyü açtı mı?",
+      "Ali çiçeği açtı mı?",
+      "Öğrenci köyü açtı mı?",
+      "Öğretmen köyü taşıdı mı?",
+      "Ali köyü taşıdı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 25,
+    "usage": 0.00033330247199333396,
+    "max_activation": 6.0758161544799805,
+    "top_tokens": [
+      "gözde",
+      "gözde",
+      "gözde",
+      "gözde",
+      "gözde",
+      "gözde"
+    ],
+    "top_texts": [
+      "Gözüm gözde durdu.",
+      "Kedi gözde durdu.",
+      "Ayşe gözde durdu.",
+      "Zeynep gözde durdu.",
+      "Murat gözde durdu.",
+      "Öğrenci gözde durdu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 26,
+    "usage": 0.02584945838348301,
+    "max_activation": 9.51497745513916,
+    "top_tokens": [
+      "durdu",
+      "durdu",
+      "durdu",
+      "durdu",
+      "durdu",
+      "durdu"
+    ],
+    "top_texts": [
+      "Murat çiçekte durdu.",
+      "Murat gülde durdu.",
+      "Ayşe çiçekte durdu.",
+      "Çocuk çiçekte durdu.",
+      "Zeynep çiçekte durdu.",
+      "Öğretmen çiçekte durdu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 27,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 28,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 29,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.13930805027484894,
+    "top_tokens": [
+      "baktı"
+    ],
+    "top_texts": [
+      "Kadın kağıda baktı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 30,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 31,
+    "usage": 0.0016479955559670402,
+    "max_activation": 1.707098364830017,
+    "top_tokens": [
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma"
+    ],
+    "top_texts": [
+      "Öğretmen sözü okumadı.",
+      "Adam sözü okumadı.",
+      "Murat sözü okumadı.",
+      "Öğrenci sözü okumadı.",
+      "Ali sözü okumadı.",
+      "Kadın sözü okumadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 32,
+    "usage": 0.1780946208684381,
+    "max_activation": 8.054032325744629,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Zeynep kağıdı boyadı.",
+      "Ali masayı boyadı.",
+      "Zeynep masayı boyadı.",
+      "Zeynep kalemi boyadı.",
+      "Zeynep masayı görmedi.",
+      "Zeynep masayı yıkadı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 33,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 34,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 35,
+    "usage": 0.00275900379594482,
+    "max_activation": 6.108933448791504,
+    "top_tokens": [
+      "köpek",
+      "köpek",
+      "köpek",
+      "köpek",
+      "köpek",
+      "köpek"
+    ],
+    "top_texts": [
+      "Zeynep köpekten geldi.",
+      "Ayşe köpekten geldi.",
+      "Murat köpekten geldi.",
+      "Zeynep köpekte durdu.",
+      "Ayşe köpekte durdu.",
+      "Murat köpekte durdu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 36,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 37,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 38,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 39,
+    "usage": 0.03429312100731414,
+    "max_activation": 7.322957992553711,
+    "top_tokens": [
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı"
+    ],
+    "top_texts": [
+      "Çocuk evi aldı mı?",
+      "Kedi kağıdı boyadı mı?",
+      "Öğrenci evi aldı mı?",
+      "Çocuk kağıdı boyadı mı?",
+      "Murat kağıdı boyadı mı?",
+      "Öğrenci kalemi aldı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 40,
+    "usage": 0.0009443570039811129,
+    "max_activation": 8.208115577697754,
+    "top_tokens": [
+      "kuş",
+      "kuş",
+      "kuş",
+      "kuş",
+      "kuş",
+      "kuş"
+    ],
+    "top_texts": [
+      "Öğrenci kuşa baktı.",
+      "Öğretmen kuşta durdu.",
+      "Öğretmen kuşa baktı.",
+      "Öğrenci kuşta durdu.",
+      "Öğrenci kuştan geldi.",
+      "Öğretmen kuştan geldi."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 0.333
+  },
+  {
+    "feature": 41,
+    "usage": 0.012017405795759653,
+    "max_activation": 12.05435848236084,
+    "top_tokens": [
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü"
+    ],
+    "top_texts": [
+      "Adam sözü aldı.",
+      "Adam sözü buldu.",
+      "Adam sözü almadı.",
+      "Adam sözü aldı mı?",
+      "Kadın sözü buldu.",
+      "Kadın sözü aldı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 42,
+    "usage": 0.14078326080918432,
+    "max_activation": 3.221237897872925,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Adam sözü açtı mı?",
+      "Adam masayı aldı mı?",
+      "Adam arabayı aldı mı?",
+      "Adam masayı buldu mu?",
+      "Adam kitabı buldu mu?",
+      "Adam arabayı açtı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 43,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 44,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 45,
+    "usage": 0.01755393019164892,
+    "max_activation": 11.327919960021973,
+    "top_tokens": [
+      "deniz",
+      "deniz",
+      "deniz",
+      "deniz",
+      "deniz",
+      "deniz"
+    ],
+    "top_texts": [
+      "Adam denizler buldu.",
+      "Adam denizler okudu.",
+      "Adam denizler gördü.",
+      "Kadın denizler gördü.",
+      "Öğretmen denizler okudu.",
+      "Kadın denizler buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 46,
+    "usage": 0.10252754374594945,
+    "max_activation": 7.336575984954834,
+    "top_tokens": [
+      "evi",
+      "evi",
+      "evi",
+      "evi",
+      "evi",
+      "evi"
+    ],
+    "top_texts": [
+      "Ayşe evi aldı.",
+      "Zeynep evi aldı.",
+      "Ali evi aldı.",
+      "Ayşe evi sattı.",
+      "Zeynep evi sattı.",
+      "Murat evi sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 47,
+    "usage": 0.03371910008332562,
+    "max_activation": 9.067846298217773,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Kedi çiçeği açtı mı?",
+      "Çocuk çiçeği açtı mı?",
+      "Kedi çiçeği aldı mı?",
+      "Kadın çiçeği açtı mı?",
+      "Öğrenci çiçeği açtı mı?",
+      "Çocuk çiçeği aldı mı?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 48,
+    "usage": 0.11130450884177391,
+    "max_activation": 7.4413909912109375,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Adam kapıya baktı.",
+      "Adam kapıyı gördü.",
+      "Adam arabaya baktı.",
+      "Adam kapıda durdu.",
+      "Adam masayı gördü.",
+      "Adam arabayı gördü."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 49,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 50,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 51,
+    "usage": 0.014850476807702991,
+    "max_activation": 10.400016784667969,
+    "top_tokens": [
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen"
+    ],
+    "top_texts": [
+      "Öğretmen köpeği gördü.",
+      "Öğretmen bebekler gördü.",
+      "Öğretmen bebekler okudu.",
+      "Öğretmen köpeği buldu.",
+      "Öğretmen bebeği gördü.",
+      "Öğretmen bebekler açtı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 52,
+    "usage": 0.14385705027312287,
+    "max_activation": 4.185635566711426,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Adam gülü boyadı.",
+      "Kedi kapıyı boyadı.",
+      "Kedi masayı boyadı.",
+      "Kedi gülü boyadı.",
+      "Adam gülü yıkadı.",
+      "Adam üzümü boyadı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 53,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 54,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 55,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.28479012846946716,
+    "top_tokens": [
+      "##madı"
+    ],
+    "top_texts": [
+      "Öğretmen kağıdı satmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 56,
+    "usage": 0.11276733635774465,
+    "max_activation": 8.556421279907227,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Öğretmen çiçekler gördü.",
+      "Ayşe çiçekler gördü.",
+      "Öğretmen üzümler gördü.",
+      "Öğrenci çiçekler gördü.",
+      "Öğrenci üzümler gördü.",
+      "Zeynep çiçekler gördü."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 57,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 58,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.09875630587339401,
+    "top_tokens": [
+      "##ar"
+    ],
+    "top_texts": [
+      "Öğretmen masalar açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 59,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 60,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 61,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 62,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 63,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 64,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 65,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 66,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 67,
+    "usage": 0.1145449495417091,
+    "max_activation": 6.705134391784668,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Çocuk köyler yıkadı.",
+      "Kedi köyler yıkadı.",
+      "Kedi köyler boyadı.",
+      "Kedi denizler boyadı.",
+      "Kadın köyler yıkadı.",
+      "Çocuk köyler boyadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 68,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 69,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 70,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 71,
+    "usage": 0.008073326543838534,
+    "max_activation": 13.060077667236328,
+    "top_tokens": [
+      "masal",
+      "masal",
+      "masal",
+      "masal",
+      "masal",
+      "masal"
+    ],
+    "top_texts": [
+      "Murat masalar yıkadı.",
+      "Murat masalar boyadı.",
+      "Ayşe masalar yıkadı.",
+      "Ayşe masalar boyadı.",
+      "Adam masalar yıkadı.",
+      "Ali masalar yıkadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 72,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 73,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 74,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 75,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 76,
+    "usage": 0.1016202203499676,
+    "max_activation": 7.0834808349609375,
+    "top_tokens": [
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen",
+      "Öğretmen"
+    ],
+    "top_texts": [
+      "Öğretmen gözü okudu mu?",
+      "Öğretmen gözü okudu.",
+      "Öğretmen gözü taşıdı mı?",
+      "Öğretmen evi okudu mu?",
+      "Öğretmen gözü açtı mı?",
+      "Öğretmen gözü okumadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 77,
+    "usage": 0.002647902971947042,
+    "max_activation": 6.992651462554932,
+    "top_tokens": [
+      "kalem",
+      "kalem",
+      "kalem",
+      "kalem",
+      "kalem",
+      "kalem"
+    ],
+    "top_texts": [
+      "Kedi kalemler yıkadı.",
+      "Kedi kalemler boyadı.",
+      "Kedi kalemler okudu.",
+      "Kedi kalemler gördü.",
+      "Kadın kalemler yıkadı.",
+      "Kadın kalemler boyadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 78,
+    "usage": 0.059216739190815666,
+    "max_activation": 5.484076023101807,
+    "top_tokens": [
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "taşıdı"
+    ],
+    "top_texts": [
+      "Çocuk köyü açtı.",
+      "Öğretmen köyü açtı.",
+      "Kadın köyü açtı.",
+      "Öğrenci köyü açtı.",
+      "Kedi köyü açtı.",
+      "Çocuk köyü taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 79,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 80,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 81,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 82,
+    "usage": 0.14385705027312287,
+    "max_activation": 5.740972995758057,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Yolum yolda durdu.",
+      "Sözüm sözde durdu.",
+      "Kadın köyler sakladı.",
+      "Kitabım kitapta durdu.",
+      "Kadın kalemler sakladı.",
+      "Murat kalemler sakladı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "possessive",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 83,
+    "usage": 0.18555689288028887,
+    "max_activation": 9.14339828491211,
+    "top_tokens": [
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep"
+    ],
+    "top_texts": [
+      "Zeynep evler gördü.",
+      "Zeynep evler buldu.",
+      "Zeynep denizi gördü.",
+      "Zeynep evler açtı.",
+      "Zeynep kağıtlar gördü.",
+      "Zeynep arabalar gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 84,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 85,
+    "usage": 0.03725580964725488,
+    "max_activation": 10.296722412109375,
+    "top_tokens": [
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı"
+    ],
+    "top_texts": [
+      "Zeynep masayı taşıdı.",
+      "Öğretmen masayı taşıdı.",
+      "Zeynep masayı okudu.",
+      "Murat masayı taşıdı.",
+      "Adam masayı taşıdı.",
+      "Öğretmen masayı okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 86,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 87,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 88,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 89,
+    "usage": 0.0019627812239607443,
+    "max_activation": 6.927228927612305,
+    "top_tokens": [
+      "evler",
+      "evler",
+      "evler",
+      "evler",
+      "evler",
+      "evler"
+    ],
+    "top_texts": [
+      "Adam evler aldı.",
+      "Adam evler gördü.",
+      "Öğrenci evler aldı.",
+      "Öğretmen evler aldı.",
+      "Adam evler açtı.",
+      "Kedi evler gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 90,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 91,
+    "usage": 0.14424590315711508,
+    "max_activation": 4.858227252960205,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Kadın kaleme baktı.",
+      "Kalemim kalemde durdu.",
+      "Sözüm sözde durdu.",
+      "Kadın kitapta durdu.",
+      "Ali gözler açtı.",
+      "Ali kalemde durdu."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "possessive",
+    "phenomenon_purity": 0.333
+  },
+  {
+    "feature": 92,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 93,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 94,
+    "usage": 0.07338209425053235,
+    "max_activation": 7.055942058563232,
+    "top_tokens": [
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı"
+    ],
+    "top_texts": [
+      "Öğrenci kapıyı açtı mı?",
+      "Kedi kapıyı açtı mı?",
+      "Çocuk kapıyı açtı mı?",
+      "Öğretmen kapıyı açtı mı?",
+      "Kadın kapıyı açtı mı?",
+      "Murat kapıyı açtı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 95,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 96,
+    "usage": 0.025460605499490786,
+    "max_activation": 8.677340507507324,
+    "top_tokens": [
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı"
+    ],
+    "top_texts": [
+      "Ali denizi boyadı mı?",
+      "Ali gülü boyadı mı?",
+      "Adam üzümü boyadı mı?",
+      "Ali üzümü boyadı mı?",
+      "Zeynep üzümü boyadı mı?",
+      "Ali yolu boyadı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 97,
+    "usage": 0.29936117026201275,
+    "max_activation": 12.534335136413574,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Öğrenci gözü saklamadı.",
+      "Öğrenci kalemi saklamadı.",
+      "Çocuk gözü saklamadı.",
+      "Öğrenci sözü saklamadı.",
+      "Kedi gözü saklamadı.",
+      "Öğrenci kitabı saklamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 98,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 99,
+    "usage": 0.07593741320248125,
+    "max_activation": 6.328380584716797,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Çocuk kitabı okudu.",
+      "Kadın kitabı okudu.",
+      "Kadın köyü okudu.",
+      "Çocuk köyü okudu.",
+      "Ali köyü okudu.",
+      "Çocuk kağıdı okudu."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 100,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 101,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 102,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 103,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 104,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 105,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 106,
+    "usage": 0.035089343579298216,
+    "max_activation": 8.165989875793457,
+    "top_tokens": [
+      "Çocuk",
+      "Çocuk",
+      "Çocuk",
+      "Çocuk",
+      "Çocuk",
+      "Çocuk"
+    ],
+    "top_texts": [
+      "Çocuk kitaplar okudu.",
+      "Çocuk arabalar okudu.",
+      "Çocuk arabalar aldı.",
+      "Çocuk arabalar açtı.",
+      "Çocuk kitaplar aldı.",
+      "Çocuk sözler taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 107,
+    "usage": 0.46532728451069344,
+    "max_activation": 11.32825756072998,
+    "top_tokens": [
+      "köpeği",
+      "sözü",
+      "sözü",
+      "köpeği",
+      "köpeği",
+      "sözü"
+    ],
+    "top_texts": [
+      "Kedi köpeği gördü.",
+      "Murat sözü gördü.",
+      "Öğretmen sözü gördü.",
+      "Kedi köpeği yıkadı.",
+      "Kedi köpeği buldu.",
+      "Adam sözü gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 108,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 109,
+    "usage": 0.0247199333395056,
+    "max_activation": 11.534791946411133,
+    "top_tokens": [
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı"
+    ],
+    "top_texts": [
+      "Öğrenci kapılar aldı.",
+      "Adam kapılar aldı.",
+      "Öğretmen kapılar aldı.",
+      "Öğrenci yollar aldı.",
+      "Murat yollar aldı.",
+      "Öğretmen çiçekler aldı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 110,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 111,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 112,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 113,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 114,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 115,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 116,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 117,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 118,
+    "usage": 0.014424590315711508,
+    "max_activation": 4.86313009262085,
+    "top_tokens": [
+      "Öğretmen",
+      "Çocuk",
+      "Öğretmen",
+      "Murat",
+      "Ali",
+      "Çocuk"
+    ],
+    "top_texts": [
+      "Öğretmen köyü taşıdı.",
+      "Çocuk köyü aldı.",
+      "Öğretmen köyü okudu.",
+      "Murat köyü aldı mı?",
+      "Ali köyü açtı.",
+      "Çocuk köyü taşıdı."
+    ],
+    "auto_label": "token:Öğretmen",
+    "harmony_purity": 0.5,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 119,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 120,
+    "usage": 0.006462364595870753,
+    "max_activation": 12.610486030578613,
+    "top_tokens": [
+      "##de",
+      "##de",
+      "##de",
+      "##de",
+      "##de",
+      "##de"
+    ],
+    "top_texts": [
+      "Adam gülde durdu.",
+      "Çocuk gülde durdu.",
+      "Kadın gülde durdu.",
+      "Adam kalemde durdu.",
+      "Kedi gülde durdu.",
+      "Öğretmen kalemde durdu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 121,
+    "usage": 0.06153133969076938,
+    "max_activation": 6.551193714141846,
+    "top_tokens": [
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep"
+    ],
+    "top_texts": [
+      "Zeynep sözler taşıdı.",
+      "Zeynep sözler okudu.",
+      "Zeynep sözler aldı.",
+      "Zeynep kağıdı taşıdı.",
+      "Zeynep kağıdı okudu.",
+      "Zeynep sözler buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 122,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 123,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 124,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 125,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 126,
+    "usage": 0.059550041662809,
+    "max_activation": 10.976083755493164,
+    "top_tokens": [
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü"
+    ],
+    "top_texts": [
+      "Kedi kağıdı gördü.",
+      "Çocuk kağıdı gördü.",
+      "Murat kağıdı gördü mü?",
+      "Kedi kağıdı gördü mü?",
+      "Murat kağıdı gördü.",
+      "Öğrenci kağıdı gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 127,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 128,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 129,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 130,
+    "usage": 0.0003147856679937043,
+    "max_activation": 0.9021519422531128,
+    "top_tokens": [
+      "evler",
+      "sözü",
+      "gül",
+      ".",
+      ".",
+      "gül"
+    ],
+    "top_texts": [
+      "Ali evler okudu.",
+      "Ali sözü okudu.",
+      "Ali gülden geldi.",
+      "Kedi köyü taşıdı.",
+      "Ali köyü taşıdı.",
+      "Ali gülü almadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 131,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 132,
+    "usage": 0.322099805573558,
+    "max_activation": 9.314579010009766,
+    "top_tokens": [
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı"
+    ],
+    "top_texts": [
+      "Kadın kapıyı sattı mı?",
+      "Adam kapıyı sattı mı?",
+      "Çocuk kapıyı sattı mı?",
+      "Kadın kapıyı satmadı.",
+      "Kadın kapıyı almadı.",
+      "Çocuk kapıyı satmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 133,
+    "usage": 0.005758726043884825,
+    "max_activation": 8.795463562011719,
+    "top_tokens": [
+      "sözler",
+      "sözler",
+      "sözler",
+      "sözler",
+      "sözler",
+      "sözler"
+    ],
+    "top_texts": [
+      "Öğrenci sözler okudu.",
+      "Kadın sözler taşıdı.",
+      "Kadın sözler açtı.",
+      "Öğrenci sözler taşıdı.",
+      "Öğrenci sözler gördü.",
+      "Öğrenci sözler sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 134,
+    "usage": 0.038737153967225255,
+    "max_activation": 4.533292770385742,
+    "top_tokens": [
+      "##ta",
+      "##ta",
+      "##ta",
+      "##ta",
+      "açtı",
+      "açtı"
+    ],
+    "top_texts": [
+      "Murat kuşta durdu.",
+      "Zeynep kuşta durdu.",
+      "Ayşe kuşta durdu.",
+      "Ali kuşta durdu.",
+      "Ali köpekler açtı.",
+      "Zeynep kuşu açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 135,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 136,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 137,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 138,
+    "usage": 0.0721599851865568,
+    "max_activation": 9.253175735473633,
+    "top_tokens": [
+      "boya",
+      "boya",
+      "boya",
+      "boya",
+      "boya",
+      "boya"
+    ],
+    "top_texts": [
+      "Adam denizler boyadı.",
+      "Ali denizler boyadı.",
+      "Murat denizler boyadı.",
+      "Öğrenci denizler boyadı.",
+      "Adam güller boyadı.",
+      "Ayşe denizler boyadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 139,
+    "usage": 0.009443570039811128,
+    "max_activation": 9.983539581298828,
+    "top_tokens": [
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe"
+    ],
+    "top_texts": [
+      "Öğretmen çiçeğe baktı.",
+      "Adam çiçeğe baktı.",
+      "Çocuk çiçeğe baktı.",
+      "Ayşe çiçeğe baktı.",
+      "Zeynep çiçeğe baktı.",
+      "Kadın çiçeğe baktı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 140,
+    "usage": 0.02494213498750116,
+    "max_activation": 12.191802978515625,
+    "top_tokens": [
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü"
+    ],
+    "top_texts": [
+      "Adam gülü gördü.",
+      "Adam gülü okudu.",
+      "Adam gülü taşıdı.",
+      "Adam gülü aldı.",
+      "Adam gülü almadı.",
+      "Adam gülü okumadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 141,
+    "usage": 0.14593093232108137,
+    "max_activation": 8.154911994934082,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Kedi evden geldi.",
+      "Kedi arabadan geldi.",
+      "Kedi köpekten geldi.",
+      "Kedi evi aldı.",
+      "Çocuk köpekten geldi.",
+      "Kedi çiçekten geldi."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 142,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 143,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 144,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 145,
+    "usage": 0.007573372835848533,
+    "max_activation": 8.427186012268066,
+    "top_tokens": [
+      "mu",
+      "mu",
+      "mu",
+      "mu",
+      "mu",
+      "mu"
+    ],
+    "top_texts": [
+      "Ayşe kapıyı okudu mu?",
+      "Zeynep kapıyı okudu mu?",
+      "Murat kapıyı okudu mu?",
+      "Ali kapıyı okudu mu?",
+      "Zeynep evi okudu mu?",
+      "Zeynep arabayı okudu mu?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 146,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 147,
+    "usage": 0.0074252384038514955,
+    "max_activation": 7.286121368408203,
+    "top_tokens": [
+      "kuşlar",
+      "kuşlar",
+      "kuşlar",
+      "kuşlar",
+      "kuşlar",
+      "kuşlar"
+    ],
+    "top_texts": [
+      "Çocuk kuşlar taşıdı.",
+      "Çocuk kuşlar okudu.",
+      "Çocuk kuşlar aldı.",
+      "Çocuk kuşlar açtı.",
+      "Öğrenci kuşlar sattı.",
+      "Öğrenci kuşlar taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 148,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 149,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 150,
+    "usage": 0.09262105360614759,
+    "max_activation": 9.047439575195312,
+    "top_tokens": [
+      "arabalar",
+      "kuşlar",
+      "evler",
+      "bebekler",
+      "kuşlar",
+      "gözler"
+    ],
+    "top_texts": [
+      "Murat arabalar okudu.",
+      "Murat kuşlar okudu.",
+      "Murat evler okudu.",
+      "Murat bebekler okudu.",
+      "Murat kuşlar aldı.",
+      "Murat gözler okudu."
+    ],
+    "auto_label": "token:arabalar",
+    "harmony_purity": 0.5,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 151,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 152,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.22497886419296265,
+    "top_tokens": [
+      "."
+    ],
+    "top_texts": [
+      "Kadın köyler sakladı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 153,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 154,
+    "usage": 3.7033607999259326e-05,
+    "max_activation": 0.2664605677127838,
+    "top_tokens": [
+      "kalemi",
+      "kalemi"
+    ],
+    "top_texts": [
+      "Çocuk kalemi taşıdı.",
+      "Çocuk kalemi sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 155,
+    "usage": 0.174650495324507,
+    "max_activation": 9.51927661895752,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Ali köyler sattı.",
+      "Kadın köyler sattı.",
+      "Murat köyler sattı.",
+      "Murat köyü sattı.",
+      "Ali köyü sattı.",
+      "Ali köyü satmadı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 156,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 157,
+    "usage": 0.14383853346912323,
+    "max_activation": 4.034690856933594,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Adam kuşa baktı.",
+      "Adam köye baktı.",
+      "Adam köpeğe baktı.",
+      "Adam köyler buldu.",
+      "Adam köyü buldu.",
+      "Adam köyler gördü."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 158,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 159,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 160,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 161,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 162,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 163,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 164,
+    "usage": 0.14370891584112583,
+    "max_activation": 5.717086315155029,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Kedi kalemi boyadı mı?",
+      "Kedi masayı boyadı mı?",
+      "Çocuk masayı boyadı mı?",
+      "Çocuk kalemi boyadı mı?",
+      "Kedi masayı sakladı mı?",
+      "Çocuk masayı sakladı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 165,
+    "usage": 0.013387649291732247,
+    "max_activation": 12.218647003173828,
+    "top_tokens": [
+      "sak",
+      "sak",
+      "sak",
+      "sak",
+      "sak",
+      "sak"
+    ],
+    "top_texts": [
+      "Ali gözler sakladı.",
+      "Murat gözler sakladı.",
+      "Öğretmen gözler sakladı.",
+      "Adam gözler sakladı.",
+      "Öğrenci gözler sakladı.",
+      "Kadın gözler sakladı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 166,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 167,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 168,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 169,
+    "usage": 0.3769465790204611,
+    "max_activation": 10.46781063079834,
+    "top_tokens": [
+      "gül",
+      "kalem",
+      "kalem",
+      "kalem",
+      "gül",
+      "gül"
+    ],
+    "top_texts": [
+      "Murat güller açtı.",
+      "Öğrenci kalemde durdu.",
+      "Öğretmen kalemden geldi.",
+      "Öğretmen kalemde durdu.",
+      "Murat güller okudu.",
+      "Ali güller açtı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 170,
+    "usage": 0.2775298583464494,
+    "max_activation": 7.220102787017822,
+    "top_tokens": [
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe"
+    ],
+    "top_texts": [
+      "Ayşe köyler yıkadı.",
+      "Ayşe köyler gördü.",
+      "Ayşe köyler boyadı.",
+      "Ayşe köyler okudu.",
+      "Ayşe köyler sakladı.",
+      "Ayşe köyler sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 171,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 172,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 173,
+    "usage": 0.026849365799463013,
+    "max_activation": 10.99282455444336,
+    "top_tokens": [
+      "##tı",
+      "##tı",
+      "##tı",
+      "##tı",
+      "##tı",
+      "##tı"
+    ],
+    "top_texts": [
+      "Kedi köpeği sattı.",
+      "Ali köyü sattı mı?",
+      "Kedi köyü sattı.",
+      "Öğretmen köpekler sattı.",
+      "Öğretmen köyü sattı mı?",
+      "Adam kapıyı sattı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 174,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 175,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 176,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 177,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 178,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 179,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 180,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 181,
+    "usage": 0.00011110082399777799,
+    "max_activation": 0.6778338551521301,
+    "top_tokens": [
+      "gül",
+      "yollar",
+      "gözler",
+      "çiçekler",
+      "gözler",
+      "gözler"
+    ],
+    "top_texts": [
+      "Kedi gülde durdu.",
+      "Kedi yollar buldu.",
+      "Kedi gözler boyadı.",
+      "Kedi çiçekler açtı.",
+      "Kedi gözler buldu.",
+      "Kadın gözler boyadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 182,
+    "usage": 0.003351541523932969,
+    "max_activation": 6.628575801849365,
+    "top_tokens": [
+      "yıkama",
+      "yıkama",
+      "yıkama",
+      "yıkama",
+      "yıkama",
+      "yıkama"
+    ],
+    "top_texts": [
+      "Kadın kitabı yıkamadı.",
+      "Çocuk kitabı yıkamadı.",
+      "Kadın yolu yıkamadı.",
+      "Adam kitabı yıkamadı.",
+      "Kadın sözü yıkamadı.",
+      "Çocuk yolu yıkamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 183,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 184,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 185,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 186,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 187,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 188,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 189,
+    "usage": 0.14357929821312843,
+    "max_activation": 3.48164439201355,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Zeynep güller okudu.",
+      "Zeynep gözler okudu.",
+      "Zeynep gülü açtı mı?",
+      "Zeynep gülü okudu.",
+      "Zeynep sözü açtı mı?",
+      "Zeynep çiçeği açtı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 190,
+    "usage": 0.06501249884269975,
+    "max_activation": 6.0968475341796875,
+    "top_tokens": [
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt"
+    ],
+    "top_texts": [
+      "Ali kağıtlar okudu.",
+      "Ali kağıtlar sakladı.",
+      "Ayşe kağıtlar okudu.",
+      "Adam kağıtlar okudu.",
+      "Ayşe kağıtlar sakladı.",
+      "Zeynep kağıtlar okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 191,
+    "usage": 0.008906582723821868,
+    "max_activation": 11.959724426269531,
+    "top_tokens": [
+      "gözü",
+      "gözü",
+      "gözü",
+      "gözü",
+      "gözü",
+      "gözü"
+    ],
+    "top_texts": [
+      "Adam gözü açmadı.",
+      "Kadın gözü açmadı.",
+      "Murat gözü açmadı.",
+      "Murat gözü satmadı.",
+      "Adam gözü açtı mı?",
+      "Öğretmen gözü açmadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 192,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 193,
+    "usage": 0.14380149986112398,
+    "max_activation": 6.535926818847656,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Köyüm köyde durdu.",
+      "Adam arabayı aldı.",
+      "Adam arabayı buldu.",
+      "Adam arabayı almadı.",
+      "Adam köyü buldu.",
+      "Adam arabalar buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 194,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 195,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 196,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 197,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 198,
+    "usage": 5.555041199888899e-05,
+    "max_activation": 0.5252648591995239,
+    "top_tokens": [
+      "kuşlar",
+      "kuşlar",
+      "taşıdı"
+    ],
+    "top_texts": [
+      "Kedi kuşlar taşıdı.",
+      "Kedi kuşlar sakladı.",
+      "Kedi kapıyı taşıdı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 199,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 200,
+    "usage": 0.008721414683825571,
+    "max_activation": 10.081172943115234,
+    "top_tokens": [
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı",
+      "kapıyı"
+    ],
+    "top_texts": [
+      "Adam kapıyı buldu.",
+      "Adam kapıyı okumadı.",
+      "Kedi kapıyı okumadı.",
+      "Adam kapıyı görmedi.",
+      "Adam kapıyı okudu.",
+      "Öğrenci kapıyı okumadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 201,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 202,
+    "usage": 0.03458938987130821,
+    "max_activation": 7.952157020568848,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Murat kapıyı açtı mı?",
+      "Zeynep gözü açtı mı?",
+      "Murat kapıyı aldı mı?",
+      "Zeynep gözü taşıdı mı?",
+      "Murat kapıyı taşıdı mı?",
+      "Zeynep gözü gördü mü?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 203,
+    "usage": 0.060272197018794556,
+    "max_activation": 10.365676879882812,
+    "top_tokens": [
+      "saklama",
+      "saklama",
+      "saklama",
+      "saklama",
+      "saklama",
+      "saklama"
+    ],
+    "top_texts": [
+      "Öğrenci köyü saklamadı.",
+      "Adam arabayı saklamadı.",
+      "Adam kapıyı saklamadı.",
+      "Öğrenci arabayı saklamadı.",
+      "Öğretmen arabayı saklamadı.",
+      "Kadın kapıyı saklamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 204,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 205,
+    "usage": 0.19629663920007406,
+    "max_activation": 7.553744792938232,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Kadın köpeği gördü mü?",
+      "Kadın bebeği gördü mü?",
+      "Ayşe köpeği gördü mü?",
+      "Kadın yolu gördü mü?",
+      "Kadın kapıyı gördü mü?",
+      "Kadın evi gördü mü?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 206,
+    "usage": 0.13485788352930284,
+    "max_activation": 8.40941333770752,
+    "top_tokens": [
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi"
+    ],
+    "top_texts": [
+      "Adam denizden geldi.",
+      "Adam gözden geldi.",
+      "Öğretmen evden geldi.",
+      "Öğretmen gözden geldi.",
+      "Adam yoldan geldi.",
+      "Öğrenci gözden geldi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 207,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 208,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 209,
+    "usage": 0.8563651513748727,
+    "max_activation": 13.512866973876953,
+    "top_tokens": [
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü",
+      "gördü"
+    ],
+    "top_texts": [
+      "Zeynep çiçeği gördü.",
+      "Zeynep kuşu gördü.",
+      "Ayşe çiçeği gördü.",
+      "Zeynep çiçeği gördü mü?",
+      "Ali çiçeği gördü.",
+      "Zeynep kalemi gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 210,
+    "usage": 0.030182390519396352,
+    "max_activation": 11.653518676757812,
+    "top_tokens": [
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat"
+    ],
+    "top_texts": [
+      "Murat kuşu okudu.",
+      "Murat gülü okudu.",
+      "Murat çiçeği görmedi.",
+      "Murat çiçeği okudu.",
+      "Murat köyü almadı.",
+      "Murat çiçeği boyamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 211,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 212,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 213,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 214,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 215,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 216,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 217,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 218,
+    "usage": 0.00027775205999444494,
+    "max_activation": 0.757134735584259,
+    "top_tokens": [
+      "##de",
+      "##de",
+      "##de",
+      "##de",
+      "##de",
+      "##de"
+    ],
+    "top_texts": [
+      "Adam kalemde durdu.",
+      "Çocuk kalemde durdu.",
+      "Öğretmen kalemde durdu.",
+      "Öğrenci kalemde durdu.",
+      "Kadın kalemde durdu.",
+      "Kedi kalemde durdu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 219,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 220,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 221,
+    "usage": 0.03394130173132118,
+    "max_activation": 8.795594215393066,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Öğrenci arabayı gördü mü?",
+      "Öğrenci kapıyı gördü mü?",
+      "Öğrenci masayı gördü mü?",
+      "Öğretmen arabayı gördü mü?",
+      "Öğretmen kapıyı gördü mü?",
+      "Öğrenci kapıyı okudu mu?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 222,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 223,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 224,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 225,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 226,
+    "usage": 0.01098046477178039,
+    "max_activation": 9.043183326721191,
+    "top_tokens": [
+      "boya",
+      "boya",
+      "boya",
+      "boya",
+      "boya",
+      "boya"
+    ],
+    "top_texts": [
+      "Murat gözler boyadı.",
+      "Ayşe gözler boyadı.",
+      "Adam kapıyı boyadı.",
+      "Ayşe sözü boyadı.",
+      "Adam sözü boyadı.",
+      "Zeynep gözler boyadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 227,
+    "usage": 3.7033607999259326e-05,
+    "max_activation": 0.225427508354187,
+    "top_tokens": [
+      "##madı",
+      "##madı"
+    ],
+    "top_texts": [
+      "Zeynep üzümü satmadı.",
+      "Murat üzümü satmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 228,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 229,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 230,
+    "usage": 0.02481251735950375,
+    "max_activation": 10.971205711364746,
+    "top_tokens": [
+      "çiçeği",
+      "çiçeği",
+      "çiçeği",
+      "çiçeği",
+      "çiçeği",
+      "çiçeği"
+    ],
+    "top_texts": [
+      "Öğrenci çiçeği almadı.",
+      "Öğrenci çiçeği açtı mı?",
+      "Öğrenci çiçeği açmadı.",
+      "Öğrenci çiçeği açtı.",
+      "Kadın çiçeği almadı.",
+      "Çocuk çiçeği okumadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 231,
+    "usage": 0.0166651235996667,
+    "max_activation": 11.329861640930176,
+    "top_tokens": [
+      "üzüm",
+      "üzüm",
+      "üzüm",
+      "üzüm",
+      "üzüm",
+      "üzüm"
+    ],
+    "top_texts": [
+      "Öğrenci üzümü görmedi.",
+      "Öğrenci üzümü okudu.",
+      "Kedi üzümü yıkadı.",
+      "Öğrenci üzümü okumadı.",
+      "Öğrenci üzümü okudu mu?",
+      "Öğrenci üzümü boyamadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 232,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 233,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 234,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 235,
+    "usage": 0.009573187667808536,
+    "max_activation": 10.666539192199707,
+    "top_tokens": [
+      "kalemi",
+      "kalemi",
+      "kalemi",
+      "kalemi",
+      "kalemi",
+      "kalemi"
+    ],
+    "top_texts": [
+      "Adam kalemi okudu.",
+      "Kedi kalemi okudu.",
+      "Adam kalemi yıkamadı.",
+      "Adam kalemi almadı.",
+      "Adam kalemi taşıdı.",
+      "Kadın kalemi okudu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 236,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 237,
+    "usage": 0.07227108601055458,
+    "max_activation": 5.823792934417725,
+    "top_tokens": [
+      "Çocuk",
+      "Çocuk",
+      "Kedi",
+      "Öğrenci",
+      "Kedi",
+      "Çocuk"
+    ],
+    "top_texts": [
+      "Çocuk köpeği aldı.",
+      "Çocuk köpeği aldı mı?",
+      "Kedi üzümü okudu.",
+      "Öğrenci köpeği açtı mı?",
+      "Kedi üzümü aldı.",
+      "Çocuk üzümü okudu."
+    ],
+    "auto_label": "token:Çocuk",
+    "harmony_purity": 0.5,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 238,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 239,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 240,
+    "usage": 0.02816405888343672,
+    "max_activation": 11.03626537322998,
+    "top_tokens": [
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı"
+    ],
+    "top_texts": [
+      "Öğretmen köpekler açtı.",
+      "Kadın köpekler açtı.",
+      "Öğrenci köpekler açtı.",
+      "Öğretmen bebekler açtı.",
+      "Öğretmen bebeği açtı.",
+      "Ayşe köpekler açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 241,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 242,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 243,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 244,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 245,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 246,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 247,
+    "usage": 0.008739931487825202,
+    "max_activation": 8.521028518676758,
+    "top_tokens": [
+      "köpeği",
+      "köpeği",
+      "köpeği",
+      "köpeği",
+      "köpeği",
+      "köpeği"
+    ],
+    "top_texts": [
+      "Kadın köpeği buldu.",
+      "Adam köpeği okumadı.",
+      "Öğrenci köpeği buldu.",
+      "Kadın köpeği buldu mu?",
+      "Adam köpeği okudu.",
+      "Kadın köpeği açtı mı?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 248,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 249,
+    "usage": 0.020035181927599295,
+    "max_activation": 10.168601989746094,
+    "top_tokens": [
+      "masa",
+      "masa",
+      "masa",
+      "masa",
+      "masa",
+      "masa"
+    ],
+    "top_texts": [
+      "Ayşe masayı okudu.",
+      "Ayşe masayı gördü.",
+      "Adam masayı okudu.",
+      "Ali masayı gördü.",
+      "Adam masayı okumadı.",
+      "Ali masayı okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 250,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 251,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 252,
+    "usage": 0.02366447551152671,
+    "max_activation": 9.259291648864746,
+    "top_tokens": [
+      "bebekler",
+      "bebekler",
+      "bebekler",
+      "bebekler",
+      "bebekler",
+      "bebekler"
+    ],
+    "top_texts": [
+      "Adam bebekler okudu.",
+      "Öğretmen bebekler okudu.",
+      "Adam bebekler sattı.",
+      "Adam bebekler gördü.",
+      "Adam bebekler yıkadı.",
+      "Öğretmen bebekler gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 253,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 254,
+    "usage": 0.28286269789834273,
+    "max_activation": 7.705922603607178,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Kedi gözler sakladı.",
+      "Kadın bebekte durdu.",
+      "Kedi bebekte durdu.",
+      "Çocuk gözler sakladı.",
+      "Kedi köpekte durdu.",
+      "Kadın gözler sakladı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 255,
+    "usage": 0.019090824923618185,
+    "max_activation": 3.959153652191162,
+    "top_tokens": [
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı"
+    ],
+    "top_texts": [
+      "Adam arabayı sattı mı?",
+      "Adam gözü sattı mı?",
+      "Adam kağıdı sattı mı?",
+      "Adam evi sattı mı?",
+      "Adam çiçeği sattı mı?",
+      "Adam masayı sattı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 256,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 257,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 258,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 259,
+    "usage": 0.14365336542912693,
+    "max_activation": 6.508089542388916,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam arabayı aldı.",
+      "Adam köpeği aldı.",
+      "Adam köpekte durdu.",
+      "Adam köpekten geldi.",
+      "Adam köpeği sattı.",
+      "Adam arabayı almadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 260,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 261,
+    "usage": 0.04636607721507268,
+    "max_activation": 9.416979789733887,
+    "top_tokens": [
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu"
+    ],
+    "top_texts": [
+      "Çocuk kuşu buldu.",
+      "Adam kuşu buldu.",
+      "Kedi kuşu buldu.",
+      "Kadın kuşu buldu.",
+      "Adam kuşu okudu.",
+      "Çocuk kuşu taşıdı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 262,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 263,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 264,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 265,
+    "usage": 0.0008888065919822239,
+    "max_activation": 12.000184059143066,
+    "top_tokens": [
+      "##m",
+      "##m",
+      "##m",
+      "##m",
+      "##m",
+      "##m"
+    ],
+    "top_texts": [
+      "Yolum yolda durdu.",
+      "Kapım kapıda durdu.",
+      "Denizim denizde durdu.",
+      "Kitabım kitapta durdu.",
+      "Köyüm köyde durdu.",
+      "Masam masada durdu."
+    ],
+    "auto_label": "token:##m",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "possessive",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 266,
+    "usage": 0.043162670123136744,
+    "max_activation": 5.218563556671143,
+    "top_tokens": [
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kalemi",
+      "kuşu",
+      "kağıdı"
+    ],
+    "top_texts": [
+      "Öğretmen kuşu okudu.",
+      "Öğretmen kuşu aldı.",
+      "Öğretmen kuşu açtı.",
+      "Öğretmen kalemi okudu.",
+      "Öğretmen kuşu taşıdı.",
+      "Öğretmen kağıdı açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 267,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 268,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 269,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 270,
+    "usage": 0.05292102583094158,
+    "max_activation": 3.1906256675720215,
+    "top_tokens": [
+      "Ali",
+      "Murat",
+      "Ali",
+      "Öğretmen",
+      "Murat",
+      "Murat"
+    ],
+    "top_texts": [
+      "Ali arabadan geldi.",
+      "Murat arabadan geldi.",
+      "Ali arabada durdu.",
+      "Öğretmen arabadan geldi.",
+      "Murat köpekte durdu.",
+      "Murat arabayı sakladı."
+    ],
+    "auto_label": "token:Ali",
+    "harmony_purity": 0.5,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 271,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 272,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 273,
+    "usage": 9.258401999814833e-05,
+    "max_activation": 0.38889986276626587,
+    "top_tokens": [
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı",
+      "."
+    ],
+    "top_texts": [
+      "Murat denizi satmadı.",
+      "Murat yolu satmadı.",
+      "Kadın denizi satmadı.",
+      "Murat sözü satmadı.",
+      "Öğrenci kalemler aldı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.8
+  },
+  {
+    "feature": 274,
+    "usage": 0.17389130636052216,
+    "max_activation": 6.240367412567139,
+    "top_tokens": [
+      "kapılar",
+      "kapıyı",
+      "açma",
+      "kapıyı",
+      "açma",
+      "açma"
+    ],
+    "top_texts": [
+      "Adam kapılar açtı.",
+      "Adam kapıyı okumadı.",
+      "Kedi bebeği açmadı.",
+      "Adam kapıyı görmedi.",
+      "Adam arabayı açmadı.",
+      "Kadın bebeği açmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 275,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 276,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 277,
+    "usage": 0.0015183779279696324,
+    "max_activation": 0.3065323829650879,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Çocuk kuşlar okudu.",
+      "Çocuk kuşlar gördü.",
+      "Çocuk üzümler okudu.",
+      "Çocuk yolu boyamadı.",
+      "Çocuk kuşlar aldı.",
+      "Çocuk yollar aldı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 278,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 279,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 280,
+    "usage": 0.23986667901120268,
+    "max_activation": 8.560338020324707,
+    "top_tokens": [
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı",
+      "aldı"
+    ],
+    "top_texts": [
+      "Zeynep masayı aldı.",
+      "Öğretmen masayı aldı.",
+      "Çocuk masayı aldı.",
+      "Kedi masayı aldı.",
+      "Kadın masayı aldı.",
+      "Murat masayı aldı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 281,
+    "usage": 0.08825108786223498,
+    "max_activation": 6.601507186889648,
+    "top_tokens": [
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe",
+      "##eğe"
+    ],
+    "top_texts": [
+      "Zeynep köpeğe baktı.",
+      "Murat köpeğe baktı.",
+      "Ali köpeğe baktı.",
+      "Adam köpeğe baktı.",
+      "Zeynep çiçeğe baktı.",
+      "Ayşe köpeğe baktı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 282,
+    "usage": 0.022757152115544858,
+    "max_activation": 9.007253646850586,
+    "top_tokens": [
+      "kitabı",
+      "kitabı",
+      "kitabı",
+      "kitabı",
+      "kitabı",
+      "kitabı"
+    ],
+    "top_texts": [
+      "Kedi kitabı satmadı.",
+      "Kedi kitabı sattı.",
+      "Kedi kitabı saklamadı.",
+      "Kadın kitabı satmadı.",
+      "Kedi kitabı boyadı.",
+      "Kedi kitabı okumadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 283,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 284,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 285,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 286,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 287,
+    "usage": 0.14409776872511804,
+    "max_activation": 4.621777534484863,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Murat arabalar aldı.",
+      "Murat arabalar taşıdı.",
+      "Adam yollar aldı.",
+      "Adam arabalar aldı.",
+      "Adam köyler aldı.",
+      "Adam denizi aldı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 288,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 289,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 290,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 291,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 292,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 293,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 294,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 295,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 296,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 297,
+    "usage": 0.05132858068697343,
+    "max_activation": 6.683409690856934,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Murat masayı boyamadı.",
+      "Ayşe masayı boyamadı.",
+      "Zeynep masayı boyamadı.",
+      "Ali masayı boyamadı.",
+      "Ayşe kuşu boyadı.",
+      "Ayşe çiçeği boyamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 298,
+    "usage": 0.027312285899453753,
+    "max_activation": 9.213262557983398,
+    "top_tokens": [
+      "görme",
+      "görme",
+      "görme",
+      "görme",
+      "görme",
+      "görme"
+    ],
+    "top_texts": [
+      "Adam kapıyı görmedi.",
+      "Zeynep kapıyı görmedi.",
+      "Öğretmen kapıyı görmedi.",
+      "Öğrenci kapıyı görmedi.",
+      "Adam yolu görmedi.",
+      "Ayşe kapıyı görmedi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 299,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 300,
+    "usage": 0.03307101194333858,
+    "max_activation": 7.498970985412598,
+    "top_tokens": [
+      "sat",
+      "sat",
+      "sat",
+      "sat",
+      "sat",
+      "sat"
+    ],
+    "top_texts": [
+      "Adam kapıyı sattı.",
+      "Murat kapıyı sattı.",
+      "Ayşe kapıyı sattı.",
+      "Zeynep kapıyı sattı.",
+      "Öğretmen kapıyı sattı.",
+      "Adam yolu sattı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 301,
+    "usage": 0.10436070734191279,
+    "max_activation": 8.055720329284668,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Öğrenci çiçekler açtı.",
+      "Öğrenci çiçekler okudu.",
+      "Öğrenci çiçekler aldı.",
+      "Öğrenci çiçekler sakladı.",
+      "Öğrenci sözler aldı.",
+      "Öğrenci sözler okudu."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 302,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 303,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 304,
+    "usage": 0.09184334783816313,
+    "max_activation": 4.523096084594727,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Murat kağıdı taşımadı.",
+      "Kedi kağıdı taşımadı.",
+      "Ali kağıdı taşımadı.",
+      "Çocuk kağıdı taşımadı.",
+      "Ayşe kağıdı taşımadı.",
+      "Kedi kalemi taşımadı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 305,
+    "usage": 0.015794833811684103,
+    "max_activation": 11.529623031616211,
+    "top_tokens": [
+      "yıka",
+      "yıka",
+      "yıka",
+      "yıka",
+      "yıka",
+      "yıka"
+    ],
+    "top_texts": [
+      "Öğrenci kitabı yıkadı.",
+      "Kadın kitabı yıkadı.",
+      "Çocuk kitabı yıkadı.",
+      "Ayşe kitabı yıkadı.",
+      "Kedi kitabı yıkadı.",
+      "Adam kitabı yıkadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 306,
+    "usage": 0.14370891584112583,
+    "max_activation": 6.475785732269287,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam köpeği aldı.",
+      "Adam köpekte durdu.",
+      "Adam köpekten geldi.",
+      "Adam köpeği almadı.",
+      "Adam arabayı aldı.",
+      "Adam köpeği sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 307,
+    "usage": 0.023886677159522265,
+    "max_activation": 5.812756061553955,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Kedi kuşu saklamadı.",
+      "Kedi çiçeği bulmadı.",
+      "Kedi köyü bulmadı.",
+      "Kedi kuşu bulmadı.",
+      "Kedi kağıdı saklamadı.",
+      "Kedi köpeği bulmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 308,
+    "usage": 0.1436903990371262,
+    "max_activation": 7.026820182800293,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam köpekte durdu.",
+      "Adam gözü görmedi.",
+      "Adam bebeği gördü.",
+      "Adam köpeği aldı.",
+      "Adam gözü gördü.",
+      "Adam köpeği sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 309,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 310,
+    "usage": 0.14252384038514954,
+    "max_activation": 6.523403644561768,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Zeynep bebekler okudu.",
+      "Zeynep bebekler açtı.",
+      "Zeynep bebeğe baktı.",
+      "Zeynep evden geldi.",
+      "Zeynep bebekler buldu.",
+      "Murat evden geldi."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 311,
+    "usage": 0.019405610591611888,
+    "max_activation": 7.991074085235596,
+    "top_tokens": [
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın"
+    ],
+    "top_texts": [
+      "Kadın kapıyı açmadı.",
+      "Kadın kapıyı görmedi.",
+      "Kadın kapıyı okudu mu?",
+      "Kadın kapıyı almadı.",
+      "Kadın kapıyı açtı mı?",
+      "Kadın kapıyı yıkamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 312,
+    "usage": 0.6225719840755486,
+    "max_activation": 11.572320938110352,
+    "top_tokens": [
+      "köpek",
+      "köpek",
+      "köpek",
+      "kuş",
+      "kuş",
+      "kuş"
+    ],
+    "top_texts": [
+      "Öğrenci köpekte durdu.",
+      "Ali köpekte durdu.",
+      "Ayşe köpekte durdu.",
+      "Öğrenci kuşa baktı.",
+      "Öğrenci kuşta durdu.",
+      "Öğretmen kuşa baktı."
+    ],
+    "auto_label": "token:köpek",
+    "harmony_purity": 0.5,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 313,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 314,
+    "usage": 0.035367095639292655,
+    "max_activation": 7.511743068695068,
+    "top_tokens": [
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı",
+      "açtı"
+    ],
+    "top_texts": [
+      "Murat gözü açtı mı?",
+      "Ayşe gözü açtı mı?",
+      "Zeynep gözü açtı mı?",
+      "Kadın gözü açtı mı?",
+      "Ali gözü açtı mı?",
+      "Öğrenci gözü açtı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 315,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 316,
+    "usage": 0.027719655587445605,
+    "max_activation": 9.052119255065918,
+    "top_tokens": [
+      "##di",
+      "##di",
+      "##di",
+      "##di",
+      "##di",
+      "##di"
+    ],
+    "top_texts": [
+      "Adam kapıyı görmedi.",
+      "Adam çiçeği görmedi.",
+      "Ali kapıyı görmedi.",
+      "Adam kuşu görmedi.",
+      "Zeynep kapıyı görmedi.",
+      "Murat kuşu görmedi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 317,
+    "usage": 0.027941857235441164,
+    "max_activation": 11.218668937683105,
+    "top_tokens": [
+      "kağıdı",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı"
+    ],
+    "top_texts": [
+      "Kadın kağıdı buldu.",
+      "Adam kağıdı buldu.",
+      "Adam kağıdı okudu.",
+      "Adam kağıdı okumadı.",
+      "Adam kağıdı aldı.",
+      "Adam kağıdı almadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 318,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 319,
+    "usage": 0.28834367188223314,
+    "max_activation": 5.4959540367126465,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Kadın köyü taşıdı mı?",
+      "Çocuk köyü taşıdı mı?",
+      "Öğretmen köyü taşıdı mı?",
+      "Kadın köyü açtı mı?",
+      "Ali köyü taşıdı mı?",
+      "Kadın köyü aldı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 320,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 321,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 322,
+    "usage": 5.555041199888899e-05,
+    "max_activation": 0.20914404094219208,
+    "top_tokens": [
+      ".",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Kadın bebekler yıkadı.",
+      "Kadın kitabı yıkadı mı?",
+      "Murat kağıdı yıkadı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 323,
+    "usage": 0.07504860661049903,
+    "max_activation": 5.966030597686768,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Öğrenci kağıdı taşıdı mı?",
+      "Öğrenci kalemi taşıdı mı?",
+      "Öğrenci yolu taşıdı mı?",
+      "Öğrenci kağıdı buldu mu?",
+      "Öğrenci kağıdı okudu mu?",
+      "Murat kağıdı taşıdı mı?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 324,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 325,
+    "usage": 0.0012591426719748171,
+    "max_activation": 1.225022792816162,
+    "top_tokens": [
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü",
+      "sözü"
+    ],
+    "top_texts": [
+      "Öğrenci sözü okudu.",
+      "Öğretmen sözü okudu.",
+      "Öğrenci sözü okudu mu?",
+      "Öğrenci sözü gördü.",
+      "Öğretmen sözü gördü.",
+      "Öğrenci sözü taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 326,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 327,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 328,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 329,
+    "usage": 0.004295898527914082,
+    "max_activation": 6.844931125640869,
+    "top_tokens": [
+      "arabalar",
+      "arabalar",
+      "arabalar",
+      "arabalar",
+      "arabalar",
+      "arabalar"
+    ],
+    "top_texts": [
+      "Çocuk arabalar aldı.",
+      "Adam arabalar aldı.",
+      "Öğrenci arabalar aldı.",
+      "Çocuk arabalar taşıdı.",
+      "Öğretmen arabalar aldı.",
+      "Adam arabalar gördü."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 330,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 331,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 332,
+    "usage": 0.0748449217665031,
+    "max_activation": 8.569084167480469,
+    "top_tokens": [
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep",
+      "Zeynep"
+    ],
+    "top_texts": [
+      "Zeynep sözü aldı mı?",
+      "Zeynep sözü aldı.",
+      "Zeynep sözü almadı.",
+      "Zeynep sözü buldu mu?",
+      "Zeynep sözü açtı mı?",
+      "Zeynep sözü gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 333,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 334,
+    "usage": 0.03944079251921118,
+    "max_activation": 10.099831581115723,
+    "top_tokens": [
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi",
+      "geldi"
+    ],
+    "top_texts": [
+      "Adam üzümden geldi.",
+      "Adam kitaptan geldi.",
+      "Adam gülden geldi.",
+      "Öğretmen kitaptan geldi.",
+      "Çocuk kitaptan geldi.",
+      "Adam arabadan geldi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 335,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 336,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 337,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 338,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 339,
+    "usage": 0.0004073696879918526,
+    "max_activation": 0.4576031565666199,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      "arabalar",
+      "."
+    ],
+    "top_texts": [
+      "Öğretmen çiçekler aldı.",
+      "Öğretmen çiçekler açtı.",
+      "Kadın köpekler aldı.",
+      "Öğretmen çiçekler taşıdı.",
+      "Ayşe arabalar yıkadı.",
+      "Öğretmen köpekler aldı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 340,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 341,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 342,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 343,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 344,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 345,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 346,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 347,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 348,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 349,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 350,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 351,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 352,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 353,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 354,
+    "usage": 0.14372743264512544,
+    "max_activation": 7.264224529266357,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam arabayı aldı.",
+      "Adam denizden geldi.",
+      "Adam arabayı almadı.",
+      "Adam köpeği aldı.",
+      "Adam kapıdan geldi.",
+      "Adam arabayı buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 355,
+    "usage": 0.4254606054994908,
+    "max_activation": 10.081762313842773,
+    "top_tokens": [
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı"
+    ],
+    "top_texts": [
+      "Ali evi taşıdı mı?",
+      "Ali masayı taşıdı mı?",
+      "Murat masayı taşıdı mı?",
+      "Murat arabayı taşıdı mı?",
+      "Murat evi taşıdı mı?",
+      "Ali kitabı taşıdı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 356,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 357,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 358,
+    "usage": 0.09165817979816683,
+    "max_activation": 6.641826152801514,
+    "top_tokens": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Murat yolda durdu.",
+      "Murat evde durdu.",
+      "Murat masada durdu.",
+      "Murat gözde durdu.",
+      "Murat evi açtı.",
+      "Murat kapıyı taşıdı."
+    ],
+    "auto_label": "token:.",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 359,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 360,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 361,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 362,
+    "usage": 0.03392278492732154,
+    "max_activation": 7.665472507476807,
+    "top_tokens": [
+      "mü",
+      "mü",
+      "mü",
+      "mü",
+      "mü",
+      "mü"
+    ],
+    "top_texts": [
+      "Zeynep bebeği gördü mü?",
+      "Zeynep evi gördü mü?",
+      "Zeynep masayı gördü mü?",
+      "Zeynep arabayı gördü mü?",
+      "Zeynep denizi gördü mü?",
+      "Murat arabayı gördü mü?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 363,
+    "usage": 0.018887140079622257,
+    "max_activation": 8.733180046081543,
+    "top_tokens": [
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe"
+    ],
+    "top_texts": [
+      "Ayşe kuşlar gördü.",
+      "Ayşe gözler okudu.",
+      "Ayşe bebekler gördü.",
+      "Ayşe gülden geldi.",
+      "Ayşe çiçeği görmedi.",
+      "Ayşe kuşlar boyadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 364,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 365,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 366,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 367,
+    "usage": 0.04679196370706416,
+    "max_activation": 9.134525299072266,
+    "top_tokens": [
+      "kapılar",
+      "kapılar",
+      "kapılar",
+      "kapılar",
+      "evler",
+      "kapılar"
+    ],
+    "top_texts": [
+      "Adam kapılar buldu.",
+      "Adam kapılar gördü.",
+      "Ayşe kapılar buldu.",
+      "Adam kapılar aldı.",
+      "Ayşe evler aldı.",
+      "Ali kapılar buldu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 368,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 369,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 370,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 371,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 372,
+    "usage": 0.03381168410332377,
+    "max_activation": 6.593478679656982,
+    "top_tokens": [
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı",
+      "mı"
+    ],
+    "top_texts": [
+      "Adam bebeği taşıdı mı?",
+      "Zeynep bebeği taşıdı mı?",
+      "Kadın bebeği taşıdı mı?",
+      "Zeynep kuşu taşıdı mı?",
+      "Ali bebeği taşıdı mı?",
+      "Zeynep köpeği taşıdı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 373,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 374,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 375,
+    "usage": 0.28752893250624945,
+    "max_activation": 5.610897541046143,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Öğrenci güller boyadı.",
+      "Ayşe kitaplar boyadı.",
+      "Öğrenci güller sakladı.",
+      "Zeynep kağıtlar boyadı.",
+      "Öğretmen güller boyadı.",
+      "Ayşe kağıtlar boyadı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 376,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 377,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 378,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 379,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 380,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 381,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 382,
+    "usage": 0.0164799555596704,
+    "max_activation": 12.751554489135742,
+    "top_tokens": [
+      "yolu",
+      "yolu",
+      "yolu",
+      "yolu",
+      "yolu",
+      "yolu"
+    ],
+    "top_texts": [
+      "Kadın yolu almadı.",
+      "Ayşe yolu buldu.",
+      "Kadın yolu buldu.",
+      "Ayşe yolu almadı.",
+      "Kadın yolu taşımadı.",
+      "Çocuk yolu almadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 383,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 384,
+    "usage": 0.05197666882696047,
+    "max_activation": 10.923138618469238,
+    "top_tokens": [
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma",
+      "okuma"
+    ],
+    "top_texts": [
+      "Adam gülü okumadı.",
+      "Adam arabayı okumadı.",
+      "Adam kapıyı okumadı.",
+      "Ali gülü okumadı.",
+      "Murat gülü okumadı.",
+      "Adam bebeği okumadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 385,
+    "usage": 0.037644662531247104,
+    "max_activation": 9.518461227416992,
+    "top_tokens": [
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci"
+    ],
+    "top_texts": [
+      "Öğrenci üzümü boyadı.",
+      "Öğrenci üzümü yıkadı.",
+      "Öğrenci üzümü sakladı.",
+      "Öğrenci üzümü taşıdı.",
+      "Öğrenci üzümü saklamadı.",
+      "Öğrenci üzümü sattı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 386,
+    "usage": 0.18455698546430885,
+    "max_activation": 6.867391586303711,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "durdu",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Kedi köyü yıkadı.",
+      "Kadın köyü yıkadı.",
+      "Köyüm köyde durdu.",
+      "Kedi köpeği yıkadı.",
+      "Çocuk köyü yıkadı.",
+      "Kadın köpeği yıkadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 387,
+    "usage": 0.010665679103786687,
+    "max_activation": 10.123205184936523,
+    "top_tokens": [
+      "köy",
+      "köy",
+      "köy",
+      "köy",
+      "köy",
+      "köy"
+    ],
+    "top_texts": [
+      "Ali köyler okudu.",
+      "Öğrenci köyler okudu.",
+      "Ayşe köyler okudu.",
+      "Zeynep köyler okudu.",
+      "Öğrenci köyler aldı.",
+      "Öğretmen köyler okudu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 388,
+    "usage": 0.14376446625312472,
+    "max_activation": 5.27200174331665,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Öğretmen gözü boyadı.",
+      "Öğrenci gözü boyadı.",
+      "Öğretmen gülü boyadı.",
+      "Öğretmen gözler boyadı.",
+      "Öğretmen gülü boyadı mı?",
+      "Öğrenci gözü saklamadı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 389,
+    "usage": 0.021072122951578558,
+    "max_activation": 7.282055377960205,
+    "top_tokens": [
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü",
+      "##ü"
+    ],
+    "top_texts": [
+      "Murat üzümü satmadı.",
+      "Murat üzümü almadı.",
+      "Zeynep üzümü satmadı.",
+      "Adam üzümü satmadı.",
+      "Ayşe üzümü satmadı.",
+      "Öğretmen üzümü satmadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 390,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 391,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 392,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 393,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 394,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 395,
+    "usage": 0.004906953059901861,
+    "max_activation": 7.388556003570557,
+    "top_tokens": [
+      "sözde",
+      "sözde",
+      "sözde",
+      "sözde",
+      "sözde",
+      "sözde"
+    ],
+    "top_texts": [
+      "Ali sözde durdu.",
+      "Murat sözde durdu.",
+      "Zeynep sözde durdu.",
+      "Adam sözde durdu.",
+      "Kedi sözde durdu.",
+      "Ayşe sözde durdu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 396,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 397,
+    "usage": 0.014054254235718915,
+    "max_activation": 12.602657318115234,
+    "top_tokens": [
+      "##ler",
+      "##ler",
+      "##ler",
+      "##ler",
+      "##ler",
+      "##ler"
+    ],
+    "top_texts": [
+      "Öğretmen denizler taşıdı.",
+      "Adam denizler taşıdı.",
+      "Zeynep denizler taşıdı.",
+      "Öğrenci denizler taşıdı.",
+      "Murat denizler taşıdı.",
+      "Ali denizler taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 398,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 399,
+    "usage": 0.06321636885473567,
+    "max_activation": 5.958218574523926,
+    "top_tokens": [
+      "açma",
+      "açma",
+      "açma",
+      "açma",
+      "açma",
+      "açma"
+    ],
+    "top_texts": [
+      "Öğretmen kapıyı açmadı.",
+      "Öğrenci kapıyı açmadı.",
+      "Çocuk kapıyı açmadı.",
+      "Kadın kapıyı açmadı.",
+      "Adam kapıyı açmadı.",
+      "Öğrenci yolu açmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 400,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 401,
+    "usage": 0.02760855476344783,
+    "max_activation": 7.548370361328125,
+    "top_tokens": [
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama"
+    ],
+    "top_texts": [
+      "Murat bebeği boyamadı.",
+      "Zeynep bebeği boyamadı.",
+      "Ayşe bebeği boyamadı.",
+      "Kadın bebeği boyamadı.",
+      "Öğretmen bebeği boyamadı.",
+      "Ali bebeği boyamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 402,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 403,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 404,
+    "usage": 0.0037774280159244516,
+    "max_activation": 13.604392051696777,
+    "top_tokens": [
+      "##n",
+      "##n",
+      "##n",
+      "##n",
+      "##n",
+      "##n"
+    ],
+    "top_texts": [
+      "Adam masadan geldi.",
+      "Adam arabadan geldi.",
+      "Öğretmen arabadan geldi.",
+      "Ayşe masadan geldi.",
+      "Öğretmen masadan geldi.",
+      "Öğrenci masadan geldi."
+    ],
+    "auto_label": "token:##n",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 405,
+    "usage": 0.0689195444866216,
+    "max_activation": 8.634446144104004,
+    "top_tokens": [
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı"
+    ],
+    "top_texts": [
+      "Murat yola baktı.",
+      "Murat denize baktı.",
+      "Murat masaya baktı.",
+      "Adam yola baktı.",
+      "Adam kapıya baktı.",
+      "Adam kağıda baktı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 406,
+    "usage": 0.03608925099527822,
+    "max_activation": 9.102672576904297,
+    "top_tokens": [
+      "mü",
+      "mü",
+      "mü",
+      "mü",
+      "mü",
+      "mü"
+    ],
+    "top_texts": [
+      "Ayşe yolu gördü mü?",
+      "Ali yolu gördü mü?",
+      "Zeynep yolu gördü mü?",
+      "Murat yolu gördü mü?",
+      "Ayşe kitabı gördü mü?",
+      "Ali kitabı gördü mü?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 407,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 408,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 409,
+    "usage": 0.010924914359781502,
+    "max_activation": 7.261739253997803,
+    "top_tokens": [
+      "Denizi",
+      "Sözü",
+      "Yolu",
+      "Kitabı",
+      "Kapı",
+      "Araba"
+    ],
+    "top_texts": [
+      "Denizim denizde durdu.",
+      "Sözüm sözde durdu.",
+      "Yolum yolda durdu.",
+      "Kitabım kitapta durdu.",
+      "Kapım kapıda durdu.",
+      "Arabam arabada durdu."
+    ],
+    "auto_label": "token:Denizi",
+    "harmony_purity": 0.667,
+    "phenomenon_label": "possessive",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 410,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 411,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 412,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 413,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 414,
+    "usage": 0.014554207943708916,
+    "max_activation": 9.869172096252441,
+    "top_tokens": [
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali"
+    ],
+    "top_texts": [
+      "Ali çiçeği okudu.",
+      "Ali çiçeği okudu mu?",
+      "Ali kuşu okudu.",
+      "Ali çiçeği açtı mı?",
+      "Ali çiçeği okumadı.",
+      "Ali kuşlar açtı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.333
+  },
+  {
+    "feature": 415,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 416,
+    "usage": 0.05325432830293492,
+    "max_activation": 3.6599366664886475,
+    "top_tokens": [
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Zeynep",
+      "Ayşe",
+      "Murat"
+    ],
+    "top_texts": [
+      "Ayşe bebeği boyadı mı?",
+      "Ayşe kağıdı yıkadı mı?",
+      "Ayşe bebeği taşıdı mı?",
+      "Zeynep kağıdı buldu mu?",
+      "Ayşe bebeği yıkadı mı?",
+      "Murat bebeği boyadı mı?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 417,
+    "usage": 0.48891769280622166,
+    "max_activation": 14.24497127532959,
+    "top_tokens": [
+      "köpeği",
+      "kuşu",
+      "köpeği",
+      "çiçeği",
+      "kuşu",
+      "çiçeği"
+    ],
+    "top_texts": [
+      "Kedi köpeği buldu.",
+      "Kedi kuşu buldu.",
+      "Kedi köpeği gördü.",
+      "Kedi çiçeği buldu.",
+      "Kedi kuşu gördü.",
+      "Kedi çiçeği açtı."
+    ],
+    "auto_label": "token:köpeği",
+    "harmony_purity": 0.667,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 418,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 419,
+    "usage": 0.014035737431719285,
+    "max_activation": 6.187985420227051,
+    "top_tokens": [
+      "köyü",
+      "köyü",
+      "köyü",
+      "köyü",
+      "köyü",
+      "köyü"
+    ],
+    "top_texts": [
+      "Kedi köyü yıkamadı.",
+      "Adam köyü aldı.",
+      "Kedi köyü boyadı mı?",
+      "Kedi köyü sakladı mı?",
+      "Kedi köyü yıkadı mı?",
+      "Kedi köyü saklamadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 420,
+    "usage": 0.018553837607628923,
+    "max_activation": 10.419246673583984,
+    "top_tokens": [
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci",
+      "Öğrenci"
+    ],
+    "top_texts": [
+      "Öğrenci sözü okudu.",
+      "Öğrenci kitabı gördü.",
+      "Öğrenci sözü okudu mu?",
+      "Öğrenci kağıdı okudu.",
+      "Öğrenci kitabı okudu.",
+      "Öğrenci kitabı buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 421,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 422,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 423,
+    "usage": 0.024090362003518193,
+    "max_activation": 10.186962127685547,
+    "top_tokens": [
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı"
+    ],
+    "top_texts": [
+      "Kedi gülü sakladı mı?",
+      "Adam gülü sakladı mı?",
+      "Kedi denizi sakladı mı?",
+      "Kedi kapıyı sakladı mı?",
+      "Kedi gözü sakladı mı?",
+      "Kedi masayı sakladı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 424,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 425,
+    "usage": 0.10852698824182946,
+    "max_activation": 7.030636310577393,
+    "top_tokens": [
+      "evi",
+      "evi",
+      "evi",
+      "evi",
+      "evi",
+      "evi"
+    ],
+    "top_texts": [
+      "Kadın evi almadı.",
+      "Kadın evi aldı.",
+      "Öğretmen evi aldı.",
+      "Öğretmen evi okudu.",
+      "Kedi evi okudu.",
+      "Kadın evi okudu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 426,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 427,
+    "usage": 0.03247847421535043,
+    "max_activation": 6.309844970703125,
+    "top_tokens": [
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali",
+      "Ali"
+    ],
+    "top_texts": [
+      "Ali sözü görmedi.",
+      "Ali sözü almadı.",
+      "Ali sözü saklamadı.",
+      "Ali sözü okudu.",
+      "Ali sözü gördü.",
+      "Ali sözü okudu mu?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 428,
+    "usage": 0.02738635311545227,
+    "max_activation": 9.199958801269531,
+    "top_tokens": [
+      "sat",
+      "sat",
+      "sat",
+      "sat",
+      "sat",
+      "sat"
+    ],
+    "top_texts": [
+      "Kadın köpeği sattı mı?",
+      "Murat köpeği sattı mı?",
+      "Öğretmen köpeği sattı mı?",
+      "Kadın köpeği sattı.",
+      "Çocuk köpeği sattı mı?",
+      "Öğrenci köpeği sattı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 429,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 430,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 431,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 432,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 433,
+    "usage": 0.2760855476344783,
+    "max_activation": 9.394084930419922,
+    "top_tokens": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "top_texts": [
+      "Öğrenci sözü aldı mı?",
+      "Öğrenci sözü yıkadı mı?",
+      "Öğrenci sözü açtı mı?",
+      "Öğretmen sözü yıkadı mı?",
+      "Öğrenci sözü sattı mı?",
+      "Öğretmen sözü aldı mı?"
+    ],
+    "auto_label": "token:?",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 434,
+    "usage": 0.036274419035274515,
+    "max_activation": 10.959975242614746,
+    "top_tokens": [
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı",
+      "##madı"
+    ],
+    "top_texts": [
+      "Öğretmen gülü satmadı.",
+      "Öğrenci gülü satmadı.",
+      "Adam bebeği satmadı.",
+      "Adam gülü satmadı.",
+      "Öğretmen bebeği satmadı.",
+      "Adam evi satmadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 435,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 436,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 437,
+    "usage": 0.14372743264512544,
+    "max_activation": 7.453108310699463,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam köpekte durdu.",
+      "Adam yolda durdu.",
+      "Adam köpekten geldi.",
+      "Adam bebeği gördü.",
+      "Adam kapıda durdu.",
+      "Adam denizden geldi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 438,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 439,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 440,
+    "usage": 0.010758263123784835,
+    "max_activation": 7.878366470336914,
+    "top_tokens": [
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu",
+      "kuşu"
+    ],
+    "top_texts": [
+      "Öğrenci kuşu yıkamadı.",
+      "Öğrenci kuşu buldu.",
+      "Öğrenci kuşu taşımadı.",
+      "Öğrenci kuşu satmadı.",
+      "Öğrenci kuşu açtı mı?",
+      "Öğrenci kuşu açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 441,
+    "usage": 0.04901398018701972,
+    "max_activation": 9.528511047363281,
+    "top_tokens": [
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat"
+    ],
+    "top_texts": [
+      "Murat kapılar taşıdı.",
+      "Murat kitabı taşıdı mı?",
+      "Murat yolu açtı mı?",
+      "Murat yolu taşıdı mı?",
+      "Murat yolu açtı.",
+      "Murat kitabı açtı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 442,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 443,
+    "usage": 0.04097768725118044,
+    "max_activation": 5.821871757507324,
+    "top_tokens": [
+      "taşıdı",
+      "gördü",
+      "taşıdı",
+      "taşıdı",
+      "taşıdı",
+      "buldu"
+    ],
+    "top_texts": [
+      "Zeynep köyler taşıdı.",
+      "Çocuk masalar gördü.",
+      "Öğrenci masalar taşıdı.",
+      "Öğretmen masalar taşıdı.",
+      "Ayşe köyler taşıdı.",
+      "Çocuk masalar buldu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 444,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 445,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 446,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 447,
+    "usage": 0.00033330247199333396,
+    "max_activation": 0.1671271175146103,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Öğrenci gözü boyadı mı?",
+      "Kadın gözü yıkadı mı?",
+      "Kadın kitabı yıkadı mı?",
+      "Kadın gözü boyadı mı?",
+      "Kadın kitabı boyadı mı?",
+      "Kadın yolu boyadı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 448,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 449,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 450,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 451,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 452,
+    "usage": 0.14459772243310803,
+    "max_activation": 5.360919952392578,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Öğrenci sözü satmadı.",
+      "Öğrenci sözü taşımadı.",
+      "Öğrenci yolu satmadı.",
+      "Öğrenci yolu taşımadı.",
+      "Öğrenci sözü almadı.",
+      "Öğrenci kağıdı satmadı."
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 453,
+    "usage": 0.002147949263957041,
+    "max_activation": 9.158794403076172,
+    "top_tokens": [
+      "##ten",
+      "##ten",
+      "##ten",
+      "##ten",
+      "##ten",
+      "##ten"
+    ],
+    "top_texts": [
+      "Murat köpekten geldi.",
+      "Öğretmen köpekten geldi.",
+      "Murat bebekten geldi.",
+      "Ayşe köpekten geldi.",
+      "Adam köpekten geldi.",
+      "Zeynep köpekten geldi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "ablative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 454,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 455,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 456,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 457,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.0874117910861969,
+    "top_tokens": [
+      "Kadın"
+    ],
+    "top_texts": [
+      "Kadın gözü yıkadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 458,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 459,
+    "usage": 0.01046199425979076,
+    "max_activation": 8.699223518371582,
+    "top_tokens": [
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt",
+      "kağıt"
+    ],
+    "top_texts": [
+      "Murat kağıtta durdu.",
+      "Ayşe kağıtta durdu.",
+      "Ali kağıtta durdu.",
+      "Zeynep kağıtta durdu.",
+      "Murat kağıttan geldi.",
+      "Zeynep kağıttan geldi."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "locative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 460,
+    "usage": 0.057735394870845294,
+    "max_activation": 4.893810749053955,
+    "top_tokens": [
+      "kaleme",
+      "köyü",
+      "köyü",
+      "evler",
+      "köyü",
+      "köyü"
+    ],
+    "top_texts": [
+      "Çocuk kaleme baktı.",
+      "Çocuk köyü okumadı.",
+      "Çocuk köyü okudu mu?",
+      "Çocuk evler okudu.",
+      "Çocuk köyü gördü mü?",
+      "Çocuk köyü boyadı mı?"
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 461,
+    "usage": 0.11243403388575132,
+    "max_activation": 5.977973937988281,
+    "top_tokens": [
+      "arabalar",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı",
+      "kağıdı"
+    ],
+    "top_texts": [
+      "Murat arabalar boyadı.",
+      "Murat kağıdı yıkamadı.",
+      "Öğretmen kağıdı yıkamadı.",
+      "Zeynep kağıdı yıkamadı.",
+      "Murat kağıdı boyadı mı?",
+      "Murat kağıdı boyadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 462,
+    "usage": 0.016831774835663366,
+    "max_activation": 8.864848136901855,
+    "top_tokens": [
+      "Adam",
+      "Adam",
+      "Adam",
+      "Adam",
+      "Adam",
+      "Adam"
+    ],
+    "top_texts": [
+      "Adam kağıdı taşıdı.",
+      "Adam çiçeği taşıdı.",
+      "Adam kağıdı açtı.",
+      "Adam kağıdı aldı.",
+      "Adam kağıdı taşımadı.",
+      "Adam kağıdı okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 463,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 464,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 465,
+    "usage": 0.021442459031571152,
+    "max_activation": 10.237277030944824,
+    "top_tokens": [
+      "görme",
+      "görme",
+      "görme",
+      "görme",
+      "görme",
+      "görme"
+    ],
+    "top_texts": [
+      "Adam arabayı görmedi.",
+      "Adam masayı görmedi.",
+      "Adam kağıdı görmedi.",
+      "Öğretmen arabayı görmedi.",
+      "Öğretmen masayı görmedi.",
+      "Adam kapıyı görmedi."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 466,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 467,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 468,
+    "usage": 0.003518192759929636,
+    "max_activation": 7.698404312133789,
+    "top_tokens": [
+      "taşıma",
+      "taşıma",
+      "taşıma",
+      "taşıma",
+      "taşıma",
+      "taşıma"
+    ],
+    "top_texts": [
+      "Murat köyü taşımadı.",
+      "Ayşe köyü taşımadı.",
+      "Ali köyü taşımadı.",
+      "Murat bebeği taşımadı.",
+      "Kedi denizi taşımadı.",
+      "Kedi köyü taşımadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 469,
+    "usage": 0.16481807240070365,
+    "max_activation": 5.429198265075684,
+    "top_tokens": [
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı",
+      "##ladı"
+    ],
+    "top_texts": [
+      "Murat evler sakladı.",
+      "Zeynep evler sakladı.",
+      "Adam evler sakladı.",
+      "Ayşe evler sakladı.",
+      "Murat kitaplar sakladı.",
+      "Zeynep kapıyı sakladı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 470,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 471,
+    "usage": 0.009795389315804093,
+    "max_activation": 8.400200843811035,
+    "top_tokens": [
+      "bebeği",
+      "bebeği",
+      "bebeği",
+      "bebeği",
+      "bebeği",
+      "bebeği"
+    ],
+    "top_texts": [
+      "Adam bebeği açtı.",
+      "Adam bebeği okudu.",
+      "Öğrenci bebeği buldu.",
+      "Kedi bebeği taşıdı.",
+      "Adam bebeği açmadı.",
+      "Öğretmen bebeği açtı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 472,
+    "usage": 5.555041199888899e-05,
+    "max_activation": 0.3081701397895813,
+    "top_tokens": [
+      "köyü",
+      ".",
+      "."
+    ],
+    "top_texts": [
+      "Murat köyü taşıdı.",
+      "Öğrenci kalemler taşıdı.",
+      "Öğretmen kalemler taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 473,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 474,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 475,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 476,
+    "usage": 0.001870197203962596,
+    "max_activation": 14.76036262512207,
+    "top_tokens": [
+      "##ar",
+      "##ar",
+      "##ar",
+      "##ar",
+      "##ar",
+      "##ar"
+    ],
+    "top_texts": [
+      "Çocuk masalar boyadı.",
+      "Çocuk masalar yıkadı.",
+      "Kadın masalar boyadı.",
+      "Çocuk masalar taşıdı.",
+      "Çocuk masalar buldu.",
+      "Öğretmen masalar boyadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 477,
+    "usage": 0.014628275159707434,
+    "max_activation": 8.740974426269531,
+    "top_tokens": [
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın",
+      "Kadın"
+    ],
+    "top_texts": [
+      "Kadın kitaplar taşıdı.",
+      "Kadın kuşlar okudu.",
+      "Kadın kalemler taşıdı.",
+      "Kadın kitabı taşıdı.",
+      "Kadın kitaplar okudu.",
+      "Kadın kitaplar açtı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 478,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 479,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 480,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 481,
+    "usage": 0.012035922599759281,
+    "max_activation": 10.077576637268066,
+    "top_tokens": [
+      "arabayı",
+      "arabayı",
+      "arabayı",
+      "arabayı",
+      "arabayı",
+      "arabayı"
+    ],
+    "top_texts": [
+      "Öğrenci arabayı okumadı.",
+      "Çocuk arabayı okumadı.",
+      "Kadın arabayı okumadı.",
+      "Adam arabayı okudu.",
+      "Adam arabayı okumadı.",
+      "Çocuk arabayı okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 482,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 483,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 484,
+    "usage": 0.16228127025275438,
+    "max_activation": 6.5415449142456055,
+    "top_tokens": [
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe",
+      "Ayşe"
+    ],
+    "top_texts": [
+      "Ayşe evi yıkamadı.",
+      "Ayşe evi almadı.",
+      "Ayşe kapıyı yıkamadı.",
+      "Ayşe kapıyı almadı.",
+      "Ayşe evi taşımadı.",
+      "Ayşe evi açtı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 485,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 486,
+    "usage": 0.014220905471715582,
+    "max_activation": 10.651185989379883,
+    "top_tokens": [
+      "buldu",
+      "buldu",
+      "buldu",
+      "buldu",
+      "buldu",
+      "buldu"
+    ],
+    "top_texts": [
+      "Adam gözler buldu.",
+      "Çocuk gözler buldu.",
+      "Öğrenci gözler buldu.",
+      "Öğretmen gözler buldu.",
+      "Kadın gözler buldu.",
+      "Öğretmen çiçekler buldu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 487,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 488,
+    "usage": 0.06536431811869271,
+    "max_activation": 8.79647445678711,
+    "top_tokens": [
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı",
+      "##dı"
+    ],
+    "top_texts": [
+      "Kedi köyü yıkadı mı?",
+      "Kedi üzümü yıkadı mı?",
+      "Kedi çiçeği yıkadı mı?",
+      "Çocuk köyü yıkadı mı?",
+      "Kedi sözü yıkadı mı?",
+      "Kedi kağıdı yıkadı mı?"
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 489,
+    "usage": 0.039255624479214886,
+    "max_activation": 7.9689130783081055,
+    "top_tokens": [
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Murat",
+      "Ali"
+    ],
+    "top_texts": [
+      "Murat köyler sakladı.",
+      "Murat köyler boyadı.",
+      "Murat köyler yıkadı.",
+      "Murat köyler okudu.",
+      "Murat köyler aldı.",
+      "Ali köyler sakladı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 490,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 491,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 492,
+    "usage": 0.1438200166651236,
+    "max_activation": 8.145182609558105,
+    "top_tokens": [
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]",
+      "[SEP]"
+    ],
+    "top_texts": [
+      "Adam köpeği aldı.",
+      "Adam arabayı aldı.",
+      "Adam köpekte durdu.",
+      "Adam köpeği sattı.",
+      "Adam arabayı almadı.",
+      "Adam bebeği gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 493,
+    "usage": 0.02040551800759189,
+    "max_activation": 9.78571605682373,
+    "top_tokens": [
+      "Kedi",
+      "Kedi",
+      "Kedi",
+      "Kedi",
+      "Kedi",
+      "Kedi"
+    ],
+    "top_texts": [
+      "Kedi kitabı okudu mu?",
+      "Kedi kitabı okudu.",
+      "Kedi kitabı okumadı.",
+      "Kedi sözü okudu mu?",
+      "Kedi kitabı bulmadı.",
+      "Kedi evi satmadı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 494,
+    "usage": 0.02749745393945005,
+    "max_activation": 9.548439025878906,
+    "top_tokens": [
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama",
+      "boyama"
+    ],
+    "top_texts": [
+      "Adam sözü boyamadı.",
+      "Ali sözü boyamadı.",
+      "Murat sözü boyamadı.",
+      "Ayşe sözü boyamadı.",
+      "Öğretmen sözü boyamadı.",
+      "Öğrenci sözü boyamadı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "negation",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 495,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 496,
+    "usage": 0.16163318211276734,
+    "max_activation": 9.272167205810547,
+    "top_tokens": [
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı",
+      "baktı"
+    ],
+    "top_texts": [
+      "Öğrenci köye baktı.",
+      "Öğrenci yola baktı.",
+      "Öğrenci kitaba baktı.",
+      "Öğrenci kağıda baktı.",
+      "Öğrenci eve baktı.",
+      "Adam kağıda baktı."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "dative",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 497,
+    "usage": 0.002592352559948153,
+    "max_activation": 8.837597846984863,
+    "top_tokens": [
+      "gözler",
+      "gözler",
+      "gözler",
+      "gözler",
+      "gözler",
+      "gözler"
+    ],
+    "top_texts": [
+      "Öğrenci gözler aldı.",
+      "Öğrenci gözler açtı.",
+      "Öğretmen gözler aldı.",
+      "Öğretmen gözler açtı.",
+      "Öğretmen gözler taşıdı.",
+      "Öğrenci gözler taşıdı."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 498,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 499,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 500,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 501,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 502,
+    "usage": 0.08928802888621425,
+    "max_activation": 6.532501220703125,
+    "top_tokens": [
+      "çiçeği",
+      "çiçeği",
+      "kuşu",
+      "çiçeği",
+      "köyü",
+      "kalemi"
+    ],
+    "top_texts": [
+      "Öğrenci çiçeği okudu.",
+      "Öğrenci çiçeği okumadı.",
+      "Öğrenci kuşu okudu.",
+      "Öğrenci çiçeği okudu mu?",
+      "Öğrenci köyü okudu mu?",
+      "Öğrenci kalemi okudu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 0.833,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.5
+  },
+  {
+    "feature": 503,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 504,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 505,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 506,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  },
+  {
+    "feature": 507,
+    "usage": 0.017794648643644106,
+    "max_activation": 11.34763240814209,
+    "top_tokens": [
+      "gül",
+      "gül",
+      "gül",
+      "gül",
+      "gül",
+      "gül"
+    ],
+    "top_texts": [
+      "Zeynep güller okudu.",
+      "Murat güller okudu.",
+      "Ayşe güller okudu.",
+      "Öğretmen güller okudu.",
+      "Ali güller okudu.",
+      "Zeynep güller gördü."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 508,
+    "usage": 0.14406073511711878,
+    "max_activation": 5.745815753936768,
+    "top_tokens": [
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]",
+      "[CLS]"
+    ],
+    "top_texts": [
+      "Kedi köyü boyadı mı?",
+      "Kedi kağıdı taşımadı.",
+      "Kedi kağıdı taşıdı mı?",
+      "Kedi köyü taşıdı mı?",
+      "Öğrenci kağıdı taşımadı.",
+      "Kadın köyü boyadı mı?"
+    ],
+    "auto_label": "token:[CLS]",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "question",
+    "phenomenon_purity": 0.667
+  },
+  {
+    "feature": 509,
+    "usage": 0.04734746782705305,
+    "max_activation": 10.58791732788086,
+    "top_tokens": [
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı",
+      "##yı"
+    ],
+    "top_texts": [
+      "Zeynep masayı gördü.",
+      "Ali masayı gördü.",
+      "Adam masayı gördü.",
+      "Zeynep masayı görmedi.",
+      "Zeynep masayı buldu.",
+      "Zeynep masayı okudu."
+    ],
+    "auto_label": "unlu-uyumu:back",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "accusative",
+    "phenomenon_purity": 0.833
+  },
+  {
+    "feature": 510,
+    "usage": 1.8516803999629663e-05,
+    "max_activation": 0.26890265941619873,
+    "top_tokens": [
+      "köy"
+    ],
+    "top_texts": [
+      "Öğretmen köyler buldu."
+    ],
+    "auto_label": "unlu-uyumu:front",
+    "harmony_purity": 1.0,
+    "phenomenon_label": "plural",
+    "phenomenon_purity": 1.0
+  },
+  {
+    "feature": 511,
+    "usage": 0.0,
+    "max_activation": 0.0,
+    "top_tokens": [],
+    "top_texts": [],
+    "auto_label": "token:-",
+    "harmony_purity": 0.0,
+    "phenomenon_label": "",
+    "phenomenon_purity": 0.0
+  }
+]

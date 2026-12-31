@@ -1,0 +1,32 @@
+{
+  "model": {
+    "primary": "dbmdz/distilbert-base-turkish-cased",
+    "fallbacks": ["dbmdz/bert-base-turkish-cased", "bert-base-multilingual-cased"]
+  },
+  "activations": {
+    "layer": -2,
+    "max_tokens": 60000,
+    "batch_size": 16,
+    "max_length": 48,
+    "seed": 0
+  },
+  "sae": {
+    "dict_size": 512,
+    "k": 16,
+    "lr": 0.001,
+    "epochs": 12,
+    "batch_size": 512,
+    "seed": 0
+  },
+  "atlas": {
+    "top_examples": 6,
+    "top_features": 32
+  },
+  "causal": {
+    "alpha": 4.0,
+    "probes_per_phenomenon": 12,
+    "top_features": 16,
+    "mask_ratio": 0.15,
+    "seed": 0
+  }
+}

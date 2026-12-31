@@ -1,0 +1,9 @@
+[project]
+name = "ic-harita"
+version = "0.1.0"
+description = "Ic Harita: sparse autoencoder ile bir dil modelinin icindeki kurallari bulmak ve nedensel olarak dogrulamak"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

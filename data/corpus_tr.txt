@@ -1,0 +1,7758 @@
+Ali kitabı aldı.
+Ali kitabı almadı.
+Ali kitaba baktı.
+Ali kitapta durdu.
+Ali kitaptan geldi.
+Ali kitaplar aldı.
+Kitabım kitapta durdu.
+Ali kitabı aldı mı?
+Ali kitabı gördü.
+Ali kitabı görmedi.
+Ali kitaplar gördü.
+Ali kitabı gördü mü?
+Ali kitabı buldu.
+Ali kitabı bulmadı.
+Ali kitaplar buldu.
+Ali kitabı buldu mu?
+Ali kitabı sattı.
+Ali kitabı satmadı.
+Ali kitaplar sattı.
+Ali kitabı sattı mı?
+Ali kitabı yıkadı.
+Ali kitabı yıkamadı.
+Ali kitaplar yıkadı.
+Ali kitabı yıkadı mı?
+Ali kitabı okudu.
+Ali kitabı okumadı.
+Ali kitaplar okudu.
+Ali kitabı okudu mu?
+Ali kitabı taşıdı.
+Ali kitabı taşımadı.
+Ali kitaplar taşıdı.
+Ali kitabı taşıdı mı?
+Ali kitabı sakladı.
+Ali kitabı saklamadı.
+Ali kitaplar sakladı.
+Ali kitabı sakladı mı?
+Ali kitabı boyadı.
+Ali kitabı boyamadı.
+Ali kitaplar boyadı.
+Ali kitabı boyadı mı?
+Ali kitabı açtı.
+Ali kitabı açmadı.
+Ali kitaplar açtı.
+Ali kitabı açtı mı?
+Ayşe kitabı aldı.
+Ayşe kitabı almadı.
+Ayşe kitaba baktı.
+Ayşe kitapta durdu.
+Ayşe kitaptan geldi.
+Ayşe kitaplar aldı.
+Ayşe kitabı aldı mı?
+Ayşe kitabı gördü.
+Ayşe kitabı görmedi.
+Ayşe kitaplar gördü.
+Ayşe kitabı gördü mü?
+Ayşe kitabı buldu.
+Ayşe kitabı bulmadı.
+Ayşe kitaplar buldu.
+Ayşe kitabı buldu mu?
+Ayşe kitabı sattı.
+Ayşe kitabı satmadı.
+Ayşe kitaplar sattı.
+Ayşe kitabı sattı mı?
+Ayşe kitabı yıkadı.
+Ayşe kitabı yıkamadı.
+Ayşe kitaplar yıkadı.
+Ayşe kitabı yıkadı mı?
+Ayşe kitabı okudu.
+Ayşe kitabı okumadı.
+Ayşe kitaplar okudu.
+Ayşe kitabı okudu mu?
+Ayşe kitabı taşıdı.
+Ayşe kitabı taşımadı.
+Ayşe kitaplar taşıdı.
+Ayşe kitabı taşıdı mı?
+Ayşe kitabı sakladı.
+Ayşe kitabı saklamadı.
+Ayşe kitaplar sakladı.
+Ayşe kitabı sakladı mı?
+Ayşe kitabı boyadı.
+Ayşe kitabı boyamadı.
+Ayşe kitaplar boyadı.
+Ayşe kitabı boyadı mı?
+Ayşe kitabı açtı.
+Ayşe kitabı açmadı.
+Ayşe kitaplar açtı.
+Ayşe kitabı açtı mı?
+Murat kitabı aldı.
+Murat kitabı almadı.
+Murat kitaba baktı.
+Murat kitapta durdu.
+Murat kitaptan geldi.
+Murat kitaplar aldı.
+Murat kitabı aldı mı?
+Murat kitabı gördü.
+Murat kitabı görmedi.
+Murat kitaplar gördü.
+Murat kitabı gördü mü?
+Murat kitabı buldu.
+Murat kitabı bulmadı.
+Murat kitaplar buldu.
+Murat kitabı buldu mu?
+Murat kitabı sattı.
+Murat kitabı satmadı.
+Murat kitaplar sattı.
+Murat kitabı sattı mı?
+Murat kitabı yıkadı.
+Murat kitabı yıkamadı.
+Murat kitaplar yıkadı.
+Murat kitabı yıkadı mı?
+Murat kitabı okudu.
+Murat kitabı okumadı.
+Murat kitaplar okudu.
+Murat kitabı okudu mu?
+Murat kitabı taşıdı.
+Murat kitabı taşımadı.
+Murat kitaplar taşıdı.
+Murat kitabı taşıdı mı?
+Murat kitabı sakladı.
+Murat kitabı saklamadı.
+Murat kitaplar sakladı.
+Murat kitabı sakladı mı?
+Murat kitabı boyadı.
+Murat kitabı boyamadı.
+Murat kitaplar boyadı.
+Murat kitabı boyadı mı?
+Murat kitabı açtı.
+Murat kitabı açmadı.
+Murat kitaplar açtı.
+Murat kitabı açtı mı?
+Zeynep kitabı aldı.
+Zeynep kitabı almadı.
+Zeynep kitaba baktı.
+Zeynep kitapta durdu.
+Zeynep kitaptan geldi.
+Zeynep kitaplar aldı.
+Zeynep kitabı aldı mı?
+Zeynep kitabı gördü.
+Zeynep kitabı görmedi.
+Zeynep kitaplar gördü.
+Zeynep kitabı gördü mü?
+Zeynep kitabı buldu.
+Zeynep kitabı bulmadı.
+Zeynep kitaplar buldu.
+Zeynep kitabı buldu mu?
+Zeynep kitabı sattı.
+Zeynep kitabı satmadı.
+Zeynep kitaplar sattı.
+Zeynep kitabı sattı mı?
+Zeynep kitabı yıkadı.
+Zeynep kitabı yıkamadı.
+Zeynep kitaplar yıkadı.
+Zeynep kitabı yıkadı mı?
+Zeynep kitabı okudu.
+Zeynep kitabı okumadı.
+Zeynep kitaplar okudu.
+Zeynep kitabı okudu mu?
+Zeynep kitabı taşıdı.
+Zeynep kitabı taşımadı.
+Zeynep kitaplar taşıdı.
+Zeynep kitabı taşıdı mı?
+Zeynep kitabı sakladı.
+Zeynep kitabı saklamadı.
+Zeynep kitaplar sakladı.
+Zeynep kitabı sakladı mı?
+Zeynep kitabı boyadı.
+Zeynep kitabı boyamadı.
+Zeynep kitaplar boyadı.
+Zeynep kitabı boyadı mı?
+Zeynep kitabı açtı.
+Zeynep kitabı açmadı.
+Zeynep kitaplar açtı.
+Zeynep kitabı açtı mı?
+Öğretmen kitabı aldı.
+Öğretmen kitabı almadı.
+Öğretmen kitaba baktı.
+Öğretmen kitapta durdu.
+Öğretmen kitaptan geldi.
+Öğretmen kitaplar aldı.
+Öğretmen kitabı aldı mı?
+Öğretmen kitabı gördü.
+Öğretmen kitabı görmedi.
+Öğretmen kitaplar gördü.
+Öğretmen kitabı gördü mü?
+Öğretmen kitabı buldu.
+Öğretmen kitabı bulmadı.
+Öğretmen kitaplar buldu.
+Öğretmen kitabı buldu mu?
+Öğretmen kitabı sattı.
+Öğretmen kitabı satmadı.
+Öğretmen kitaplar sattı.
+Öğretmen kitabı sattı mı?
+Öğretmen kitabı yıkadı.
+Öğretmen kitabı yıkamadı.
+Öğretmen kitaplar yıkadı.
+Öğretmen kitabı yıkadı mı?
+Öğretmen kitabı okudu.
+Öğretmen kitabı okumadı.
+Öğretmen kitaplar okudu.
+Öğretmen kitabı okudu mu?
+Öğretmen kitabı taşıdı.
+Öğretmen kitabı taşımadı.
+Öğretmen kitaplar taşıdı.
+Öğretmen kitabı taşıdı mı?
+Öğretmen kitabı sakladı.
+Öğretmen kitabı saklamadı.
+Öğretmen kitaplar sakladı.
+Öğretmen kitabı sakladı mı?
+Öğretmen kitabı boyadı.
+Öğretmen kitabı boyamadı.
+Öğretmen kitaplar boyadı.
+Öğretmen kitabı boyadı mı?
+Öğretmen kitabı açtı.
+Öğretmen kitabı açmadı.
+Öğretmen kitaplar açtı.
+Öğretmen kitabı açtı mı?
+Çocuk kitabı aldı.
+Çocuk kitabı almadı.
+Çocuk kitaba baktı.
+Çocuk kitapta durdu.
+Çocuk kitaptan geldi.
+Çocuk kitaplar aldı.
+Çocuk kitabı aldı mı?
+Çocuk kitabı gördü.
+Çocuk kitabı görmedi.
+Çocuk kitaplar gördü.
+Çocuk kitabı gördü mü?
+Çocuk kitabı buldu.
+Çocuk kitabı bulmadı.
+Çocuk kitaplar buldu.
+Çocuk kitabı buldu mu?
+Çocuk kitabı sattı.
+Çocuk kitabı satmadı.
+Çocuk kitaplar sattı.
+Çocuk kitabı sattı mı?
+Çocuk kitabı yıkadı.
+Çocuk kitabı yıkamadı.
+Çocuk kitaplar yıkadı.
+Çocuk kitabı yıkadı mı?
+Çocuk kitabı okudu.
+Çocuk kitabı okumadı.
+Çocuk kitaplar okudu.
+Çocuk kitabı okudu mu?
+Çocuk kitabı taşıdı.
+Çocuk kitabı taşımadı.
+Çocuk kitaplar taşıdı.
+Çocuk kitabı taşıdı mı?
+Çocuk kitabı sakladı.
+Çocuk kitabı saklamadı.
+Çocuk kitaplar sakladı.
+Çocuk kitabı sakladı mı?
+Çocuk kitabı boyadı.
+Çocuk kitabı boyamadı.
+Çocuk kitaplar boyadı.
+Çocuk kitabı boyadı mı?
+Çocuk kitabı açtı.
+Çocuk kitabı açmadı.
+Çocuk kitaplar açtı.
+Çocuk kitabı açtı mı?
+Kedi kitabı aldı.
+Kedi kitabı almadı.
+Kedi kitaba baktı.
+Kedi kitapta durdu.
+Kedi kitaptan geldi.
+Kedi kitaplar aldı.
+Kedi kitabı aldı mı?
+Kedi kitabı gördü.
+Kedi kitabı görmedi.
+Kedi kitaplar gördü.
+Kedi kitabı gördü mü?
+Kedi kitabı buldu.
+Kedi kitabı bulmadı.
+Kedi kitaplar buldu.
+Kedi kitabı buldu mu?
+Kedi kitabı sattı.
+Kedi kitabı satmadı.
+Kedi kitaplar sattı.
+Kedi kitabı sattı mı?
+Kedi kitabı yıkadı.
+Kedi kitabı yıkamadı.
+Kedi kitaplar yıkadı.
+Kedi kitabı yıkadı mı?
+Kedi kitabı okudu.
+Kedi kitabı okumadı.
+Kedi kitaplar okudu.
+Kedi kitabı okudu mu?
+Kedi kitabı taşıdı.
+Kedi kitabı taşımadı.
+Kedi kitaplar taşıdı.
+Kedi kitabı taşıdı mı?
+Kedi kitabı sakladı.
+Kedi kitabı saklamadı.
+Kedi kitaplar sakladı.
+Kedi kitabı sakladı mı?
+Kedi kitabı boyadı.
+Kedi kitabı boyamadı.
+Kedi kitaplar boyadı.
+Kedi kitabı boyadı mı?
+Kedi kitabı açtı.
+Kedi kitabı açmadı.
+Kedi kitaplar açtı.
+Kedi kitabı açtı mı?
+Öğrenci kitabı aldı.
+Öğrenci kitabı almadı.
+Öğrenci kitaba baktı.
+Öğrenci kitapta durdu.
+Öğrenci kitaptan geldi.
+Öğrenci kitaplar aldı.
+Öğrenci kitabı aldı mı?
+Öğrenci kitabı gördü.
+Öğrenci kitabı görmedi.
+Öğrenci kitaplar gördü.
+Öğrenci kitabı gördü mü?
+Öğrenci kitabı buldu.
+Öğrenci kitabı bulmadı.
+Öğrenci kitaplar buldu.
+Öğrenci kitabı buldu mu?
+Öğrenci kitabı sattı.
+Öğrenci kitabı satmadı.
+Öğrenci kitaplar sattı.
+Öğrenci kitabı sattı mı?
+Öğrenci kitabı yıkadı.
+Öğrenci kitabı yıkamadı.
+Öğrenci kitaplar yıkadı.
+Öğrenci kitabı yıkadı mı?
+Öğrenci kitabı okudu.
+Öğrenci kitabı okumadı.
+Öğrenci kitaplar okudu.
+Öğrenci kitabı okudu mu?
+Öğrenci kitabı taşıdı.
+Öğrenci kitabı taşımadı.
+Öğrenci kitaplar taşıdı.
+Öğrenci kitabı taşıdı mı?
+Öğrenci kitabı sakladı.
+Öğrenci kitabı saklamadı.
+Öğrenci kitaplar sakladı.
+Öğrenci kitabı sakladı mı?
+Öğrenci kitabı boyadı.
+Öğrenci kitabı boyamadı.
+Öğrenci kitaplar boyadı.
+Öğrenci kitabı boyadı mı?
+Öğrenci kitabı açtı.
+Öğrenci kitabı açmadı.
+Öğrenci kitaplar açtı.
+Öğrenci kitabı açtı mı?
+Adam kitabı aldı.
+Adam kitabı almadı.
+Adam kitaba baktı.
+Adam kitapta durdu.
+Adam kitaptan geldi.
+Adam kitaplar aldı.
+Adam kitabı aldı mı?
+Adam kitabı gördü.
+Adam kitabı görmedi.
+Adam kitaplar gördü.
+Adam kitabı gördü mü?
+Adam kitabı buldu.
+Adam kitabı bulmadı.
+Adam kitaplar buldu.
+Adam kitabı buldu mu?
+Adam kitabı sattı.
+Adam kitabı satmadı.
+Adam kitaplar sattı.
+Adam kitabı sattı mı?
+Adam kitabı yıkadı.
+Adam kitabı yıkamadı.
+Adam kitaplar yıkadı.
+Adam kitabı yıkadı mı?
+Adam kitabı okudu.
+Adam kitabı okumadı.
+Adam kitaplar okudu.
+Adam kitabı okudu mu?
+Adam kitabı taşıdı.
+Adam kitabı taşımadı.
+Adam kitaplar taşıdı.
+Adam kitabı taşıdı mı?
+Adam kitabı sakladı.
+Adam kitabı saklamadı.
+Adam kitaplar sakladı.
+Adam kitabı sakladı mı?
+Adam kitabı boyadı.
+Adam kitabı boyamadı.
+Adam kitaplar boyadı.
+Adam kitabı boyadı mı?
+Adam kitabı açtı.
+Adam kitabı açmadı.
+Adam kitaplar açtı.
+Adam kitabı açtı mı?
+Kadın kitabı aldı.
+Kadın kitabı almadı.
+Kadın kitaba baktı.
+Kadın kitapta durdu.
+Kadın kitaptan geldi.
+Kadın kitaplar aldı.
+Kadın kitabı aldı mı?
+Kadın kitabı gördü.
+Kadın kitabı görmedi.
+Kadın kitaplar gördü.
+Kadın kitabı gördü mü?
+Kadın kitabı buldu.
+Kadın kitabı bulmadı.
+Kadın kitaplar buldu.
+Kadın kitabı buldu mu?
+Kadın kitabı sattı.
+Kadın kitabı satmadı.
+Kadın kitaplar sattı.
+Kadın kitabı sattı mı?
+Kadın kitabı yıkadı.
+Kadın kitabı yıkamadı.
+Kadın kitaplar yıkadı.
+Kadın kitabı yıkadı mı?
+Kadın kitabı okudu.
+Kadın kitabı okumadı.
+Kadın kitaplar okudu.
+Kadın kitabı okudu mu?
+Kadın kitabı taşıdı.
+Kadın kitabı taşımadı.
+Kadın kitaplar taşıdı.
+Kadın kitabı taşıdı mı?
+Kadın kitabı sakladı.
+Kadın kitabı saklamadı.
+Kadın kitaplar sakladı.
+Kadın kitabı sakladı mı?
+Kadın kitabı boyadı.
+Kadın kitabı boyamadı.
+Kadın kitaplar boyadı.
+Kadın kitabı boyadı mı?
+Kadın kitabı açtı.
+Kadın kitabı açmadı.
+Kadın kitaplar açtı.
+Kadın kitabı açtı mı?
+Ali kalemi aldı.
+Ali kalemi almadı.
+Ali kaleme baktı.
+Ali kalemde durdu.
+Ali kalemden geldi.
+Ali kalemler aldı.
+Kalemim kalemde durdu.
+Ali kalemi aldı mı?
+Ali kalemi gördü.
+Ali kalemi görmedi.
+Ali kalemler gördü.
+Ali kalemi gördü mü?
+Ali kalemi buldu.
+Ali kalemi bulmadı.
+Ali kalemler buldu.
+Ali kalemi buldu mu?
+Ali kalemi sattı.
+Ali kalemi satmadı.
+Ali kalemler sattı.
+Ali kalemi sattı mı?
+Ali kalemi yıkadı.
+Ali kalemi yıkamadı.
+Ali kalemler yıkadı.
+Ali kalemi yıkadı mı?
+Ali kalemi okudu.
+Ali kalemi okumadı.
+Ali kalemler okudu.
+Ali kalemi okudu mu?
+Ali kalemi taşıdı.
+Ali kalemi taşımadı.
+Ali kalemler taşıdı.
+Ali kalemi taşıdı mı?
+Ali kalemi sakladı.
+Ali kalemi saklamadı.
+Ali kalemler sakladı.
+Ali kalemi sakladı mı?
+Ali kalemi boyadı.
+Ali kalemi boyamadı.
+Ali kalemler boyadı.
+Ali kalemi boyadı mı?
+Ali kalemi açtı.
+Ali kalemi açmadı.
+Ali kalemler açtı.
+Ali kalemi açtı mı?
+Ayşe kalemi aldı.
+Ayşe kalemi almadı.
+Ayşe kaleme baktı.
+Ayşe kalemde durdu.
+Ayşe kalemden geldi.
+Ayşe kalemler aldı.
+Ayşe kalemi aldı mı?
+Ayşe kalemi gördü.
+Ayşe kalemi görmedi.
+Ayşe kalemler gördü.
+Ayşe kalemi gördü mü?
+Ayşe kalemi buldu.
+Ayşe kalemi bulmadı.
+Ayşe kalemler buldu.
+Ayşe kalemi buldu mu?
+Ayşe kalemi sattı.
+Ayşe kalemi satmadı.
+Ayşe kalemler sattı.
+Ayşe kalemi sattı mı?
+Ayşe kalemi yıkadı.
+Ayşe kalemi yıkamadı.
+Ayşe kalemler yıkadı.
+Ayşe kalemi yıkadı mı?
+Ayşe kalemi okudu.
+Ayşe kalemi okumadı.
+Ayşe kalemler okudu.
+Ayşe kalemi okudu mu?
+Ayşe kalemi taşıdı.
+Ayşe kalemi taşımadı.
+Ayşe kalemler taşıdı.
+Ayşe kalemi taşıdı mı?
+Ayşe kalemi sakladı.
+Ayşe kalemi saklamadı.
+Ayşe kalemler sakladı.
+Ayşe kalemi sakladı mı?
+Ayşe kalemi boyadı.
+Ayşe kalemi boyamadı.
+Ayşe kalemler boyadı.
+Ayşe kalemi boyadı mı?
+Ayşe kalemi açtı.
+Ayşe kalemi açmadı.
+Ayşe kalemler açtı.
+Ayşe kalemi açtı mı?
+Murat kalemi aldı.
+Murat kalemi almadı.
+Murat kaleme baktı.
+Murat kalemde durdu.
+Murat kalemden geldi.
+Murat kalemler aldı.
+Murat kalemi aldı mı?
+Murat kalemi gördü.
+Murat kalemi görmedi.
+Murat kalemler gördü.
+Murat kalemi gördü mü?
+Murat kalemi buldu.
+Murat kalemi bulmadı.
+Murat kalemler buldu.
+Murat kalemi buldu mu?
+Murat kalemi sattı.
+Murat kalemi satmadı.
+Murat kalemler sattı.
+Murat kalemi sattı mı?
+Murat kalemi yıkadı.
+Murat kalemi yıkamadı.
+Murat kalemler yıkadı.
+Murat kalemi yıkadı mı?
+Murat kalemi okudu.
+Murat kalemi okumadı.
+Murat kalemler okudu.
+Murat kalemi okudu mu?
+Murat kalemi taşıdı.
+Murat kalemi taşımadı.
+Murat kalemler taşıdı.
+Murat kalemi taşıdı mı?
+Murat kalemi sakladı.
+Murat kalemi saklamadı.
+Murat kalemler sakladı.
+Murat kalemi sakladı mı?
+Murat kalemi boyadı.
+Murat kalemi boyamadı.
+Murat kalemler boyadı.
+Murat kalemi boyadı mı?
+Murat kalemi açtı.
+Murat kalemi açmadı.
+Murat kalemler açtı.
+Murat kalemi açtı mı?
+Zeynep kalemi aldı.
+Zeynep kalemi almadı.
+Zeynep kaleme baktı.
+Zeynep kalemde durdu.
+Zeynep kalemden geldi.
+Zeynep kalemler aldı.
+Zeynep kalemi aldı mı?
+Zeynep kalemi gördü.
+Zeynep kalemi görmedi.
+Zeynep kalemler gördü.
+Zeynep kalemi gördü mü?
+Zeynep kalemi buldu.
+Zeynep kalemi bulmadı.
+Zeynep kalemler buldu.
+Zeynep kalemi buldu mu?
+Zeynep kalemi sattı.
+Zeynep kalemi satmadı.
+Zeynep kalemler sattı.
+Zeynep kalemi sattı mı?
+Zeynep kalemi yıkadı.
+Zeynep kalemi yıkamadı.
+Zeynep kalemler yıkadı.
+Zeynep kalemi yıkadı mı?
+Zeynep kalemi okudu.
+Zeynep kalemi okumadı.
+Zeynep kalemler okudu.
+Zeynep kalemi okudu mu?
+Zeynep kalemi taşıdı.
+Zeynep kalemi taşımadı.
+Zeynep kalemler taşıdı.
+Zeynep kalemi taşıdı mı?
+Zeynep kalemi sakladı.
+Zeynep kalemi saklamadı.
+Zeynep kalemler sakladı.
+Zeynep kalemi sakladı mı?
+Zeynep kalemi boyadı.
+Zeynep kalemi boyamadı.
+Zeynep kalemler boyadı.
+Zeynep kalemi boyadı mı?
+Zeynep kalemi açtı.
+Zeynep kalemi açmadı.
+Zeynep kalemler açtı.
+Zeynep kalemi açtı mı?
+Öğretmen kalemi aldı.
+Öğretmen kalemi almadı.
+Öğretmen kaleme baktı.
+Öğretmen kalemde durdu.
+Öğretmen kalemden geldi.
+Öğretmen kalemler aldı.
+Öğretmen kalemi aldı mı?
+Öğretmen kalemi gördü.
+Öğretmen kalemi görmedi.
+Öğretmen kalemler gördü.
+Öğretmen kalemi gördü mü?
+Öğretmen kalemi buldu.
+Öğretmen kalemi bulmadı.
+Öğretmen kalemler buldu.
+Öğretmen kalemi buldu mu?
+Öğretmen kalemi sattı.
+Öğretmen kalemi satmadı.
+Öğretmen kalemler sattı.
+Öğretmen kalemi sattı mı?
+Öğretmen kalemi yıkadı.
+Öğretmen kalemi yıkamadı.
+Öğretmen kalemler yıkadı.
+Öğretmen kalemi yıkadı mı?
+Öğretmen kalemi okudu.
+Öğretmen kalemi okumadı.
+Öğretmen kalemler okudu.
+Öğretmen kalemi okudu mu?
+Öğretmen kalemi taşıdı.
+Öğretmen kalemi taşımadı.
+Öğretmen kalemler taşıdı.
+Öğretmen kalemi taşıdı mı?
+Öğretmen kalemi sakladı.
+Öğretmen kalemi saklamadı.
+Öğretmen kalemler sakladı.
+Öğretmen kalemi sakladı mı?
+Öğretmen kalemi boyadı.
+Öğretmen kalemi boyamadı.
+Öğretmen kalemler boyadı.
+Öğretmen kalemi boyadı mı?
+Öğretmen kalemi açtı.
+Öğretmen kalemi açmadı.
+Öğretmen kalemler açtı.
+Öğretmen kalemi açtı mı?
+Çocuk kalemi aldı.
+Çocuk kalemi almadı.
+Çocuk kaleme baktı.
+Çocuk kalemde durdu.
+Çocuk kalemden geldi.
+Çocuk kalemler aldı.
+Çocuk kalemi aldı mı?
+Çocuk kalemi gördü.
+Çocuk kalemi görmedi.
+Çocuk kalemler gördü.
+Çocuk kalemi gördü mü?
+Çocuk kalemi buldu.
+Çocuk kalemi bulmadı.
+Çocuk kalemler buldu.
+Çocuk kalemi buldu mu?
+Çocuk kalemi sattı.
+Çocuk kalemi satmadı.
+Çocuk kalemler sattı.
+Çocuk kalemi sattı mı?
+Çocuk kalemi yıkadı.
+Çocuk kalemi yıkamadı.
+Çocuk kalemler yıkadı.
+Çocuk kalemi yıkadı mı?
+Çocuk kalemi okudu.
+Çocuk kalemi okumadı.
+Çocuk kalemler okudu.
+Çocuk kalemi okudu mu?
+Çocuk kalemi taşıdı.
+Çocuk kalemi taşımadı.
+Çocuk kalemler taşıdı.
+Çocuk kalemi taşıdı mı?
+Çocuk kalemi sakladı.
+Çocuk kalemi saklamadı.
+Çocuk kalemler sakladı.
+Çocuk kalemi sakladı mı?
+Çocuk kalemi boyadı.
+Çocuk kalemi boyamadı.
+Çocuk kalemler boyadı.
+Çocuk kalemi boyadı mı?
+Çocuk kalemi açtı.
+Çocuk kalemi açmadı.
+Çocuk kalemler açtı.
+Çocuk kalemi açtı mı?
+Kedi kalemi aldı.
+Kedi kalemi almadı.
+Kedi kaleme baktı.
+Kedi kalemde durdu.
+Kedi kalemden geldi.
+Kedi kalemler aldı.
+Kedi kalemi aldı mı?
+Kedi kalemi gördü.
+Kedi kalemi görmedi.
+Kedi kalemler gördü.
+Kedi kalemi gördü mü?
+Kedi kalemi buldu.
+Kedi kalemi bulmadı.
+Kedi kalemler buldu.
+Kedi kalemi buldu mu?
+Kedi kalemi sattı.
+Kedi kalemi satmadı.
+Kedi kalemler sattı.
+Kedi kalemi sattı mı?
+Kedi kalemi yıkadı.
+Kedi kalemi yıkamadı.
+Kedi kalemler yıkadı.
+Kedi kalemi yıkadı mı?
+Kedi kalemi okudu.
+Kedi kalemi okumadı.
+Kedi kalemler okudu.
+Kedi kalemi okudu mu?
+Kedi kalemi taşıdı.
+Kedi kalemi taşımadı.
+Kedi kalemler taşıdı.
+Kedi kalemi taşıdı mı?
+Kedi kalemi sakladı.
+Kedi kalemi saklamadı.
+Kedi kalemler sakladı.
+Kedi kalemi sakladı mı?
+Kedi kalemi boyadı.
+Kedi kalemi boyamadı.
+Kedi kalemler boyadı.
+Kedi kalemi boyadı mı?
+Kedi kalemi açtı.
+Kedi kalemi açmadı.
+Kedi kalemler açtı.
+Kedi kalemi açtı mı?
+Öğrenci kalemi aldı.
+Öğrenci kalemi almadı.
+Öğrenci kaleme baktı.
+Öğrenci kalemde durdu.
+Öğrenci kalemden geldi.
+Öğrenci kalemler aldı.
+Öğrenci kalemi aldı mı?
+Öğrenci kalemi gördü.
+Öğrenci kalemi görmedi.
+Öğrenci kalemler gördü.
+Öğrenci kalemi gördü mü?
+Öğrenci kalemi buldu.
+Öğrenci kalemi bulmadı.
+Öğrenci kalemler buldu.
+Öğrenci kalemi buldu mu?
+Öğrenci kalemi sattı.
+Öğrenci kalemi satmadı.
+Öğrenci kalemler sattı.
+Öğrenci kalemi sattı mı?
+Öğrenci kalemi yıkadı.
+Öğrenci kalemi yıkamadı.
+Öğrenci kalemler yıkadı.
+Öğrenci kalemi yıkadı mı?
+Öğrenci kalemi okudu.
+Öğrenci kalemi okumadı.
+Öğrenci kalemler okudu.
+Öğrenci kalemi okudu mu?
+Öğrenci kalemi taşıdı.
+Öğrenci kalemi taşımadı.
+Öğrenci kalemler taşıdı.
+Öğrenci kalemi taşıdı mı?
+Öğrenci kalemi sakladı.
+Öğrenci kalemi saklamadı.
+Öğrenci kalemler sakladı.
+Öğrenci kalemi sakladı mı?
+Öğrenci kalemi boyadı.
+Öğrenci kalemi boyamadı.
+Öğrenci kalemler boyadı.
+Öğrenci kalemi boyadı mı?
+Öğrenci kalemi açtı.
+Öğrenci kalemi açmadı.
+Öğrenci kalemler açtı.
+Öğrenci kalemi açtı mı?
+Adam kalemi aldı.
+Adam kalemi almadı.
+Adam kaleme baktı.
+Adam kalemde durdu.
+Adam kalemden geldi.
+Adam kalemler aldı.
+Adam kalemi aldı mı?
+Adam kalemi gördü.
+Adam kalemi görmedi.
+Adam kalemler gördü.
+Adam kalemi gördü mü?
+Adam kalemi buldu.
+Adam kalemi bulmadı.
+Adam kalemler buldu.
+Adam kalemi buldu mu?
+Adam kalemi sattı.
+Adam kalemi satmadı.
+Adam kalemler sattı.
+Adam kalemi sattı mı?
+Adam kalemi yıkadı.
+Adam kalemi yıkamadı.
+Adam kalemler yıkadı.
+Adam kalemi yıkadı mı?
+Adam kalemi okudu.
+Adam kalemi okumadı.
+Adam kalemler okudu.
+Adam kalemi okudu mu?
+Adam kalemi taşıdı.
+Adam kalemi taşımadı.
+Adam kalemler taşıdı.
+Adam kalemi taşıdı mı?
+Adam kalemi sakladı.
+Adam kalemi saklamadı.
+Adam kalemler sakladı.
+Adam kalemi sakladı mı?
+Adam kalemi boyadı.
+Adam kalemi boyamadı.
+Adam kalemler boyadı.
+Adam kalemi boyadı mı?
+Adam kalemi açtı.
+Adam kalemi açmadı.
+Adam kalemler açtı.
+Adam kalemi açtı mı?
+Kadın kalemi aldı.
+Kadın kalemi almadı.
+Kadın kaleme baktı.
+Kadın kalemde durdu.
+Kadın kalemden geldi.
+Kadın kalemler aldı.
+Kadın kalemi aldı mı?
+Kadın kalemi gördü.
+Kadın kalemi görmedi.
+Kadın kalemler gördü.
+Kadın kalemi gördü mü?
+Kadın kalemi buldu.
+Kadın kalemi bulmadı.
+Kadın kalemler buldu.
+Kadın kalemi buldu mu?
+Kadın kalemi sattı.
+Kadın kalemi satmadı.
+Kadın kalemler sattı.
+Kadın kalemi sattı mı?
+Kadın kalemi yıkadı.
+Kadın kalemi yıkamadı.
+Kadın kalemler yıkadı.
+Kadın kalemi yıkadı mı?
+Kadın kalemi okudu.
+Kadın kalemi okumadı.
+Kadın kalemler okudu.
+Kadın kalemi okudu mu?
+Kadın kalemi taşıdı.
+Kadın kalemi taşımadı.
+Kadın kalemler taşıdı.
+Kadın kalemi taşıdı mı?
+Kadın kalemi sakladı.
+Kadın kalemi saklamadı.
+Kadın kalemler sakladı.
+Kadın kalemi sakladı mı?
+Kadın kalemi boyadı.
+Kadın kalemi boyamadı.
+Kadın kalemler boyadı.
+Kadın kalemi boyadı mı?
+Kadın kalemi açtı.
+Kadın kalemi açmadı.
+Kadın kalemler açtı.
+Kadın kalemi açtı mı?
+Ali çiçeği aldı.
+Ali çiçeği almadı.
+Ali çiçeğe baktı.
+Ali çiçekte durdu.
+Ali çiçekten geldi.
+Ali çiçekler aldı.
+Çiçeğim çiçekte durdu.
+Ali çiçeği aldı mı?
+Ali çiçeği gördü.
+Ali çiçeği görmedi.
+Ali çiçekler gördü.
+Ali çiçeği gördü mü?
+Ali çiçeği buldu.
+Ali çiçeği bulmadı.
+Ali çiçekler buldu.
+Ali çiçeği buldu mu?
+Ali çiçeği sattı.
+Ali çiçeği satmadı.
+Ali çiçekler sattı.
+Ali çiçeği sattı mı?
+Ali çiçeği yıkadı.
+Ali çiçeği yıkamadı.
+Ali çiçekler yıkadı.
+Ali çiçeği yıkadı mı?
+Ali çiçeği okudu.
+Ali çiçeği okumadı.
+Ali çiçekler okudu.
+Ali çiçeği okudu mu?
+Ali çiçeği taşıdı.
+Ali çiçeği taşımadı.
+Ali çiçekler taşıdı.
+Ali çiçeği taşıdı mı?
+Ali çiçeği sakladı.
+Ali çiçeği saklamadı.
+Ali çiçekler sakladı.
+Ali çiçeği sakladı mı?
+Ali çiçeği boyadı.
+Ali çiçeği boyamadı.
+Ali çiçekler boyadı.
+Ali çiçeği boyadı mı?
+Ali çiçeği açtı.
+Ali çiçeği açmadı.
+Ali çiçekler açtı.
+Ali çiçeği açtı mı?
+Ayşe çiçeği aldı.
+Ayşe çiçeği almadı.
+Ayşe çiçeğe baktı.
+Ayşe çiçekte durdu.
+Ayşe çiçekten geldi.
+Ayşe çiçekler aldı.
+Ayşe çiçeği aldı mı?
+Ayşe çiçeği gördü.
+Ayşe çiçeği görmedi.
+Ayşe çiçekler gördü.
+Ayşe çiçeği gördü mü?
+Ayşe çiçeği buldu.
+Ayşe çiçeği bulmadı.
+Ayşe çiçekler buldu.
+Ayşe çiçeği buldu mu?
+Ayşe çiçeği sattı.
+Ayşe çiçeği satmadı.
+Ayşe çiçekler sattı.
+Ayşe çiçeği sattı mı?
+Ayşe çiçeği yıkadı.
+Ayşe çiçeği yıkamadı.
+Ayşe çiçekler yıkadı.
+Ayşe çiçeği yıkadı mı?
+Ayşe çiçeği okudu.
+Ayşe çiçeği okumadı.
+Ayşe çiçekler okudu.
+Ayşe çiçeği okudu mu?
+Ayşe çiçeği taşıdı.
+Ayşe çiçeği taşımadı.
+Ayşe çiçekler taşıdı.
+Ayşe çiçeği taşıdı mı?
+Ayşe çiçeği sakladı.
+Ayşe çiçeği saklamadı.
+Ayşe çiçekler sakladı.
+Ayşe çiçeği sakladı mı?
+Ayşe çiçeği boyadı.
+Ayşe çiçeği boyamadı.
+Ayşe çiçekler boyadı.
+Ayşe çiçeği boyadı mı?
+Ayşe çiçeği açtı.
+Ayşe çiçeği açmadı.
+Ayşe çiçekler açtı.
+Ayşe çiçeği açtı mı?
+Murat çiçeği aldı.
+Murat çiçeği almadı.
+Murat çiçeğe baktı.
+Murat çiçekte durdu.
+Murat çiçekten geldi.
+Murat çiçekler aldı.
+Murat çiçeği aldı mı?
+Murat çiçeği gördü.
+Murat çiçeği görmedi.
+Murat çiçekler gördü.
+Murat çiçeği gördü mü?
+Murat çiçeği buldu.
+Murat çiçeği bulmadı.
+Murat çiçekler buldu.
+Murat çiçeği buldu mu?
+Murat çiçeği sattı.
+Murat çiçeği satmadı.
+Murat çiçekler sattı.
+Murat çiçeği sattı mı?
+Murat çiçeği yıkadı.
+Murat çiçeği yıkamadı.
+Murat çiçekler yıkadı.
+Murat çiçeği yıkadı mı?
+Murat çiçeği okudu.
+Murat çiçeği okumadı.
+Murat çiçekler okudu.
+Murat çiçeği okudu mu?
+Murat çiçeği taşıdı.
+Murat çiçeği taşımadı.
+Murat çiçekler taşıdı.
+Murat çiçeği taşıdı mı?
+Murat çiçeği sakladı.
+Murat çiçeği saklamadı.
+Murat çiçekler sakladı.
+Murat çiçeği sakladı mı?
+Murat çiçeği boyadı.
+Murat çiçeği boyamadı.
+Murat çiçekler boyadı.
+Murat çiçeği boyadı mı?
+Murat çiçeği açtı.
+Murat çiçeği açmadı.
+Murat çiçekler açtı.
+Murat çiçeği açtı mı?
+Zeynep çiçeği aldı.
+Zeynep çiçeği almadı.
+Zeynep çiçeğe baktı.
+Zeynep çiçekte durdu.
+Zeynep çiçekten geldi.
+Zeynep çiçekler aldı.
+Zeynep çiçeği aldı mı?
+Zeynep çiçeği gördü.
+Zeynep çiçeği görmedi.
+Zeynep çiçekler gördü.
+Zeynep çiçeği gördü mü?
+Zeynep çiçeği buldu.
+Zeynep çiçeği bulmadı.
+Zeynep çiçekler buldu.
+Zeynep çiçeği buldu mu?
+Zeynep çiçeği sattı.
+Zeynep çiçeği satmadı.
+Zeynep çiçekler sattı.
+Zeynep çiçeği sattı mı?
+Zeynep çiçeği yıkadı.
+Zeynep çiçeği yıkamadı.
+Zeynep çiçekler yıkadı.
+Zeynep çiçeği yıkadı mı?
+Zeynep çiçeği okudu.
+Zeynep çiçeği okumadı.
+Zeynep çiçekler okudu.
+Zeynep çiçeği okudu mu?
+Zeynep çiçeği taşıdı.
+Zeynep çiçeği taşımadı.
+Zeynep çiçekler taşıdı.
+Zeynep çiçeği taşıdı mı?
+Zeynep çiçeği sakladı.
+Zeynep çiçeği saklamadı.
+Zeynep çiçekler sakladı.
+Zeynep çiçeği sakladı mı?
+Zeynep çiçeği boyadı.
+Zeynep çiçeği boyamadı.
+Zeynep çiçekler boyadı.
+Zeynep çiçeği boyadı mı?
+Zeynep çiçeği açtı.
+Zeynep çiçeği açmadı.
+Zeynep çiçekler açtı.
+Zeynep çiçeği açtı mı?
+Öğretmen çiçeği aldı.
+Öğretmen çiçeği almadı.
+Öğretmen çiçeğe baktı.
+Öğretmen çiçekte durdu.
+Öğretmen çiçekten geldi.
+Öğretmen çiçekler aldı.
+Öğretmen çiçeği aldı mı?
+Öğretmen çiçeği gördü.
+Öğretmen çiçeği görmedi.
+Öğretmen çiçekler gördü.
+Öğretmen çiçeği gördü mü?
+Öğretmen çiçeği buldu.
+Öğretmen çiçeği bulmadı.
+Öğretmen çiçekler buldu.
+Öğretmen çiçeği buldu mu?
+Öğretmen çiçeği sattı.
+Öğretmen çiçeği satmadı.
+Öğretmen çiçekler sattı.
+Öğretmen çiçeği sattı mı?
+Öğretmen çiçeği yıkadı.
+Öğretmen çiçeği yıkamadı.
+Öğretmen çiçekler yıkadı.
+Öğretmen çiçeği yıkadı mı?
+Öğretmen çiçeği okudu.
+Öğretmen çiçeği okumadı.
+Öğretmen çiçekler okudu.
+Öğretmen çiçeği okudu mu?
+Öğretmen çiçeği taşıdı.
+Öğretmen çiçeği taşımadı.
+Öğretmen çiçekler taşıdı.
+Öğretmen çiçeği taşıdı mı?
+Öğretmen çiçeği sakladı.
+Öğretmen çiçeği saklamadı.
+Öğretmen çiçekler sakladı.
+Öğretmen çiçeği sakladı mı?
+Öğretmen çiçeği boyadı.
+Öğretmen çiçeği boyamadı.
+Öğretmen çiçekler boyadı.
+Öğretmen çiçeği boyadı mı?
+Öğretmen çiçeği açtı.
+Öğretmen çiçeği açmadı.
+Öğretmen çiçekler açtı.
+Öğretmen çiçeği açtı mı?
+Çocuk çiçeği aldı.
+Çocuk çiçeği almadı.
+Çocuk çiçeğe baktı.
+Çocuk çiçekte durdu.
+Çocuk çiçekten geldi.
+Çocuk çiçekler aldı.
+Çocuk çiçeği aldı mı?
+Çocuk çiçeği gördü.
+Çocuk çiçeği görmedi.
+Çocuk çiçekler gördü.
+Çocuk çiçeği gördü mü?
+Çocuk çiçeği buldu.
+Çocuk çiçeği bulmadı.
+Çocuk çiçekler buldu.
+Çocuk çiçeği buldu mu?
+Çocuk çiçeği sattı.
+Çocuk çiçeği satmadı.
+Çocuk çiçekler sattı.
+Çocuk çiçeği sattı mı?
+Çocuk çiçeği yıkadı.
+Çocuk çiçeği yıkamadı.
+Çocuk çiçekler yıkadı.
+Çocuk çiçeği yıkadı mı?
+Çocuk çiçeği okudu.
+Çocuk çiçeği okumadı.
+Çocuk çiçekler okudu.
+Çocuk çiçeği okudu mu?
+Çocuk çiçeği taşıdı.
+Çocuk çiçeği taşımadı.
+Çocuk çiçekler taşıdı.
+Çocuk çiçeği taşıdı mı?
+Çocuk çiçeği sakladı.
+Çocuk çiçeği saklamadı.
+Çocuk çiçekler sakladı.
+Çocuk çiçeği sakladı mı?
+Çocuk çiçeği boyadı.
+Çocuk çiçeği boyamadı.
+Çocuk çiçekler boyadı.
+Çocuk çiçeği boyadı mı?
+Çocuk çiçeği açtı.
+Çocuk çiçeği açmadı.
+Çocuk çiçekler açtı.
+Çocuk çiçeği açtı mı?
+Kedi çiçeği aldı.
+Kedi çiçeği almadı.
+Kedi çiçeğe baktı.
+Kedi çiçekte durdu.
+Kedi çiçekten geldi.
+Kedi çiçekler aldı.
+Kedi çiçeği aldı mı?
+Kedi çiçeği gördü.
+Kedi çiçeği görmedi.
+Kedi çiçekler gördü.
+Kedi çiçeği gördü mü?
+Kedi çiçeği buldu.
+Kedi çiçeği bulmadı.
+Kedi çiçekler buldu.
+Kedi çiçeği buldu mu?
+Kedi çiçeği sattı.
+Kedi çiçeği satmadı.
+Kedi çiçekler sattı.
+Kedi çiçeği sattı mı?
+Kedi çiçeği yıkadı.
+Kedi çiçeği yıkamadı.
+Kedi çiçekler yıkadı.
+Kedi çiçeği yıkadı mı?
+Kedi çiçeği okudu.
+Kedi çiçeği okumadı.
+Kedi çiçekler okudu.
+Kedi çiçeği okudu mu?
+Kedi çiçeği taşıdı.
+Kedi çiçeği taşımadı.
+Kedi çiçekler taşıdı.
+Kedi çiçeği taşıdı mı?
+Kedi çiçeği sakladı.
+Kedi çiçeği saklamadı.
+Kedi çiçekler sakladı.
+Kedi çiçeği sakladı mı?
+Kedi çiçeği boyadı.
+Kedi çiçeği boyamadı.
+Kedi çiçekler boyadı.
+Kedi çiçeği boyadı mı?
+Kedi çiçeği açtı.
+Kedi çiçeği açmadı.
+Kedi çiçekler açtı.
+Kedi çiçeği açtı mı?
+Öğrenci çiçeği aldı.
+Öğrenci çiçeği almadı.
+Öğrenci çiçeğe baktı.
+Öğrenci çiçekte durdu.
+Öğrenci çiçekten geldi.
+Öğrenci çiçekler aldı.
+Öğrenci çiçeği aldı mı?
+Öğrenci çiçeği gördü.
+Öğrenci çiçeği görmedi.
+Öğrenci çiçekler gördü.
+Öğrenci çiçeği gördü mü?
+Öğrenci çiçeği buldu.
+Öğrenci çiçeği bulmadı.
+Öğrenci çiçekler buldu.
+Öğrenci çiçeği buldu mu?
+Öğrenci çiçeği sattı.
+Öğrenci çiçeği satmadı.
+Öğrenci çiçekler sattı.
+Öğrenci çiçeği sattı mı?
+Öğrenci çiçeği yıkadı.
+Öğrenci çiçeği yıkamadı.
+Öğrenci çiçekler yıkadı.
+Öğrenci çiçeği yıkadı mı?
+Öğrenci çiçeği okudu.
+Öğrenci çiçeği okumadı.
+Öğrenci çiçekler okudu.
+Öğrenci çiçeği okudu mu?
+Öğrenci çiçeği taşıdı.
+Öğrenci çiçeği taşımadı.
+Öğrenci çiçekler taşıdı.
+Öğrenci çiçeği taşıdı mı?
+Öğrenci çiçeği sakladı.
+Öğrenci çiçeği saklamadı.
+Öğrenci çiçekler sakladı.
+Öğrenci çiçeği sakladı mı?
+Öğrenci çiçeği boyadı.
+Öğrenci çiçeği boyamadı.
+Öğrenci çiçekler boyadı.
+Öğrenci çiçeği boyadı mı?
+Öğrenci çiçeği açtı.
+Öğrenci çiçeği açmadı.
+Öğrenci çiçekler açtı.
+Öğrenci çiçeği açtı mı?
+Adam çiçeği aldı.
+Adam çiçeği almadı.
+Adam çiçeğe baktı.
+Adam çiçekte durdu.
+Adam çiçekten geldi.
+Adam çiçekler aldı.
+Adam çiçeği aldı mı?
+Adam çiçeği gördü.
+Adam çiçeği görmedi.
+Adam çiçekler gördü.
+Adam çiçeği gördü mü?
+Adam çiçeği buldu.
+Adam çiçeği bulmadı.
+Adam çiçekler buldu.
+Adam çiçeği buldu mu?
+Adam çiçeği sattı.
+Adam çiçeği satmadı.
+Adam çiçekler sattı.
+Adam çiçeği sattı mı?
+Adam çiçeği yıkadı.
+Adam çiçeği yıkamadı.
+Adam çiçekler yıkadı.
+Adam çiçeği yıkadı mı?
+Adam çiçeği okudu.
+Adam çiçeği okumadı.
+Adam çiçekler okudu.
+Adam çiçeği okudu mu?
+Adam çiçeği taşıdı.
+Adam çiçeği taşımadı.
+Adam çiçekler taşıdı.
+Adam çiçeği taşıdı mı?
+Adam çiçeği sakladı.
+Adam çiçeği saklamadı.
+Adam çiçekler sakladı.
+Adam çiçeği sakladı mı?
+Adam çiçeği boyadı.
+Adam çiçeği boyamadı.
+Adam çiçekler boyadı.
+Adam çiçeği boyadı mı?
+Adam çiçeği açtı.
+Adam çiçeği açmadı.
+Adam çiçekler açtı.
+Adam çiçeği açtı mı?
+Kadın çiçeği aldı.
+Kadın çiçeği almadı.
+Kadın çiçeğe baktı.
+Kadın çiçekte durdu.
+Kadın çiçekten geldi.
+Kadın çiçekler aldı.
+Kadın çiçeği aldı mı?
+Kadın çiçeği gördü.
+Kadın çiçeği görmedi.
+Kadın çiçekler gördü.
+Kadın çiçeği gördü mü?
+Kadın çiçeği buldu.
+Kadın çiçeği bulmadı.
+Kadın çiçekler buldu.
+Kadın çiçeği buldu mu?
+Kadın çiçeği sattı.
+Kadın çiçeği satmadı.
+Kadın çiçekler sattı.
+Kadın çiçeği sattı mı?
+Kadın çiçeği yıkadı.
+Kadın çiçeği yıkamadı.
+Kadın çiçekler yıkadı.
+Kadın çiçeği yıkadı mı?
+Kadın çiçeği okudu.
+Kadın çiçeği okumadı.
+Kadın çiçekler okudu.
+Kadın çiçeği okudu mu?
+Kadın çiçeği taşıdı.
+Kadın çiçeği taşımadı.
+Kadın çiçekler taşıdı.
+Kadın çiçeği taşıdı mı?
+Kadın çiçeği sakladı.
+Kadın çiçeği saklamadı.
+Kadın çiçekler sakladı.
+Kadın çiçeği sakladı mı?
+Kadın çiçeği boyadı.
+Kadın çiçeği boyamadı.
+Kadın çiçekler boyadı.
+Kadın çiçeği boyadı mı?
+Kadın çiçeği açtı.
+Kadın çiçeği açmadı.
+Kadın çiçekler açtı.
+Kadın çiçeği açtı mı?
+Ali masayı aldı.
+Ali masayı almadı.
+Ali masaya baktı.
+Ali masada durdu.
+Ali masadan geldi.
+Ali masalar aldı.
+Masam masada durdu.
+Ali masayı aldı mı?
+Ali masayı gördü.
+Ali masayı görmedi.
+Ali masalar gördü.
+Ali masayı gördü mü?
+Ali masayı buldu.
+Ali masayı bulmadı.
+Ali masalar buldu.
+Ali masayı buldu mu?
+Ali masayı sattı.
+Ali masayı satmadı.
+Ali masalar sattı.
+Ali masayı sattı mı?
+Ali masayı yıkadı.
+Ali masayı yıkamadı.
+Ali masalar yıkadı.
+Ali masayı yıkadı mı?
+Ali masayı okudu.
+Ali masayı okumadı.
+Ali masalar okudu.
+Ali masayı okudu mu?
+Ali masayı taşıdı.
+Ali masayı taşımadı.
+Ali masalar taşıdı.
+Ali masayı taşıdı mı?
+Ali masayı sakladı.
+Ali masayı saklamadı.
+Ali masalar sakladı.
+Ali masayı sakladı mı?
+Ali masayı boyadı.
+Ali masayı boyamadı.
+Ali masalar boyadı.
+Ali masayı boyadı mı?
+Ali masayı açtı.
+Ali masayı açmadı.
+Ali masalar açtı.
+Ali masayı açtı mı?
+Ayşe masayı aldı.
+Ayşe masayı almadı.
+Ayşe masaya baktı.
+Ayşe masada durdu.
+Ayşe masadan geldi.
+Ayşe masalar aldı.
+Ayşe masayı aldı mı?
+Ayşe masayı gördü.
+Ayşe masayı görmedi.
+Ayşe masalar gördü.
+Ayşe masayı gördü mü?
+Ayşe masayı buldu.
+Ayşe masayı bulmadı.
+Ayşe masalar buldu.
+Ayşe masayı buldu mu?
+Ayşe masayı sattı.
+Ayşe masayı satmadı.
+Ayşe masalar sattı.
+Ayşe masayı sattı mı?
+Ayşe masayı yıkadı.
+Ayşe masayı yıkamadı.
+Ayşe masalar yıkadı.
+Ayşe masayı yıkadı mı?
+Ayşe masayı okudu.
+Ayşe masayı okumadı.
+Ayşe masalar okudu.
+Ayşe masayı okudu mu?
+Ayşe masayı taşıdı.
+Ayşe masayı taşımadı.
+Ayşe masalar taşıdı.
+Ayşe masayı taşıdı mı?
+Ayşe masayı sakladı.
+Ayşe masayı saklamadı.
+Ayşe masalar sakladı.
+Ayşe masayı sakladı mı?
+Ayşe masayı boyadı.
+Ayşe masayı boyamadı.
+Ayşe masalar boyadı.
+Ayşe masayı boyadı mı?
+Ayşe masayı açtı.
+Ayşe masayı açmadı.
+Ayşe masalar açtı.
+Ayşe masayı açtı mı?
+Murat masayı aldı.
+Murat masayı almadı.
+Murat masaya baktı.
+Murat masada durdu.
+Murat masadan geldi.
+Murat masalar aldı.
+Murat masayı aldı mı?
+Murat masayı gördü.
+Murat masayı görmedi.
+Murat masalar gördü.
+Murat masayı gördü mü?
+Murat masayı buldu.
+Murat masayı bulmadı.
+Murat masalar buldu.
+Murat masayı buldu mu?
+Murat masayı sattı.
+Murat masayı satmadı.
+Murat masalar sattı.
+Murat masayı sattı mı?
+Murat masayı yıkadı.
+Murat masayı yıkamadı.
+Murat masalar yıkadı.
+Murat masayı yıkadı mı?
+Murat masayı okudu.
+Murat masayı okumadı.
+Murat masalar okudu.
+Murat masayı okudu mu?
+Murat masayı taşıdı.
+Murat masayı taşımadı.
+Murat masalar taşıdı.
+Murat masayı taşıdı mı?
+Murat masayı sakladı.
+Murat masayı saklamadı.
+Murat masalar sakladı.
+Murat masayı sakladı mı?
+Murat masayı boyadı.
+Murat masayı boyamadı.
+Murat masalar boyadı.
+Murat masayı boyadı mı?
+Murat masayı açtı.
+Murat masayı açmadı.
+Murat masalar açtı.
+Murat masayı açtı mı?
+Zeynep masayı aldı.
+Zeynep masayı almadı.
+Zeynep masaya baktı.
+Zeynep masada durdu.
+Zeynep masadan geldi.
+Zeynep masalar aldı.
+Zeynep masayı aldı mı?
+Zeynep masayı gördü.
+Zeynep masayı görmedi.
+Zeynep masalar gördü.
+Zeynep masayı gördü mü?
+Zeynep masayı buldu.
+Zeynep masayı bulmadı.
+Zeynep masalar buldu.
+Zeynep masayı buldu mu?
+Zeynep masayı sattı.
+Zeynep masayı satmadı.
+Zeynep masalar sattı.
+Zeynep masayı sattı mı?
+Zeynep masayı yıkadı.
+Zeynep masayı yıkamadı.
+Zeynep masalar yıkadı.
+Zeynep masayı yıkadı mı?
+Zeynep masayı okudu.
+Zeynep masayı okumadı.
+Zeynep masalar okudu.
+Zeynep masayı okudu mu?
+Zeynep masayı taşıdı.
+Zeynep masayı taşımadı.
+Zeynep masalar taşıdı.
+Zeynep masayı taşıdı mı?
+Zeynep masayı sakladı.
+Zeynep masayı saklamadı.
+Zeynep masalar sakladı.
+Zeynep masayı sakladı mı?
+Zeynep masayı boyadı.
+Zeynep masayı boyamadı.
+Zeynep masalar boyadı.
+Zeynep masayı boyadı mı?
+Zeynep masayı açtı.
+Zeynep masayı açmadı.
+Zeynep masalar açtı.
+Zeynep masayı açtı mı?
+Öğretmen masayı aldı.
+Öğretmen masayı almadı.
+Öğretmen masaya baktı.
+Öğretmen masada durdu.
+Öğretmen masadan geldi.
+Öğretmen masalar aldı.
+Öğretmen masayı aldı mı?
+Öğretmen masayı gördü.
+Öğretmen masayı görmedi.
+Öğretmen masalar gördü.
+Öğretmen masayı gördü mü?
+Öğretmen masayı buldu.
+Öğretmen masayı bulmadı.
+Öğretmen masalar buldu.
+Öğretmen masayı buldu mu?
+Öğretmen masayı sattı.
+Öğretmen masayı satmadı.
+Öğretmen masalar sattı.
+Öğretmen masayı sattı mı?
+Öğretmen masayı yıkadı.
+Öğretmen masayı yıkamadı.
+Öğretmen masalar yıkadı.
+Öğretmen masayı yıkadı mı?
+Öğretmen masayı okudu.
+Öğretmen masayı okumadı.
+Öğretmen masalar okudu.
+Öğretmen masayı okudu mu?
+Öğretmen masayı taşıdı.
+Öğretmen masayı taşımadı.
+Öğretmen masalar taşıdı.
+Öğretmen masayı taşıdı mı?
+Öğretmen masayı sakladı.
+Öğretmen masayı saklamadı.
+Öğretmen masalar sakladı.
+Öğretmen masayı sakladı mı?
+Öğretmen masayı boyadı.
+Öğretmen masayı boyamadı.
+Öğretmen masalar boyadı.
+Öğretmen masayı boyadı mı?
+Öğretmen masayı açtı.
+Öğretmen masayı açmadı.
+Öğretmen masalar açtı.
+Öğretmen masayı açtı mı?
+Çocuk masayı aldı.
+Çocuk masayı almadı.
+Çocuk masaya baktı.
+Çocuk masada durdu.
+Çocuk masadan geldi.
+Çocuk masalar aldı.
+Çocuk masayı aldı mı?
+Çocuk masayı gördü.
+Çocuk masayı görmedi.
+Çocuk masalar gördü.
+Çocuk masayı gördü mü?
+Çocuk masayı buldu.
+Çocuk masayı bulmadı.
+Çocuk masalar buldu.
+Çocuk masayı buldu mu?
+Çocuk masayı sattı.
+Çocuk masayı satmadı.
+Çocuk masalar sattı.
+Çocuk masayı sattı mı?
+Çocuk masayı yıkadı.
+Çocuk masayı yıkamadı.
+Çocuk masalar yıkadı.
+Çocuk masayı yıkadı mı?
+Çocuk masayı okudu.
+Çocuk masayı okumadı.
+Çocuk masalar okudu.
+Çocuk masayı okudu mu?
+Çocuk masayı taşıdı.
+Çocuk masayı taşımadı.
+Çocuk masalar taşıdı.
+Çocuk masayı taşıdı mı?
+Çocuk masayı sakladı.
+Çocuk masayı saklamadı.
+Çocuk masalar sakladı.
+Çocuk masayı sakladı mı?
+Çocuk masayı boyadı.
+Çocuk masayı boyamadı.
+Çocuk masalar boyadı.
+Çocuk masayı boyadı mı?
+Çocuk masayı açtı.
+Çocuk masayı açmadı.
+Çocuk masalar açtı.
+Çocuk masayı açtı mı?
+Kedi masayı aldı.
+Kedi masayı almadı.
+Kedi masaya baktı.
+Kedi masada durdu.
+Kedi masadan geldi.
+Kedi masalar aldı.
+Kedi masayı aldı mı?
+Kedi masayı gördü.
+Kedi masayı görmedi.
+Kedi masalar gördü.
+Kedi masayı gördü mü?
+Kedi masayı buldu.
+Kedi masayı bulmadı.
+Kedi masalar buldu.
+Kedi masayı buldu mu?
+Kedi masayı sattı.
+Kedi masayı satmadı.
+Kedi masalar sattı.
+Kedi masayı sattı mı?
+Kedi masayı yıkadı.
+Kedi masayı yıkamadı.
+Kedi masalar yıkadı.
+Kedi masayı yıkadı mı?
+Kedi masayı okudu.
+Kedi masayı okumadı.
+Kedi masalar okudu.
+Kedi masayı okudu mu?
+Kedi masayı taşıdı.
+Kedi masayı taşımadı.
+Kedi masalar taşıdı.
+Kedi masayı taşıdı mı?
+Kedi masayı sakladı.
+Kedi masayı saklamadı.
+Kedi masalar sakladı.
+Kedi masayı sakladı mı?
+Kedi masayı boyadı.
+Kedi masayı boyamadı.
+Kedi masalar boyadı.
+Kedi masayı boyadı mı?
+Kedi masayı açtı.
+Kedi masayı açmadı.
+Kedi masalar açtı.
+Kedi masayı açtı mı?
+Öğrenci masayı aldı.
+Öğrenci masayı almadı.
+Öğrenci masaya baktı.
+Öğrenci masada durdu.
+Öğrenci masadan geldi.
+Öğrenci masalar aldı.
+Öğrenci masayı aldı mı?
+Öğrenci masayı gördü.
+Öğrenci masayı görmedi.
+Öğrenci masalar gördü.
+Öğrenci masayı gördü mü?
+Öğrenci masayı buldu.
+Öğrenci masayı bulmadı.
+Öğrenci masalar buldu.
+Öğrenci masayı buldu mu?
+Öğrenci masayı sattı.
+Öğrenci masayı satmadı.
+Öğrenci masalar sattı.
+Öğrenci masayı sattı mı?
+Öğrenci masayı yıkadı.
+Öğrenci masayı yıkamadı.
+Öğrenci masalar yıkadı.
+Öğrenci masayı yıkadı mı?
+Öğrenci masayı okudu.
+Öğrenci masayı okumadı.
+Öğrenci masalar okudu.
+Öğrenci masayı okudu mu?
+Öğrenci masayı taşıdı.
+Öğrenci masayı taşımadı.
+Öğrenci masalar taşıdı.
+Öğrenci masayı taşıdı mı?
+Öğrenci masayı sakladı.
+Öğrenci masayı saklamadı.
+Öğrenci masalar sakladı.
+Öğrenci masayı sakladı mı?
+Öğrenci masayı boyadı.
+Öğrenci masayı boyamadı.
+Öğrenci masalar boyadı.
+Öğrenci masayı boyadı mı?
+Öğrenci masayı açtı.
+Öğrenci masayı açmadı.
+Öğrenci masalar açtı.
+Öğrenci masayı açtı mı?
+Adam masayı aldı.
+Adam masayı almadı.
+Adam masaya baktı.
+Adam masada durdu.
+Adam masadan geldi.
+Adam masalar aldı.
+Adam masayı aldı mı?
+Adam masayı gördü.
+Adam masayı görmedi.
+Adam masalar gördü.
+Adam masayı gördü mü?
+Adam masayı buldu.
+Adam masayı bulmadı.
+Adam masalar buldu.
+Adam masayı buldu mu?
+Adam masayı sattı.
+Adam masayı satmadı.
+Adam masalar sattı.
+Adam masayı sattı mı?
+Adam masayı yıkadı.
+Adam masayı yıkamadı.
+Adam masalar yıkadı.
+Adam masayı yıkadı mı?
+Adam masayı okudu.
+Adam masayı okumadı.
+Adam masalar okudu.
+Adam masayı okudu mu?
+Adam masayı taşıdı.
+Adam masayı taşımadı.
+Adam masalar taşıdı.
+Adam masayı taşıdı mı?
+Adam masayı sakladı.
+Adam masayı saklamadı.
+Adam masalar sakladı.
+Adam masayı sakladı mı?
+Adam masayı boyadı.
+Adam masayı boyamadı.
+Adam masalar boyadı.
+Adam masayı boyadı mı?
+Adam masayı açtı.
+Adam masayı açmadı.
+Adam masalar açtı.
+Adam masayı açtı mı?
+Kadın masayı aldı.
+Kadın masayı almadı.
+Kadın masaya baktı.
+Kadın masada durdu.
+Kadın masadan geldi.
+Kadın masalar aldı.
+Kadın masayı aldı mı?
+Kadın masayı gördü.
+Kadın masayı görmedi.
+Kadın masalar gördü.
+Kadın masayı gördü mü?
+Kadın masayı buldu.
+Kadın masayı bulmadı.
+Kadın masalar buldu.
+Kadın masayı buldu mu?
+Kadın masayı sattı.
+Kadın masayı satmadı.
+Kadın masalar sattı.
+Kadın masayı sattı mı?
+Kadın masayı yıkadı.
+Kadın masayı yıkamadı.
+Kadın masalar yıkadı.
+Kadın masayı yıkadı mı?
+Kadın masayı okudu.
+Kadın masayı okumadı.
+Kadın masalar okudu.
+Kadın masayı okudu mu?
+Kadın masayı taşıdı.
+Kadın masayı taşımadı.
+Kadın masalar taşıdı.
+Kadın masayı taşıdı mı?
+Kadın masayı sakladı.
+Kadın masayı saklamadı.
+Kadın masalar sakladı.
+Kadın masayı sakladı mı?
+Kadın masayı boyadı.
+Kadın masayı boyamadı.
+Kadın masalar boyadı.
+Kadın masayı boyadı mı?
+Kadın masayı açtı.
+Kadın masayı açmadı.
+Kadın masalar açtı.
+Kadın masayı açtı mı?
+Ali köpeği aldı.
+Ali köpeği almadı.
+Ali köpeğe baktı.
+Ali köpekte durdu.
+Ali köpekten geldi.
+Ali köpekler aldı.
+Köpeğim köpekte durdu.
+Ali köpeği aldı mı?
+Ali köpeği gördü.
+Ali köpeği görmedi.
+Ali köpekler gördü.
+Ali köpeği gördü mü?
+Ali köpeği buldu.
+Ali köpeği bulmadı.
+Ali köpekler buldu.
+Ali köpeği buldu mu?
+Ali köpeği sattı.
+Ali köpeği satmadı.
+Ali köpekler sattı.
+Ali köpeği sattı mı?
+Ali köpeği yıkadı.
+Ali köpeği yıkamadı.
+Ali köpekler yıkadı.
+Ali köpeği yıkadı mı?
+Ali köpeği okudu.
+Ali köpeği okumadı.
+Ali köpekler okudu.
+Ali köpeği okudu mu?
+Ali köpeği taşıdı.
+Ali köpeği taşımadı.
+Ali köpekler taşıdı.
+Ali köpeği taşıdı mı?
+Ali köpeği sakladı.
+Ali köpeği saklamadı.
+Ali köpekler sakladı.
+Ali köpeği sakladı mı?
+Ali köpeği boyadı.
+Ali köpeği boyamadı.
+Ali köpekler boyadı.
+Ali köpeği boyadı mı?
+Ali köpeği açtı.
+Ali köpeği açmadı.
+Ali köpekler açtı.
+Ali köpeği açtı mı?
+Ayşe köpeği aldı.
+Ayşe köpeği almadı.
+Ayşe köpeğe baktı.
+Ayşe köpekte durdu.
+Ayşe köpekten geldi.
+Ayşe köpekler aldı.
+Ayşe köpeği aldı mı?
+Ayşe köpeği gördü.
+Ayşe köpeği görmedi.
+Ayşe köpekler gördü.
+Ayşe köpeği gördü mü?
+Ayşe köpeği buldu.
+Ayşe köpeği bulmadı.
+Ayşe köpekler buldu.
+Ayşe köpeği buldu mu?
+Ayşe köpeği sattı.
+Ayşe köpeği satmadı.
+Ayşe köpekler sattı.
+Ayşe köpeği sattı mı?
+Ayşe köpeği yıkadı.
+Ayşe köpeği yıkamadı.
+Ayşe köpekler yıkadı.
+Ayşe köpeği yıkadı mı?
+Ayşe köpeği okudu.
+Ayşe köpeği okumadı.
+Ayşe köpekler okudu.
+Ayşe köpeği okudu mu?
+Ayşe köpeği taşıdı.
+Ayşe köpeği taşımadı.
+Ayşe köpekler taşıdı.
+Ayşe köpeği taşıdı mı?
+Ayşe köpeği sakladı.
+Ayşe köpeği saklamadı.
+Ayşe köpekler sakladı.
+Ayşe köpeği sakladı mı?
+Ayşe köpeği boyadı.
+Ayşe köpeği boyamadı.
+Ayşe köpekler boyadı.
+Ayşe köpeği boyadı mı?
+Ayşe köpeği açtı.
+Ayşe köpeği açmadı.
+Ayşe köpekler açtı.
+Ayşe köpeği açtı mı?
+Murat köpeği aldı.
+Murat köpeği almadı.
+Murat köpeğe baktı.
+Murat köpekte durdu.
+Murat köpekten geldi.
+Murat köpekler aldı.
+Murat köpeği aldı mı?
+Murat köpeği gördü.
+Murat köpeği görmedi.
+Murat köpekler gördü.
+Murat köpeği gördü mü?
+Murat köpeği buldu.
+Murat köpeği bulmadı.
+Murat köpekler buldu.
+Murat köpeği buldu mu?
+Murat köpeği sattı.
+Murat köpeği satmadı.
+Murat köpekler sattı.
+Murat köpeği sattı mı?
+Murat köpeği yıkadı.
+Murat köpeği yıkamadı.
+Murat köpekler yıkadı.
+Murat köpeği yıkadı mı?
+Murat köpeği okudu.
+Murat köpeği okumadı.
+Murat köpekler okudu.
+Murat köpeği okudu mu?
+Murat köpeği taşıdı.
+Murat köpeği taşımadı.
+Murat köpekler taşıdı.
+Murat köpeği taşıdı mı?
+Murat köpeği sakladı.
+Murat köpeği saklamadı.
+Murat köpekler sakladı.
+Murat köpeği sakladı mı?
+Murat köpeği boyadı.
+Murat köpeği boyamadı.
+Murat köpekler boyadı.
+Murat köpeği boyadı mı?
+Murat köpeği açtı.
+Murat köpeği açmadı.
+Murat köpekler açtı.
+Murat köpeği açtı mı?
+Zeynep köpeği aldı.
+Zeynep köpeği almadı.
+Zeynep köpeğe baktı.
+Zeynep köpekte durdu.
+Zeynep köpekten geldi.
+Zeynep köpekler aldı.
+Zeynep köpeği aldı mı?
+Zeynep köpeği gördü.
+Zeynep köpeği görmedi.
+Zeynep köpekler gördü.
+Zeynep köpeği gördü mü?
+Zeynep köpeği buldu.
+Zeynep köpeği bulmadı.
+Zeynep köpekler buldu.
+Zeynep köpeği buldu mu?
+Zeynep köpeği sattı.
+Zeynep köpeği satmadı.
+Zeynep köpekler sattı.
+Zeynep köpeği sattı mı?
+Zeynep köpeği yıkadı.
+Zeynep köpeği yıkamadı.
+Zeynep köpekler yıkadı.
+Zeynep köpeği yıkadı mı?
+Zeynep köpeği okudu.
+Zeynep köpeği okumadı.
+Zeynep köpekler okudu.
+Zeynep köpeği okudu mu?
+Zeynep köpeği taşıdı.
+Zeynep köpeği taşımadı.
+Zeynep köpekler taşıdı.
+Zeynep köpeği taşıdı mı?
+Zeynep köpeği sakladı.
+Zeynep köpeği saklamadı.
+Zeynep köpekler sakladı.
+Zeynep köpeği sakladı mı?
+Zeynep köpeği boyadı.
+Zeynep köpeği boyamadı.
+Zeynep köpekler boyadı.
+Zeynep köpeği boyadı mı?
+Zeynep köpeği açtı.
+Zeynep köpeği açmadı.
+Zeynep köpekler açtı.
+Zeynep köpeği açtı mı?
+Öğretmen köpeği aldı.
+Öğretmen köpeği almadı.
+Öğretmen köpeğe baktı.
+Öğretmen köpekte durdu.
+Öğretmen köpekten geldi.
+Öğretmen köpekler aldı.
+Öğretmen köpeği aldı mı?
+Öğretmen köpeği gördü.
+Öğretmen köpeği görmedi.
+Öğretmen köpekler gördü.
+Öğretmen köpeği gördü mü?
+Öğretmen köpeği buldu.
+Öğretmen köpeği bulmadı.
+Öğretmen köpekler buldu.
+Öğretmen köpeği buldu mu?
+Öğretmen köpeği sattı.
+Öğretmen köpeği satmadı.
+Öğretmen köpekler sattı.
+Öğretmen köpeği sattı mı?
+Öğretmen köpeği yıkadı.
+Öğretmen köpeği yıkamadı.
+Öğretmen köpekler yıkadı.
+Öğretmen köpeği yıkadı mı?
+Öğretmen köpeği okudu.
+Öğretmen köpeği okumadı.
+Öğretmen köpekler okudu.
+Öğretmen köpeği okudu mu?
+Öğretmen köpeği taşıdı.
+Öğretmen köpeği taşımadı.
+Öğretmen köpekler taşıdı.
+Öğretmen köpeği taşıdı mı?
+Öğretmen köpeği sakladı.
+Öğretmen köpeği saklamadı.
+Öğretmen köpekler sakladı.
+Öğretmen köpeği sakladı mı?
+Öğretmen köpeği boyadı.
+Öğretmen köpeği boyamadı.
+Öğretmen köpekler boyadı.
+Öğretmen köpeği boyadı mı?
+Öğretmen köpeği açtı.
+Öğretmen köpeği açmadı.
+Öğretmen köpekler açtı.
+Öğretmen köpeği açtı mı?
+Çocuk köpeği aldı.
+Çocuk köpeği almadı.
+Çocuk köpeğe baktı.
+Çocuk köpekte durdu.
+Çocuk köpekten geldi.
+Çocuk köpekler aldı.
+Çocuk köpeği aldı mı?
+Çocuk köpeği gördü.
+Çocuk köpeği görmedi.
+Çocuk köpekler gördü.
+Çocuk köpeği gördü mü?
+Çocuk köpeği buldu.
+Çocuk köpeği bulmadı.
+Çocuk köpekler buldu.
+Çocuk köpeği buldu mu?
+Çocuk köpeği sattı.
+Çocuk köpeği satmadı.
+Çocuk köpekler sattı.
+Çocuk köpeği sattı mı?
+Çocuk köpeği yıkadı.
+Çocuk köpeği yıkamadı.
+Çocuk köpekler yıkadı.
+Çocuk köpeği yıkadı mı?
+Çocuk köpeği okudu.
+Çocuk köpeği okumadı.
+Çocuk köpekler okudu.
+Çocuk köpeği okudu mu?
+Çocuk köpeği taşıdı.
+Çocuk köpeği taşımadı.
+Çocuk köpekler taşıdı.
+Çocuk köpeği taşıdı mı?
+Çocuk köpeği sakladı.
+Çocuk köpeği saklamadı.
+Çocuk köpekler sakladı.
+Çocuk köpeği sakladı mı?
+Çocuk köpeği boyadı.
+Çocuk köpeği boyamadı.
+Çocuk köpekler boyadı.
+Çocuk köpeği boyadı mı?
+Çocuk köpeği açtı.
+Çocuk köpeği açmadı.
+Çocuk köpekler açtı.
+Çocuk köpeği açtı mı?
+Kedi köpeği aldı.
+Kedi köpeği almadı.
+Kedi köpeğe baktı.
+Kedi köpekte durdu.
+Kedi köpekten geldi.
+Kedi köpekler aldı.
+Kedi köpeği aldı mı?
+Kedi köpeği gördü.
+Kedi köpeği görmedi.
+Kedi köpekler gördü.
+Kedi köpeği gördü mü?
+Kedi köpeği buldu.
+Kedi köpeği bulmadı.
+Kedi köpekler buldu.
+Kedi köpeği buldu mu?
+Kedi köpeği sattı.
+Kedi köpeği satmadı.
+Kedi köpekler sattı.
+Kedi köpeği sattı mı?
+Kedi köpeği yıkadı.
+Kedi köpeği yıkamadı.
+Kedi köpekler yıkadı.
+Kedi köpeği yıkadı mı?
+Kedi köpeği okudu.
+Kedi köpeği okumadı.
+Kedi köpekler okudu.
+Kedi köpeği okudu mu?
+Kedi köpeği taşıdı.
+Kedi köpeği taşımadı.
+Kedi köpekler taşıdı.
+Kedi köpeği taşıdı mı?
+Kedi köpeği sakladı.
+Kedi köpeği saklamadı.
+Kedi köpekler sakladı.
+Kedi köpeği sakladı mı?
+Kedi köpeği boyadı.
+Kedi köpeği boyamadı.
+Kedi köpekler boyadı.
+Kedi köpeği boyadı mı?
+Kedi köpeği açtı.
+Kedi köpeği açmadı.
+Kedi köpekler açtı.
+Kedi köpeği açtı mı?
+Öğrenci köpeği aldı.
+Öğrenci köpeği almadı.
+Öğrenci köpeğe baktı.
+Öğrenci köpekte durdu.
+Öğrenci köpekten geldi.
+Öğrenci köpekler aldı.
+Öğrenci köpeği aldı mı?
+Öğrenci köpeği gördü.
+Öğrenci köpeği görmedi.
+Öğrenci köpekler gördü.
+Öğrenci köpeği gördü mü?
+Öğrenci köpeği buldu.
+Öğrenci köpeği bulmadı.
+Öğrenci köpekler buldu.
+Öğrenci köpeği buldu mu?
+Öğrenci köpeği sattı.
+Öğrenci köpeği satmadı.
+Öğrenci köpekler sattı.
+Öğrenci köpeği sattı mı?
+Öğrenci köpeği yıkadı.
+Öğrenci köpeği yıkamadı.
+Öğrenci köpekler yıkadı.
+Öğrenci köpeği yıkadı mı?
+Öğrenci köpeği okudu.
+Öğrenci köpeği okumadı.
+Öğrenci köpekler okudu.
+Öğrenci köpeği okudu mu?
+Öğrenci köpeği taşıdı.
+Öğrenci köpeği taşımadı.
+Öğrenci köpekler taşıdı.
+Öğrenci köpeği taşıdı mı?
+Öğrenci köpeği sakladı.
+Öğrenci köpeği saklamadı.
+Öğrenci köpekler sakladı.
+Öğrenci köpeği sakladı mı?
+Öğrenci köpeği boyadı.
+Öğrenci köpeği boyamadı.
+Öğrenci köpekler boyadı.
+Öğrenci köpeği boyadı mı?
+Öğrenci köpeği açtı.
+Öğrenci köpeği açmadı.
+Öğrenci köpekler açtı.
+Öğrenci köpeği açtı mı?
+Adam köpeği aldı.
+Adam köpeği almadı.
+Adam köpeğe baktı.
+Adam köpekte durdu.
+Adam köpekten geldi.
+Adam köpekler aldı.
+Adam köpeği aldı mı?
+Adam köpeği gördü.
+Adam köpeği görmedi.
+Adam köpekler gördü.
+Adam köpeği gördü mü?
+Adam köpeği buldu.
+Adam köpeği bulmadı.
+Adam köpekler buldu.
+Adam köpeği buldu mu?
+Adam köpeği sattı.
+Adam köpeği satmadı.
+Adam köpekler sattı.
+Adam köpeği sattı mı?
+Adam köpeği yıkadı.
+Adam köpeği yıkamadı.
+Adam köpekler yıkadı.
+Adam köpeği yıkadı mı?
+Adam köpeği okudu.
+Adam köpeği okumadı.
+Adam köpekler okudu.
+Adam köpeği okudu mu?
+Adam köpeği taşıdı.
+Adam köpeği taşımadı.
+Adam köpekler taşıdı.
+Adam köpeği taşıdı mı?
+Adam köpeği sakladı.
+Adam köpeği saklamadı.
+Adam köpekler sakladı.
+Adam köpeği sakladı mı?
+Adam köpeği boyadı.
+Adam köpeği boyamadı.
+Adam köpekler boyadı.
+Adam köpeği boyadı mı?
+Adam köpeği açtı.
+Adam köpeği açmadı.
+Adam köpekler açtı.
+Adam köpeği açtı mı?
+Kadın köpeği aldı.
+Kadın köpeği almadı.
+Kadın köpeğe baktı.
+Kadın köpekte durdu.
+Kadın köpekten geldi.
+Kadın köpekler aldı.
+Kadın köpeği aldı mı?
+Kadın köpeği gördü.
+Kadın köpeği görmedi.
+Kadın köpekler gördü.
+Kadın köpeği gördü mü?
+Kadın köpeği buldu.
+Kadın köpeği bulmadı.
+Kadın köpekler buldu.
+Kadın köpeği buldu mu?
+Kadın köpeği sattı.
+Kadın köpeği satmadı.
+Kadın köpekler sattı.
+Kadın köpeği sattı mı?
+Kadın köpeği yıkadı.
+Kadın köpeği yıkamadı.
+Kadın köpekler yıkadı.
+Kadın köpeği yıkadı mı?
+Kadın köpeği okudu.
+Kadın köpeği okumadı.
+Kadın köpekler okudu.
+Kadın köpeği okudu mu?
+Kadın köpeği taşıdı.
+Kadın köpeği taşımadı.
+Kadın köpekler taşıdı.
+Kadın köpeği taşıdı mı?
+Kadın köpeği sakladı.
+Kadın köpeği saklamadı.
+Kadın köpekler sakladı.
+Kadın köpeği sakladı mı?
+Kadın köpeği boyadı.
+Kadın köpeği boyamadı.
+Kadın köpekler boyadı.
+Kadın köpeği boyadı mı?
+Kadın köpeği açtı.
+Kadın köpeği açmadı.
+Kadın köpekler açtı.
+Kadın köpeği açtı mı?
+Ali gözü aldı.
+Ali gözü almadı.
+Ali göze baktı.
+Ali gözde durdu.
+Ali gözden geldi.
+Ali gözler aldı.
+Gözüm gözde durdu.
+Ali gözü aldı mı?
+Ali gözü gördü.
+Ali gözü görmedi.
+Ali gözler gördü.
+Ali gözü gördü mü?
+Ali gözü buldu.
+Ali gözü bulmadı.
+Ali gözler buldu.
+Ali gözü buldu mu?
+Ali gözü sattı.
+Ali gözü satmadı.
+Ali gözler sattı.
+Ali gözü sattı mı?
+Ali gözü yıkadı.
+Ali gözü yıkamadı.
+Ali gözler yıkadı.
+Ali gözü yıkadı mı?
+Ali gözü okudu.
+Ali gözü okumadı.
+Ali gözler okudu.
+Ali gözü okudu mu?
+Ali gözü taşıdı.
+Ali gözü taşımadı.
+Ali gözler taşıdı.
+Ali gözü taşıdı mı?
+Ali gözü sakladı.
+Ali gözü saklamadı.
+Ali gözler sakladı.
+Ali gözü sakladı mı?
+Ali gözü boyadı.
+Ali gözü boyamadı.
+Ali gözler boyadı.
+Ali gözü boyadı mı?
+Ali gözü açtı.
+Ali gözü açmadı.
+Ali gözler açtı.
+Ali gözü açtı mı?
+Ayşe gözü aldı.
+Ayşe gözü almadı.
+Ayşe göze baktı.
+Ayşe gözde durdu.
+Ayşe gözden geldi.
+Ayşe gözler aldı.
+Ayşe gözü aldı mı?
+Ayşe gözü gördü.
+Ayşe gözü görmedi.
+Ayşe gözler gördü.
+Ayşe gözü gördü mü?
+Ayşe gözü buldu.
+Ayşe gözü bulmadı.
+Ayşe gözler buldu.
+Ayşe gözü buldu mu?
+Ayşe gözü sattı.
+Ayşe gözü satmadı.
+Ayşe gözler sattı.
+Ayşe gözü sattı mı?
+Ayşe gözü yıkadı.
+Ayşe gözü yıkamadı.
+Ayşe gözler yıkadı.
+Ayşe gözü yıkadı mı?
+Ayşe gözü okudu.
+Ayşe gözü okumadı.
+Ayşe gözler okudu.
+Ayşe gözü okudu mu?
+Ayşe gözü taşıdı.
+Ayşe gözü taşımadı.
+Ayşe gözler taşıdı.
+Ayşe gözü taşıdı mı?
+Ayşe gözü sakladı.
+Ayşe gözü saklamadı.
+Ayşe gözler sakladı.
+Ayşe gözü sakladı mı?
+Ayşe gözü boyadı.
+Ayşe gözü boyamadı.
+Ayşe gözler boyadı.
+Ayşe gözü boyadı mı?
+Ayşe gözü açtı.
+Ayşe gözü açmadı.
+Ayşe gözler açtı.
+Ayşe gözü açtı mı?
+Murat gözü aldı.
+Murat gözü almadı.
+Murat göze baktı.
+Murat gözde durdu.
+Murat gözden geldi.
+Murat gözler aldı.
+Murat gözü aldı mı?
+Murat gözü gördü.
+Murat gözü görmedi.
+Murat gözler gördü.
+Murat gözü gördü mü?
+Murat gözü buldu.
+Murat gözü bulmadı.
+Murat gözler buldu.
+Murat gözü buldu mu?
+Murat gözü sattı.
+Murat gözü satmadı.
+Murat gözler sattı.
+Murat gözü sattı mı?
+Murat gözü yıkadı.
+Murat gözü yıkamadı.
+Murat gözler yıkadı.
+Murat gözü yıkadı mı?
+Murat gözü okudu.
+Murat gözü okumadı.
+Murat gözler okudu.
+Murat gözü okudu mu?
+Murat gözü taşıdı.
+Murat gözü taşımadı.
+Murat gözler taşıdı.
+Murat gözü taşıdı mı?
+Murat gözü sakladı.
+Murat gözü saklamadı.
+Murat gözler sakladı.
+Murat gözü sakladı mı?
+Murat gözü boyadı.
+Murat gözü boyamadı.
+Murat gözler boyadı.
+Murat gözü boyadı mı?
+Murat gözü açtı.
+Murat gözü açmadı.
+Murat gözler açtı.
+Murat gözü açtı mı?
+Zeynep gözü aldı.
+Zeynep gözü almadı.
+Zeynep göze baktı.
+Zeynep gözde durdu.
+Zeynep gözden geldi.
+Zeynep gözler aldı.
+Zeynep gözü aldı mı?
+Zeynep gözü gördü.
+Zeynep gözü görmedi.
+Zeynep gözler gördü.
+Zeynep gözü gördü mü?
+Zeynep gözü buldu.
+Zeynep gözü bulmadı.
+Zeynep gözler buldu.
+Zeynep gözü buldu mu?
+Zeynep gözü sattı.
+Zeynep gözü satmadı.
+Zeynep gözler sattı.
+Zeynep gözü sattı mı?
+Zeynep gözü yıkadı.
+Zeynep gözü yıkamadı.
+Zeynep gözler yıkadı.
+Zeynep gözü yıkadı mı?
+Zeynep gözü okudu.
+Zeynep gözü okumadı.
+Zeynep gözler okudu.
+Zeynep gözü okudu mu?
+Zeynep gözü taşıdı.
+Zeynep gözü taşımadı.
+Zeynep gözler taşıdı.
+Zeynep gözü taşıdı mı?
+Zeynep gözü sakladı.
+Zeynep gözü saklamadı.
+Zeynep gözler sakladı.
+Zeynep gözü sakladı mı?
+Zeynep gözü boyadı.
+Zeynep gözü boyamadı.
+Zeynep gözler boyadı.
+Zeynep gözü boyadı mı?
+Zeynep gözü açtı.
+Zeynep gözü açmadı.
+Zeynep gözler açtı.
+Zeynep gözü açtı mı?
+Öğretmen gözü aldı.
+Öğretmen gözü almadı.
+Öğretmen göze baktı.
+Öğretmen gözde durdu.
+Öğretmen gözden geldi.
+Öğretmen gözler aldı.
+Öğretmen gözü aldı mı?
+Öğretmen gözü gördü.
+Öğretmen gözü görmedi.
+Öğretmen gözler gördü.
+Öğretmen gözü gördü mü?
+Öğretmen gözü buldu.
+Öğretmen gözü bulmadı.
+Öğretmen gözler buldu.
+Öğretmen gözü buldu mu?
+Öğretmen gözü sattı.
+Öğretmen gözü satmadı.
+Öğretmen gözler sattı.
+Öğretmen gözü sattı mı?
+Öğretmen gözü yıkadı.
+Öğretmen gözü yıkamadı.
+Öğretmen gözler yıkadı.
+Öğretmen gözü yıkadı mı?
+Öğretmen gözü okudu.
+Öğretmen gözü okumadı.
+Öğretmen gözler okudu.
+Öğretmen gözü okudu mu?
+Öğretmen gözü taşıdı.
+Öğretmen gözü taşımadı.
+Öğretmen gözler taşıdı.
+Öğretmen gözü taşıdı mı?
+Öğretmen gözü sakladı.
+Öğretmen gözü saklamadı.
+Öğretmen gözler sakladı.
+Öğretmen gözü sakladı mı?
+Öğretmen gözü boyadı.
+Öğretmen gözü boyamadı.
+Öğretmen gözler boyadı.
+Öğretmen gözü boyadı mı?
+Öğretmen gözü açtı.
+Öğretmen gözü açmadı.
+Öğretmen gözler açtı.
+Öğretmen gözü açtı mı?
+Çocuk gözü aldı.
+Çocuk gözü almadı.
+Çocuk göze baktı.
+Çocuk gözde durdu.
+Çocuk gözden geldi.
+Çocuk gözler aldı.
+Çocuk gözü aldı mı?
+Çocuk gözü gördü.
+Çocuk gözü görmedi.
+Çocuk gözler gördü.
+Çocuk gözü gördü mü?
+Çocuk gözü buldu.
+Çocuk gözü bulmadı.
+Çocuk gözler buldu.
+Çocuk gözü buldu mu?
+Çocuk gözü sattı.
+Çocuk gözü satmadı.
+Çocuk gözler sattı.
+Çocuk gözü sattı mı?
+Çocuk gözü yıkadı.
+Çocuk gözü yıkamadı.
+Çocuk gözler yıkadı.
+Çocuk gözü yıkadı mı?
+Çocuk gözü okudu.
+Çocuk gözü okumadı.
+Çocuk gözler okudu.
+Çocuk gözü okudu mu?
+Çocuk gözü taşıdı.
+Çocuk gözü taşımadı.
+Çocuk gözler taşıdı.
+Çocuk gözü taşıdı mı?
+Çocuk gözü sakladı.
+Çocuk gözü saklamadı.
+Çocuk gözler sakladı.
+Çocuk gözü sakladı mı?
+Çocuk gözü boyadı.
+Çocuk gözü boyamadı.
+Çocuk gözler boyadı.
+Çocuk gözü boyadı mı?
+Çocuk gözü açtı.
+Çocuk gözü açmadı.
+Çocuk gözler açtı.
+Çocuk gözü açtı mı?
+Kedi gözü aldı.
+Kedi gözü almadı.
+Kedi göze baktı.
+Kedi gözde durdu.
+Kedi gözden geldi.
+Kedi gözler aldı.
+Kedi gözü aldı mı?
+Kedi gözü gördü.
+Kedi gözü görmedi.
+Kedi gözler gördü.
+Kedi gözü gördü mü?
+Kedi gözü buldu.
+Kedi gözü bulmadı.
+Kedi gözler buldu.
+Kedi gözü buldu mu?
+Kedi gözü sattı.
+Kedi gözü satmadı.
+Kedi gözler sattı.
+Kedi gözü sattı mı?
+Kedi gözü yıkadı.
+Kedi gözü yıkamadı.
+Kedi gözler yıkadı.
+Kedi gözü yıkadı mı?
+Kedi gözü okudu.
+Kedi gözü okumadı.
+Kedi gözler okudu.
+Kedi gözü okudu mu?
+Kedi gözü taşıdı.
+Kedi gözü taşımadı.
+Kedi gözler taşıdı.
+Kedi gözü taşıdı mı?
+Kedi gözü sakladı.
+Kedi gözü saklamadı.
+Kedi gözler sakladı.
+Kedi gözü sakladı mı?
+Kedi gözü boyadı.
+Kedi gözü boyamadı.
+Kedi gözler boyadı.
+Kedi gözü boyadı mı?
+Kedi gözü açtı.
+Kedi gözü açmadı.
+Kedi gözler açtı.
+Kedi gözü açtı mı?
+Öğrenci gözü aldı.
+Öğrenci gözü almadı.
+Öğrenci göze baktı.
+Öğrenci gözde durdu.
+Öğrenci gözden geldi.
+Öğrenci gözler aldı.
+Öğrenci gözü aldı mı?
+Öğrenci gözü gördü.
+Öğrenci gözü görmedi.
+Öğrenci gözler gördü.
+Öğrenci gözü gördü mü?
+Öğrenci gözü buldu.
+Öğrenci gözü bulmadı.
+Öğrenci gözler buldu.
+Öğrenci gözü buldu mu?
+Öğrenci gözü sattı.
+Öğrenci gözü satmadı.
+Öğrenci gözler sattı.
+Öğrenci gözü sattı mı?
+Öğrenci gözü yıkadı.
+Öğrenci gözü yıkamadı.
+Öğrenci gözler yıkadı.
+Öğrenci gözü yıkadı mı?
+Öğrenci gözü okudu.
+Öğrenci gözü okumadı.
+Öğrenci gözler okudu.
+Öğrenci gözü okudu mu?
+Öğrenci gözü taşıdı.
+Öğrenci gözü taşımadı.
+Öğrenci gözler taşıdı.
+Öğrenci gözü taşıdı mı?
+Öğrenci gözü sakladı.
+Öğrenci gözü saklamadı.
+Öğrenci gözler sakladı.
+Öğrenci gözü sakladı mı?
+Öğrenci gözü boyadı.
+Öğrenci gözü boyamadı.
+Öğrenci gözler boyadı.
+Öğrenci gözü boyadı mı?
+Öğrenci gözü açtı.
+Öğrenci gözü açmadı.
+Öğrenci gözler açtı.
+Öğrenci gözü açtı mı?
+Adam gözü aldı.
+Adam gözü almadı.
+Adam göze baktı.
+Adam gözde durdu.
+Adam gözden geldi.
+Adam gözler aldı.
+Adam gözü aldı mı?
+Adam gözü gördü.
+Adam gözü görmedi.
+Adam gözler gördü.
+Adam gözü gördü mü?
+Adam gözü buldu.
+Adam gözü bulmadı.
+Adam gözler buldu.
+Adam gözü buldu mu?
+Adam gözü sattı.
+Adam gözü satmadı.
+Adam gözler sattı.
+Adam gözü sattı mı?
+Adam gözü yıkadı.
+Adam gözü yıkamadı.
+Adam gözler yıkadı.
+Adam gözü yıkadı mı?
+Adam gözü okudu.
+Adam gözü okumadı.
+Adam gözler okudu.
+Adam gözü okudu mu?
+Adam gözü taşıdı.
+Adam gözü taşımadı.
+Adam gözler taşıdı.
+Adam gözü taşıdı mı?
+Adam gözü sakladı.
+Adam gözü saklamadı.
+Adam gözler sakladı.
+Adam gözü sakladı mı?
+Adam gözü boyadı.
+Adam gözü boyamadı.
+Adam gözler boyadı.
+Adam gözü boyadı mı?
+Adam gözü açtı.
+Adam gözü açmadı.
+Adam gözler açtı.
+Adam gözü açtı mı?
+Kadın gözü aldı.
+Kadın gözü almadı.
+Kadın göze baktı.
+Kadın gözde durdu.
+Kadın gözden geldi.
+Kadın gözler aldı.
+Kadın gözü aldı mı?
+Kadın gözü gördü.
+Kadın gözü görmedi.
+Kadın gözler gördü.
+Kadın gözü gördü mü?
+Kadın gözü buldu.
+Kadın gözü bulmadı.
+Kadın gözler buldu.
+Kadın gözü buldu mu?
+Kadın gözü sattı.
+Kadın gözü satmadı.
+Kadın gözler sattı.
+Kadın gözü sattı mı?
+Kadın gözü yıkadı.
+Kadın gözü yıkamadı.
+Kadın gözler yıkadı.
+Kadın gözü yıkadı mı?
+Kadın gözü okudu.
+Kadın gözü okumadı.
+Kadın gözler okudu.
+Kadın gözü okudu mu?
+Kadın gözü taşıdı.
+Kadın gözü taşımadı.
+Kadın gözler taşıdı.
+Kadın gözü taşıdı mı?
+Kadın gözü sakladı.
+Kadın gözü saklamadı.
+Kadın gözler sakladı.
+Kadın gözü sakladı mı?
+Kadın gözü boyadı.
+Kadın gözü boyamadı.
+Kadın gözler boyadı.
+Kadın gözü boyadı mı?
+Kadın gözü açtı.
+Kadın gözü açmadı.
+Kadın gözler açtı.
+Kadın gözü açtı mı?
+Ali evi aldı.
+Ali evi almadı.
+Ali eve baktı.
+Ali evde durdu.
+Ali evden geldi.
+Ali evler aldı.
+Evim evde durdu.
+Ali evi aldı mı?
+Ali evi gördü.
+Ali evi görmedi.
+Ali evler gördü.
+Ali evi gördü mü?
+Ali evi buldu.
+Ali evi bulmadı.
+Ali evler buldu.
+Ali evi buldu mu?
+Ali evi sattı.
+Ali evi satmadı.
+Ali evler sattı.
+Ali evi sattı mı?
+Ali evi yıkadı.
+Ali evi yıkamadı.
+Ali evler yıkadı.
+Ali evi yıkadı mı?
+Ali evi okudu.
+Ali evi okumadı.
+Ali evler okudu.
+Ali evi okudu mu?
+Ali evi taşıdı.
+Ali evi taşımadı.
+Ali evler taşıdı.
+Ali evi taşıdı mı?
+Ali evi sakladı.
+Ali evi saklamadı.
+Ali evler sakladı.
+Ali evi sakladı mı?
+Ali evi boyadı.
+Ali evi boyamadı.
+Ali evler boyadı.
+Ali evi boyadı mı?
+Ali evi açtı.
+Ali evi açmadı.
+Ali evler açtı.
+Ali evi açtı mı?
+Ayşe evi aldı.
+Ayşe evi almadı.
+Ayşe eve baktı.
+Ayşe evde durdu.
+Ayşe evden geldi.
+Ayşe evler aldı.
+Ayşe evi aldı mı?
+Ayşe evi gördü.
+Ayşe evi görmedi.
+Ayşe evler gördü.
+Ayşe evi gördü mü?
+Ayşe evi buldu.
+Ayşe evi bulmadı.
+Ayşe evler buldu.
+Ayşe evi buldu mu?
+Ayşe evi sattı.
+Ayşe evi satmadı.
+Ayşe evler sattı.
+Ayşe evi sattı mı?
+Ayşe evi yıkadı.
+Ayşe evi yıkamadı.
+Ayşe evler yıkadı.
+Ayşe evi yıkadı mı?
+Ayşe evi okudu.
+Ayşe evi okumadı.
+Ayşe evler okudu.
+Ayşe evi okudu mu?
+Ayşe evi taşıdı.
+Ayşe evi taşımadı.
+Ayşe evler taşıdı.
+Ayşe evi taşıdı mı?
+Ayşe evi sakladı.
+Ayşe evi saklamadı.
+Ayşe evler sakladı.
+Ayşe evi sakladı mı?
+Ayşe evi boyadı.
+Ayşe evi boyamadı.
+Ayşe evler boyadı.
+Ayşe evi boyadı mı?
+Ayşe evi açtı.
+Ayşe evi açmadı.
+Ayşe evler açtı.
+Ayşe evi açtı mı?
+Murat evi aldı.
+Murat evi almadı.
+Murat eve baktı.
+Murat evde durdu.
+Murat evden geldi.
+Murat evler aldı.
+Murat evi aldı mı?
+Murat evi gördü.
+Murat evi görmedi.
+Murat evler gördü.
+Murat evi gördü mü?
+Murat evi buldu.
+Murat evi bulmadı.
+Murat evler buldu.
+Murat evi buldu mu?
+Murat evi sattı.
+Murat evi satmadı.
+Murat evler sattı.
+Murat evi sattı mı?
+Murat evi yıkadı.
+Murat evi yıkamadı.
+Murat evler yıkadı.
+Murat evi yıkadı mı?
+Murat evi okudu.
+Murat evi okumadı.
+Murat evler okudu.
+Murat evi okudu mu?
+Murat evi taşıdı.
+Murat evi taşımadı.
+Murat evler taşıdı.
+Murat evi taşıdı mı?
+Murat evi sakladı.
+Murat evi saklamadı.
+Murat evler sakladı.
+Murat evi sakladı mı?
+Murat evi boyadı.
+Murat evi boyamadı.
+Murat evler boyadı.
+Murat evi boyadı mı?
+Murat evi açtı.
+Murat evi açmadı.
+Murat evler açtı.
+Murat evi açtı mı?
+Zeynep evi aldı.
+Zeynep evi almadı.
+Zeynep eve baktı.
+Zeynep evde durdu.
+Zeynep evden geldi.
+Zeynep evler aldı.
+Zeynep evi aldı mı?
+Zeynep evi gördü.
+Zeynep evi görmedi.
+Zeynep evler gördü.
+Zeynep evi gördü mü?
+Zeynep evi buldu.
+Zeynep evi bulmadı.
+Zeynep evler buldu.
+Zeynep evi buldu mu?
+Zeynep evi sattı.
+Zeynep evi satmadı.
+Zeynep evler sattı.
+Zeynep evi sattı mı?
+Zeynep evi yıkadı.
+Zeynep evi yıkamadı.
+Zeynep evler yıkadı.
+Zeynep evi yıkadı mı?
+Zeynep evi okudu.
+Zeynep evi okumadı.
+Zeynep evler okudu.
+Zeynep evi okudu mu?
+Zeynep evi taşıdı.
+Zeynep evi taşımadı.
+Zeynep evler taşıdı.
+Zeynep evi taşıdı mı?
+Zeynep evi sakladı.
+Zeynep evi saklamadı.
+Zeynep evler sakladı.
+Zeynep evi sakladı mı?
+Zeynep evi boyadı.
+Zeynep evi boyamadı.
+Zeynep evler boyadı.
+Zeynep evi boyadı mı?
+Zeynep evi açtı.
+Zeynep evi açmadı.
+Zeynep evler açtı.
+Zeynep evi açtı mı?
+Öğretmen evi aldı.
+Öğretmen evi almadı.
+Öğretmen eve baktı.
+Öğretmen evde durdu.
+Öğretmen evden geldi.
+Öğretmen evler aldı.
+Öğretmen evi aldı mı?
+Öğretmen evi gördü.
+Öğretmen evi görmedi.
+Öğretmen evler gördü.
+Öğretmen evi gördü mü?
+Öğretmen evi buldu.
+Öğretmen evi bulmadı.
+Öğretmen evler buldu.
+Öğretmen evi buldu mu?
+Öğretmen evi sattı.
+Öğretmen evi satmadı.
+Öğretmen evler sattı.
+Öğretmen evi sattı mı?
+Öğretmen evi yıkadı.
+Öğretmen evi yıkamadı.
+Öğretmen evler yıkadı.
+Öğretmen evi yıkadı mı?
+Öğretmen evi okudu.
+Öğretmen evi okumadı.
+Öğretmen evler okudu.
+Öğretmen evi okudu mu?
+Öğretmen evi taşıdı.
+Öğretmen evi taşımadı.
+Öğretmen evler taşıdı.
+Öğretmen evi taşıdı mı?
+Öğretmen evi sakladı.
+Öğretmen evi saklamadı.
+Öğretmen evler sakladı.
+Öğretmen evi sakladı mı?
+Öğretmen evi boyadı.
+Öğretmen evi boyamadı.
+Öğretmen evler boyadı.
+Öğretmen evi boyadı mı?
+Öğretmen evi açtı.
+Öğretmen evi açmadı.
+Öğretmen evler açtı.
+Öğretmen evi açtı mı?
+Çocuk evi aldı.
+Çocuk evi almadı.
+Çocuk eve baktı.
+Çocuk evde durdu.
+Çocuk evden geldi.
+Çocuk evler aldı.
+Çocuk evi aldı mı?
+Çocuk evi gördü.
+Çocuk evi görmedi.
+Çocuk evler gördü.
+Çocuk evi gördü mü?
+Çocuk evi buldu.
+Çocuk evi bulmadı.
+Çocuk evler buldu.
+Çocuk evi buldu mu?
+Çocuk evi sattı.
+Çocuk evi satmadı.
+Çocuk evler sattı.
+Çocuk evi sattı mı?
+Çocuk evi yıkadı.
+Çocuk evi yıkamadı.
+Çocuk evler yıkadı.
+Çocuk evi yıkadı mı?
+Çocuk evi okudu.
+Çocuk evi okumadı.
+Çocuk evler okudu.
+Çocuk evi okudu mu?
+Çocuk evi taşıdı.
+Çocuk evi taşımadı.
+Çocuk evler taşıdı.
+Çocuk evi taşıdı mı?
+Çocuk evi sakladı.
+Çocuk evi saklamadı.
+Çocuk evler sakladı.
+Çocuk evi sakladı mı?
+Çocuk evi boyadı.
+Çocuk evi boyamadı.
+Çocuk evler boyadı.
+Çocuk evi boyadı mı?
+Çocuk evi açtı.
+Çocuk evi açmadı.
+Çocuk evler açtı.
+Çocuk evi açtı mı?
+Kedi evi aldı.
+Kedi evi almadı.
+Kedi eve baktı.
+Kedi evde durdu.
+Kedi evden geldi.
+Kedi evler aldı.
+Kedi evi aldı mı?
+Kedi evi gördü.
+Kedi evi görmedi.
+Kedi evler gördü.
+Kedi evi gördü mü?
+Kedi evi buldu.
+Kedi evi bulmadı.
+Kedi evler buldu.
+Kedi evi buldu mu?
+Kedi evi sattı.
+Kedi evi satmadı.
+Kedi evler sattı.
+Kedi evi sattı mı?
+Kedi evi yıkadı.
+Kedi evi yıkamadı.
+Kedi evler yıkadı.
+Kedi evi yıkadı mı?
+Kedi evi okudu.
+Kedi evi okumadı.
+Kedi evler okudu.
+Kedi evi okudu mu?
+Kedi evi taşıdı.
+Kedi evi taşımadı.
+Kedi evler taşıdı.
+Kedi evi taşıdı mı?
+Kedi evi sakladı.
+Kedi evi saklamadı.
+Kedi evler sakladı.
+Kedi evi sakladı mı?
+Kedi evi boyadı.
+Kedi evi boyamadı.
+Kedi evler boyadı.
+Kedi evi boyadı mı?
+Kedi evi açtı.
+Kedi evi açmadı.
+Kedi evler açtı.
+Kedi evi açtı mı?
+Öğrenci evi aldı.
+Öğrenci evi almadı.
+Öğrenci eve baktı.
+Öğrenci evde durdu.
+Öğrenci evden geldi.
+Öğrenci evler aldı.
+Öğrenci evi aldı mı?
+Öğrenci evi gördü.
+Öğrenci evi görmedi.
+Öğrenci evler gördü.
+Öğrenci evi gördü mü?
+Öğrenci evi buldu.
+Öğrenci evi bulmadı.
+Öğrenci evler buldu.
+Öğrenci evi buldu mu?
+Öğrenci evi sattı.
+Öğrenci evi satmadı.
+Öğrenci evler sattı.
+Öğrenci evi sattı mı?
+Öğrenci evi yıkadı.
+Öğrenci evi yıkamadı.
+Öğrenci evler yıkadı.
+Öğrenci evi yıkadı mı?
+Öğrenci evi okudu.
+Öğrenci evi okumadı.
+Öğrenci evler okudu.
+Öğrenci evi okudu mu?
+Öğrenci evi taşıdı.
+Öğrenci evi taşımadı.
+Öğrenci evler taşıdı.
+Öğrenci evi taşıdı mı?
+Öğrenci evi sakladı.
+Öğrenci evi saklamadı.
+Öğrenci evler sakladı.
+Öğrenci evi sakladı mı?
+Öğrenci evi boyadı.
+Öğrenci evi boyamadı.
+Öğrenci evler boyadı.
+Öğrenci evi boyadı mı?
+Öğrenci evi açtı.
+Öğrenci evi açmadı.
+Öğrenci evler açtı.
+Öğrenci evi açtı mı?
+Adam evi aldı.
+Adam evi almadı.
+Adam eve baktı.
+Adam evde durdu.
+Adam evden geldi.
+Adam evler aldı.
+Adam evi aldı mı?
+Adam evi gördü.
+Adam evi görmedi.
+Adam evler gördü.
+Adam evi gördü mü?
+Adam evi buldu.
+Adam evi bulmadı.
+Adam evler buldu.
+Adam evi buldu mu?
+Adam evi sattı.
+Adam evi satmadı.
+Adam evler sattı.
+Adam evi sattı mı?
+Adam evi yıkadı.
+Adam evi yıkamadı.
+Adam evler yıkadı.
+Adam evi yıkadı mı?
+Adam evi okudu.
+Adam evi okumadı.
+Adam evler okudu.
+Adam evi okudu mu?
+Adam evi taşıdı.
+Adam evi taşımadı.
+Adam evler taşıdı.
+Adam evi taşıdı mı?
+Adam evi sakladı.
+Adam evi saklamadı.
+Adam evler sakladı.
+Adam evi sakladı mı?
+Adam evi boyadı.
+Adam evi boyamadı.
+Adam evler boyadı.
+Adam evi boyadı mı?
+Adam evi açtı.
+Adam evi açmadı.
+Adam evler açtı.
+Adam evi açtı mı?
+Kadın evi aldı.
+Kadın evi almadı.
+Kadın eve baktı.
+Kadın evde durdu.
+Kadın evden geldi.
+Kadın evler aldı.
+Kadın evi aldı mı?
+Kadın evi gördü.
+Kadın evi görmedi.
+Kadın evler gördü.
+Kadın evi gördü mü?
+Kadın evi buldu.
+Kadın evi bulmadı.
+Kadın evler buldu.
+Kadın evi buldu mu?
+Kadın evi sattı.
+Kadın evi satmadı.
+Kadın evler sattı.
+Kadın evi sattı mı?
+Kadın evi yıkadı.
+Kadın evi yıkamadı.
+Kadın evler yıkadı.
+Kadın evi yıkadı mı?
+Kadın evi okudu.
+Kadın evi okumadı.
+Kadın evler okudu.
+Kadın evi okudu mu?
+Kadın evi taşıdı.
+Kadın evi taşımadı.
+Kadın evler taşıdı.
+Kadın evi taşıdı mı?
+Kadın evi sakladı.
+Kadın evi saklamadı.
+Kadın evler sakladı.
+Kadın evi sakladı mı?
+Kadın evi boyadı.
+Kadın evi boyamadı.
+Kadın evler boyadı.
+Kadın evi boyadı mı?
+Kadın evi açtı.
+Kadın evi açmadı.
+Kadın evler açtı.
+Kadın evi açtı mı?
+Ali yolu aldı.
+Ali yolu almadı.
+Ali yola baktı.
+Ali yolda durdu.
+Ali yoldan geldi.
+Ali yollar aldı.
+Yolum yolda durdu.
+Ali yolu aldı mı?
+Ali yolu gördü.
+Ali yolu görmedi.
+Ali yollar gördü.
+Ali yolu gördü mü?
+Ali yolu buldu.
+Ali yolu bulmadı.
+Ali yollar buldu.
+Ali yolu buldu mu?
+Ali yolu sattı.
+Ali yolu satmadı.
+Ali yollar sattı.
+Ali yolu sattı mı?
+Ali yolu yıkadı.
+Ali yolu yıkamadı.
+Ali yollar yıkadı.
+Ali yolu yıkadı mı?
+Ali yolu okudu.
+Ali yolu okumadı.
+Ali yollar okudu.
+Ali yolu okudu mu?
+Ali yolu taşıdı.
+Ali yolu taşımadı.
+Ali yollar taşıdı.
+Ali yolu taşıdı mı?
+Ali yolu sakladı.
+Ali yolu saklamadı.
+Ali yollar sakladı.
+Ali yolu sakladı mı?
+Ali yolu boyadı.
+Ali yolu boyamadı.
+Ali yollar boyadı.
+Ali yolu boyadı mı?
+Ali yolu açtı.
+Ali yolu açmadı.
+Ali yollar açtı.
+Ali yolu açtı mı?
+Ayşe yolu aldı.
+Ayşe yolu almadı.
+Ayşe yola baktı.
+Ayşe yolda durdu.
+Ayşe yoldan geldi.
+Ayşe yollar aldı.
+Ayşe yolu aldı mı?
+Ayşe yolu gördü.
+Ayşe yolu görmedi.
+Ayşe yollar gördü.
+Ayşe yolu gördü mü?
+Ayşe yolu buldu.
+Ayşe yolu bulmadı.
+Ayşe yollar buldu.
+Ayşe yolu buldu mu?
+Ayşe yolu sattı.
+Ayşe yolu satmadı.
+Ayşe yollar sattı.
+Ayşe yolu sattı mı?
+Ayşe yolu yıkadı.
+Ayşe yolu yıkamadı.
+Ayşe yollar yıkadı.
+Ayşe yolu yıkadı mı?
+Ayşe yolu okudu.
+Ayşe yolu okumadı.
+Ayşe yollar okudu.
+Ayşe yolu okudu mu?
+Ayşe yolu taşıdı.
+Ayşe yolu taşımadı.
+Ayşe yollar taşıdı.
+Ayşe yolu taşıdı mı?
+Ayşe yolu sakladı.
+Ayşe yolu saklamadı.
+Ayşe yollar sakladı.
+Ayşe yolu sakladı mı?
+Ayşe yolu boyadı.
+Ayşe yolu boyamadı.
+Ayşe yollar boyadı.
+Ayşe yolu boyadı mı?
+Ayşe yolu açtı.
+Ayşe yolu açmadı.
+Ayşe yollar açtı.
+Ayşe yolu açtı mı?
+Murat yolu aldı.
+Murat yolu almadı.
+Murat yola baktı.
+Murat yolda durdu.
+Murat yoldan geldi.
+Murat yollar aldı.
+Murat yolu aldı mı?
+Murat yolu gördü.
+Murat yolu görmedi.
+Murat yollar gördü.
+Murat yolu gördü mü?
+Murat yolu buldu.
+Murat yolu bulmadı.
+Murat yollar buldu.
+Murat yolu buldu mu?
+Murat yolu sattı.
+Murat yolu satmadı.
+Murat yollar sattı.
+Murat yolu sattı mı?
+Murat yolu yıkadı.
+Murat yolu yıkamadı.
+Murat yollar yıkadı.
+Murat yolu yıkadı mı?
+Murat yolu okudu.
+Murat yolu okumadı.
+Murat yollar okudu.
+Murat yolu okudu mu?
+Murat yolu taşıdı.
+Murat yolu taşımadı.
+Murat yollar taşıdı.
+Murat yolu taşıdı mı?
+Murat yolu sakladı.
+Murat yolu saklamadı.
+Murat yollar sakladı.
+Murat yolu sakladı mı?
+Murat yolu boyadı.
+Murat yolu boyamadı.
+Murat yollar boyadı.
+Murat yolu boyadı mı?
+Murat yolu açtı.
+Murat yolu açmadı.
+Murat yollar açtı.
+Murat yolu açtı mı?
+Zeynep yolu aldı.
+Zeynep yolu almadı.
+Zeynep yola baktı.
+Zeynep yolda durdu.
+Zeynep yoldan geldi.
+Zeynep yollar aldı.
+Zeynep yolu aldı mı?
+Zeynep yolu gördü.
+Zeynep yolu görmedi.
+Zeynep yollar gördü.
+Zeynep yolu gördü mü?
+Zeynep yolu buldu.
+Zeynep yolu bulmadı.
+Zeynep yollar buldu.
+Zeynep yolu buldu mu?
+Zeynep yolu sattı.
+Zeynep yolu satmadı.
+Zeynep yollar sattı.
+Zeynep yolu sattı mı?
+Zeynep yolu yıkadı.
+Zeynep yolu yıkamadı.
+Zeynep yollar yıkadı.
+Zeynep yolu yıkadı mı?
+Zeynep yolu okudu.
+Zeynep yolu okumadı.
+Zeynep yollar okudu.
+Zeynep yolu okudu mu?
+Zeynep yolu taşıdı.
+Zeynep yolu taşımadı.
+Zeynep yollar taşıdı.
+Zeynep yolu taşıdı mı?
+Zeynep yolu sakladı.
+Zeynep yolu saklamadı.
+Zeynep yollar sakladı.
+Zeynep yolu sakladı mı?
+Zeynep yolu boyadı.
+Zeynep yolu boyamadı.
+Zeynep yollar boyadı.
+Zeynep yolu boyadı mı?
+Zeynep yolu açtı.
+Zeynep yolu açmadı.
+Zeynep yollar açtı.
+Zeynep yolu açtı mı?
+Öğretmen yolu aldı.
+Öğretmen yolu almadı.
+Öğretmen yola baktı.
+Öğretmen yolda durdu.
+Öğretmen yoldan geldi.
+Öğretmen yollar aldı.
+Öğretmen yolu aldı mı?
+Öğretmen yolu gördü.
+Öğretmen yolu görmedi.
+Öğretmen yollar gördü.
+Öğretmen yolu gördü mü?
+Öğretmen yolu buldu.
+Öğretmen yolu bulmadı.
+Öğretmen yollar buldu.
+Öğretmen yolu buldu mu?
+Öğretmen yolu sattı.
+Öğretmen yolu satmadı.
+Öğretmen yollar sattı.
+Öğretmen yolu sattı mı?
+Öğretmen yolu yıkadı.
+Öğretmen yolu yıkamadı.
+Öğretmen yollar yıkadı.
+Öğretmen yolu yıkadı mı?
+Öğretmen yolu okudu.
+Öğretmen yolu okumadı.
+Öğretmen yollar okudu.
+Öğretmen yolu okudu mu?
+Öğretmen yolu taşıdı.
+Öğretmen yolu taşımadı.
+Öğretmen yollar taşıdı.
+Öğretmen yolu taşıdı mı?
+Öğretmen yolu sakladı.
+Öğretmen yolu saklamadı.
+Öğretmen yollar sakladı.
+Öğretmen yolu sakladı mı?
+Öğretmen yolu boyadı.
+Öğretmen yolu boyamadı.
+Öğretmen yollar boyadı.
+Öğretmen yolu boyadı mı?
+Öğretmen yolu açtı.
+Öğretmen yolu açmadı.
+Öğretmen yollar açtı.
+Öğretmen yolu açtı mı?
+Çocuk yolu aldı.
+Çocuk yolu almadı.
+Çocuk yola baktı.
+Çocuk yolda durdu.
+Çocuk yoldan geldi.
+Çocuk yollar aldı.
+Çocuk yolu aldı mı?
+Çocuk yolu gördü.
+Çocuk yolu görmedi.
+Çocuk yollar gördü.
+Çocuk yolu gördü mü?
+Çocuk yolu buldu.
+Çocuk yolu bulmadı.
+Çocuk yollar buldu.
+Çocuk yolu buldu mu?
+Çocuk yolu sattı.
+Çocuk yolu satmadı.
+Çocuk yollar sattı.
+Çocuk yolu sattı mı?
+Çocuk yolu yıkadı.
+Çocuk yolu yıkamadı.
+Çocuk yollar yıkadı.
+Çocuk yolu yıkadı mı?
+Çocuk yolu okudu.
+Çocuk yolu okumadı.
+Çocuk yollar okudu.
+Çocuk yolu okudu mu?
+Çocuk yolu taşıdı.
+Çocuk yolu taşımadı.
+Çocuk yollar taşıdı.
+Çocuk yolu taşıdı mı?
+Çocuk yolu sakladı.
+Çocuk yolu saklamadı.
+Çocuk yollar sakladı.
+Çocuk yolu sakladı mı?
+Çocuk yolu boyadı.
+Çocuk yolu boyamadı.
+Çocuk yollar boyadı.
+Çocuk yolu boyadı mı?
+Çocuk yolu açtı.
+Çocuk yolu açmadı.
+Çocuk yollar açtı.
+Çocuk yolu açtı mı?
+Kedi yolu aldı.
+Kedi yolu almadı.
+Kedi yola baktı.
+Kedi yolda durdu.
+Kedi yoldan geldi.
+Kedi yollar aldı.
+Kedi yolu aldı mı?
+Kedi yolu gördü.
+Kedi yolu görmedi.
+Kedi yollar gördü.
+Kedi yolu gördü mü?
+Kedi yolu buldu.
+Kedi yolu bulmadı.
+Kedi yollar buldu.
+Kedi yolu buldu mu?
+Kedi yolu sattı.
+Kedi yolu satmadı.
+Kedi yollar sattı.
+Kedi yolu sattı mı?
+Kedi yolu yıkadı.
+Kedi yolu yıkamadı.
+Kedi yollar yıkadı.
+Kedi yolu yıkadı mı?
+Kedi yolu okudu.
+Kedi yolu okumadı.
+Kedi yollar okudu.
+Kedi yolu okudu mu?
+Kedi yolu taşıdı.
+Kedi yolu taşımadı.
+Kedi yollar taşıdı.
+Kedi yolu taşıdı mı?
+Kedi yolu sakladı.
+Kedi yolu saklamadı.
+Kedi yollar sakladı.
+Kedi yolu sakladı mı?
+Kedi yolu boyadı.
+Kedi yolu boyamadı.
+Kedi yollar boyadı.
+Kedi yolu boyadı mı?
+Kedi yolu açtı.
+Kedi yolu açmadı.
+Kedi yollar açtı.
+Kedi yolu açtı mı?
+Öğrenci yolu aldı.
+Öğrenci yolu almadı.
+Öğrenci yola baktı.
+Öğrenci yolda durdu.
+Öğrenci yoldan geldi.
+Öğrenci yollar aldı.
+Öğrenci yolu aldı mı?
+Öğrenci yolu gördü.
+Öğrenci yolu görmedi.
+Öğrenci yollar gördü.
+Öğrenci yolu gördü mü?
+Öğrenci yolu buldu.
+Öğrenci yolu bulmadı.
+Öğrenci yollar buldu.
+Öğrenci yolu buldu mu?
+Öğrenci yolu sattı.
+Öğrenci yolu satmadı.
+Öğrenci yollar sattı.
+Öğrenci yolu sattı mı?
+Öğrenci yolu yıkadı.
+Öğrenci yolu yıkamadı.
+Öğrenci yollar yıkadı.
+Öğrenci yolu yıkadı mı?
+Öğrenci yolu okudu.
+Öğrenci yolu okumadı.
+Öğrenci yollar okudu.
+Öğrenci yolu okudu mu?
+Öğrenci yolu taşıdı.
+Öğrenci yolu taşımadı.
+Öğrenci yollar taşıdı.
+Öğrenci yolu taşıdı mı?
+Öğrenci yolu sakladı.
+Öğrenci yolu saklamadı.
+Öğrenci yollar sakladı.
+Öğrenci yolu sakladı mı?
+Öğrenci yolu boyadı.
+Öğrenci yolu boyamadı.
+Öğrenci yollar boyadı.
+Öğrenci yolu boyadı mı?
+Öğrenci yolu açtı.
+Öğrenci yolu açmadı.
+Öğrenci yollar açtı.
+Öğrenci yolu açtı mı?
+Adam yolu aldı.
+Adam yolu almadı.
+Adam yola baktı.
+Adam yolda durdu.
+Adam yoldan geldi.
+Adam yollar aldı.
+Adam yolu aldı mı?
+Adam yolu gördü.
+Adam yolu görmedi.
+Adam yollar gördü.
+Adam yolu gördü mü?
+Adam yolu buldu.
+Adam yolu bulmadı.
+Adam yollar buldu.
+Adam yolu buldu mu?
+Adam yolu sattı.
+Adam yolu satmadı.
+Adam yollar sattı.
+Adam yolu sattı mı?
+Adam yolu yıkadı.
+Adam yolu yıkamadı.
+Adam yollar yıkadı.
+Adam yolu yıkadı mı?
+Adam yolu okudu.
+Adam yolu okumadı.
+Adam yollar okudu.
+Adam yolu okudu mu?
+Adam yolu taşıdı.
+Adam yolu taşımadı.
+Adam yollar taşıdı.
+Adam yolu taşıdı mı?
+Adam yolu sakladı.
+Adam yolu saklamadı.
+Adam yollar sakladı.
+Adam yolu sakladı mı?
+Adam yolu boyadı.
+Adam yolu boyamadı.
+Adam yollar boyadı.
+Adam yolu boyadı mı?
+Adam yolu açtı.
+Adam yolu açmadı.
+Adam yollar açtı.
+Adam yolu açtı mı?
+Kadın yolu aldı.
+Kadın yolu almadı.
+Kadın yola baktı.
+Kadın yolda durdu.
+Kadın yoldan geldi.
+Kadın yollar aldı.
+Kadın yolu aldı mı?
+Kadın yolu gördü.
+Kadın yolu görmedi.
+Kadın yollar gördü.
+Kadın yolu gördü mü?
+Kadın yolu buldu.
+Kadın yolu bulmadı.
+Kadın yollar buldu.
+Kadın yolu buldu mu?
+Kadın yolu sattı.
+Kadın yolu satmadı.
+Kadın yollar sattı.
+Kadın yolu sattı mı?
+Kadın yolu yıkadı.
+Kadın yolu yıkamadı.
+Kadın yollar yıkadı.
+Kadın yolu yıkadı mı?
+Kadın yolu okudu.
+Kadın yolu okumadı.
+Kadın yollar okudu.
+Kadın yolu okudu mu?
+Kadın yolu taşıdı.
+Kadın yolu taşımadı.
+Kadın yollar taşıdı.
+Kadın yolu taşıdı mı?
+Kadın yolu sakladı.
+Kadın yolu saklamadı.
+Kadın yollar sakladı.
+Kadın yolu sakladı mı?
+Kadın yolu boyadı.
+Kadın yolu boyamadı.
+Kadın yollar boyadı.
+Kadın yolu boyadı mı?
+Kadın yolu açtı.
+Kadın yolu açmadı.
+Kadın yollar açtı.
+Kadın yolu açtı mı?
+Ali sözü aldı.
+Ali sözü almadı.
+Ali söze baktı.
+Ali sözde durdu.
+Ali sözden geldi.
+Ali sözler aldı.
+Sözüm sözde durdu.
+Ali sözü aldı mı?
+Ali sözü gördü.
+Ali sözü görmedi.
+Ali sözler gördü.
+Ali sözü gördü mü?
+Ali sözü buldu.
+Ali sözü bulmadı.
+Ali sözler buldu.
+Ali sözü buldu mu?
+Ali sözü sattı.
+Ali sözü satmadı.
+Ali sözler sattı.
+Ali sözü sattı mı?
+Ali sözü yıkadı.
+Ali sözü yıkamadı.
+Ali sözler yıkadı.
+Ali sözü yıkadı mı?
+Ali sözü okudu.
+Ali sözü okumadı.
+Ali sözler okudu.
+Ali sözü okudu mu?
+Ali sözü taşıdı.
+Ali sözü taşımadı.
+Ali sözler taşıdı.
+Ali sözü taşıdı mı?
+Ali sözü sakladı.
+Ali sözü saklamadı.
+Ali sözler sakladı.
+Ali sözü sakladı mı?
+Ali sözü boyadı.
+Ali sözü boyamadı.
+Ali sözler boyadı.
+Ali sözü boyadı mı?
+Ali sözü açtı.
+Ali sözü açmadı.
+Ali sözler açtı.
+Ali sözü açtı mı?
+Ayşe sözü aldı.
+Ayşe sözü almadı.
+Ayşe söze baktı.
+Ayşe sözde durdu.
+Ayşe sözden geldi.
+Ayşe sözler aldı.
+Ayşe sözü aldı mı?
+Ayşe sözü gördü.
+Ayşe sözü görmedi.
+Ayşe sözler gördü.
+Ayşe sözü gördü mü?
+Ayşe sözü buldu.
+Ayşe sözü bulmadı.
+Ayşe sözler buldu.
+Ayşe sözü buldu mu?
+Ayşe sözü sattı.
+Ayşe sözü satmadı.
+Ayşe sözler sattı.
+Ayşe sözü sattı mı?
+Ayşe sözü yıkadı.
+Ayşe sözü yıkamadı.
+Ayşe sözler yıkadı.
+Ayşe sözü yıkadı mı?
+Ayşe sözü okudu.
+Ayşe sözü okumadı.
+Ayşe sözler okudu.
+Ayşe sözü okudu mu?
+Ayşe sözü taşıdı.
+Ayşe sözü taşımadı.
+Ayşe sözler taşıdı.
+Ayşe sözü taşıdı mı?
+Ayşe sözü sakladı.
+Ayşe sözü saklamadı.
+Ayşe sözler sakladı.
+Ayşe sözü sakladı mı?
+Ayşe sözü boyadı.
+Ayşe sözü boyamadı.
+Ayşe sözler boyadı.
+Ayşe sözü boyadı mı?
+Ayşe sözü açtı.
+Ayşe sözü açmadı.
+Ayşe sözler açtı.
+Ayşe sözü açtı mı?
+Murat sözü aldı.
+Murat sözü almadı.
+Murat söze baktı.
+Murat sözde durdu.
+Murat sözden geldi.
+Murat sözler aldı.
+Murat sözü aldı mı?
+Murat sözü gördü.
+Murat sözü görmedi.
+Murat sözler gördü.
+Murat sözü gördü mü?
+Murat sözü buldu.
+Murat sözü bulmadı.
+Murat sözler buldu.
+Murat sözü buldu mu?
+Murat sözü sattı.
+Murat sözü satmadı.
+Murat sözler sattı.
+Murat sözü sattı mı?
+Murat sözü yıkadı.
+Murat sözü yıkamadı.
+Murat sözler yıkadı.
+Murat sözü yıkadı mı?
+Murat sözü okudu.
+Murat sözü okumadı.
+Murat sözler okudu.
+Murat sözü okudu mu?
+Murat sözü taşıdı.
+Murat sözü taşımadı.
+Murat sözler taşıdı.
+Murat sözü taşıdı mı?
+Murat sözü sakladı.
+Murat sözü saklamadı.
+Murat sözler sakladı.
+Murat sözü sakladı mı?
+Murat sözü boyadı.
+Murat sözü boyamadı.
+Murat sözler boyadı.
+Murat sözü boyadı mı?
+Murat sözü açtı.
+Murat sözü açmadı.
+Murat sözler açtı.
+Murat sözü açtı mı?
+Zeynep sözü aldı.
+Zeynep sözü almadı.
+Zeynep söze baktı.
+Zeynep sözde durdu.
+Zeynep sözden geldi.
+Zeynep sözler aldı.
+Zeynep sözü aldı mı?
+Zeynep sözü gördü.
+Zeynep sözü görmedi.
+Zeynep sözler gördü.
+Zeynep sözü gördü mü?
+Zeynep sözü buldu.
+Zeynep sözü bulmadı.
+Zeynep sözler buldu.
+Zeynep sözü buldu mu?
+Zeynep sözü sattı.
+Zeynep sözü satmadı.
+Zeynep sözler sattı.
+Zeynep sözü sattı mı?
+Zeynep sözü yıkadı.
+Zeynep sözü yıkamadı.
+Zeynep sözler yıkadı.
+Zeynep sözü yıkadı mı?
+Zeynep sözü okudu.
+Zeynep sözü okumadı.
+Zeynep sözler okudu.
+Zeynep sözü okudu mu?
+Zeynep sözü taşıdı.
+Zeynep sözü taşımadı.
+Zeynep sözler taşıdı.
+Zeynep sözü taşıdı mı?
+Zeynep sözü sakladı.
+Zeynep sözü saklamadı.
+Zeynep sözler sakladı.
+Zeynep sözü sakladı mı?
+Zeynep sözü boyadı.
+Zeynep sözü boyamadı.
+Zeynep sözler boyadı.
+Zeynep sözü boyadı mı?
+Zeynep sözü açtı.
+Zeynep sözü açmadı.
+Zeynep sözler açtı.
+Zeynep sözü açtı mı?
+Öğretmen sözü aldı.
+Öğretmen sözü almadı.
+Öğretmen söze baktı.
+Öğretmen sözde durdu.
+Öğretmen sözden geldi.
+Öğretmen sözler aldı.
+Öğretmen sözü aldı mı?
+Öğretmen sözü gördü.
+Öğretmen sözü görmedi.
+Öğretmen sözler gördü.
+Öğretmen sözü gördü mü?
+Öğretmen sözü buldu.
+Öğretmen sözü bulmadı.
+Öğretmen sözler buldu.
+Öğretmen sözü buldu mu?
+Öğretmen sözü sattı.
+Öğretmen sözü satmadı.
+Öğretmen sözler sattı.
+Öğretmen sözü sattı mı?
+Öğretmen sözü yıkadı.
+Öğretmen sözü yıkamadı.
+Öğretmen sözler yıkadı.
+Öğretmen sözü yıkadı mı?
+Öğretmen sözü okudu.
+Öğretmen sözü okumadı.
+Öğretmen sözler okudu.
+Öğretmen sözü okudu mu?
+Öğretmen sözü taşıdı.
+Öğretmen sözü taşımadı.
+Öğretmen sözler taşıdı.
+Öğretmen sözü taşıdı mı?
+Öğretmen sözü sakladı.
+Öğretmen sözü saklamadı.
+Öğretmen sözler sakladı.
+Öğretmen sözü sakladı mı?
+Öğretmen sözü boyadı.
+Öğretmen sözü boyamadı.
+Öğretmen sözler boyadı.
+Öğretmen sözü boyadı mı?
+Öğretmen sözü açtı.
+Öğretmen sözü açmadı.
+Öğretmen sözler açtı.
+Öğretmen sözü açtı mı?
+Çocuk sözü aldı.
+Çocuk sözü almadı.
+Çocuk söze baktı.
+Çocuk sözde durdu.
+Çocuk sözden geldi.
+Çocuk sözler aldı.
+Çocuk sözü aldı mı?
+Çocuk sözü gördü.
+Çocuk sözü görmedi.
+Çocuk sözler gördü.
+Çocuk sözü gördü mü?
+Çocuk sözü buldu.
+Çocuk sözü bulmadı.
+Çocuk sözler buldu.
+Çocuk sözü buldu mu?
+Çocuk sözü sattı.
+Çocuk sözü satmadı.
+Çocuk sözler sattı.
+Çocuk sözü sattı mı?
+Çocuk sözü yıkadı.
+Çocuk sözü yıkamadı.
+Çocuk sözler yıkadı.
+Çocuk sözü yıkadı mı?
+Çocuk sözü okudu.
+Çocuk sözü okumadı.
+Çocuk sözler okudu.
+Çocuk sözü okudu mu?
+Çocuk sözü taşıdı.
+Çocuk sözü taşımadı.
+Çocuk sözler taşıdı.
+Çocuk sözü taşıdı mı?
+Çocuk sözü sakladı.
+Çocuk sözü saklamadı.
+Çocuk sözler sakladı.
+Çocuk sözü sakladı mı?
+Çocuk sözü boyadı.
+Çocuk sözü boyamadı.
+Çocuk sözler boyadı.
+Çocuk sözü boyadı mı?
+Çocuk sözü açtı.
+Çocuk sözü açmadı.
+Çocuk sözler açtı.
+Çocuk sözü açtı mı?
+Kedi sözü aldı.
+Kedi sözü almadı.
+Kedi söze baktı.
+Kedi sözde durdu.
+Kedi sözden geldi.
+Kedi sözler aldı.
+Kedi sözü aldı mı?
+Kedi sözü gördü.
+Kedi sözü görmedi.
+Kedi sözler gördü.
+Kedi sözü gördü mü?
+Kedi sözü buldu.
+Kedi sözü bulmadı.
+Kedi sözler buldu.
+Kedi sözü buldu mu?
+Kedi sözü sattı.
+Kedi sözü satmadı.
+Kedi sözler sattı.
+Kedi sözü sattı mı?
+Kedi sözü yıkadı.
+Kedi sözü yıkamadı.
+Kedi sözler yıkadı.
+Kedi sözü yıkadı mı?
+Kedi sözü okudu.
+Kedi sözü okumadı.
+Kedi sözler okudu.
+Kedi sözü okudu mu?
+Kedi sözü taşıdı.
+Kedi sözü taşımadı.
+Kedi sözler taşıdı.
+Kedi sözü taşıdı mı?
+Kedi sözü sakladı.
+Kedi sözü saklamadı.
+Kedi sözler sakladı.
+Kedi sözü sakladı mı?
+Kedi sözü boyadı.
+Kedi sözü boyamadı.
+Kedi sözler boyadı.
+Kedi sözü boyadı mı?
+Kedi sözü açtı.
+Kedi sözü açmadı.
+Kedi sözler açtı.
+Kedi sözü açtı mı?
+Öğrenci sözü aldı.
+Öğrenci sözü almadı.
+Öğrenci söze baktı.
+Öğrenci sözde durdu.
+Öğrenci sözden geldi.
+Öğrenci sözler aldı.
+Öğrenci sözü aldı mı?
+Öğrenci sözü gördü.
+Öğrenci sözü görmedi.
+Öğrenci sözler gördü.
+Öğrenci sözü gördü mü?
+Öğrenci sözü buldu.
+Öğrenci sözü bulmadı.
+Öğrenci sözler buldu.
+Öğrenci sözü buldu mu?
+Öğrenci sözü sattı.
+Öğrenci sözü satmadı.
+Öğrenci sözler sattı.
+Öğrenci sözü sattı mı?
+Öğrenci sözü yıkadı.
+Öğrenci sözü yıkamadı.
+Öğrenci sözler yıkadı.
+Öğrenci sözü yıkadı mı?
+Öğrenci sözü okudu.
+Öğrenci sözü okumadı.
+Öğrenci sözler okudu.
+Öğrenci sözü okudu mu?
+Öğrenci sözü taşıdı.
+Öğrenci sözü taşımadı.
+Öğrenci sözler taşıdı.
+Öğrenci sözü taşıdı mı?
+Öğrenci sözü sakladı.
+Öğrenci sözü saklamadı.
+Öğrenci sözler sakladı.
+Öğrenci sözü sakladı mı?
+Öğrenci sözü boyadı.
+Öğrenci sözü boyamadı.
+Öğrenci sözler boyadı.
+Öğrenci sözü boyadı mı?
+Öğrenci sözü açtı.
+Öğrenci sözü açmadı.
+Öğrenci sözler açtı.
+Öğrenci sözü açtı mı?
+Adam sözü aldı.
+Adam sözü almadı.
+Adam söze baktı.
+Adam sözde durdu.
+Adam sözden geldi.
+Adam sözler aldı.
+Adam sözü aldı mı?
+Adam sözü gördü.
+Adam sözü görmedi.
+Adam sözler gördü.
+Adam sözü gördü mü?
+Adam sözü buldu.
+Adam sözü bulmadı.
+Adam sözler buldu.
+Adam sözü buldu mu?
+Adam sözü sattı.
+Adam sözü satmadı.
+Adam sözler sattı.
+Adam sözü sattı mı?
+Adam sözü yıkadı.
+Adam sözü yıkamadı.
+Adam sözler yıkadı.
+Adam sözü yıkadı mı?
+Adam sözü okudu.
+Adam sözü okumadı.
+Adam sözler okudu.
+Adam sözü okudu mu?
+Adam sözü taşıdı.
+Adam sözü taşımadı.
+Adam sözler taşıdı.
+Adam sözü taşıdı mı?
+Adam sözü sakladı.
+Adam sözü saklamadı.
+Adam sözler sakladı.
+Adam sözü sakladı mı?
+Adam sözü boyadı.
+Adam sözü boyamadı.
+Adam sözler boyadı.
+Adam sözü boyadı mı?
+Adam sözü açtı.
+Adam sözü açmadı.
+Adam sözler açtı.
+Adam sözü açtı mı?
+Kadın sözü aldı.
+Kadın sözü almadı.
+Kadın söze baktı.
+Kadın sözde durdu.
+Kadın sözden geldi.
+Kadın sözler aldı.
+Kadın sözü aldı mı?
+Kadın sözü gördü.
+Kadın sözü görmedi.
+Kadın sözler gördü.
+Kadın sözü gördü mü?
+Kadın sözü buldu.
+Kadın sözü bulmadı.
+Kadın sözler buldu.
+Kadın sözü buldu mu?
+Kadın sözü sattı.
+Kadın sözü satmadı.
+Kadın sözler sattı.
+Kadın sözü sattı mı?
+Kadın sözü yıkadı.
+Kadın sözü yıkamadı.
+Kadın sözler yıkadı.
+Kadın sözü yıkadı mı?
+Kadın sözü okudu.
+Kadın sözü okumadı.
+Kadın sözler okudu.
+Kadın sözü okudu mu?
+Kadın sözü taşıdı.
+Kadın sözü taşımadı.
+Kadın sözler taşıdı.
+Kadın sözü taşıdı mı?
+Kadın sözü sakladı.
+Kadın sözü saklamadı.
+Kadın sözler sakladı.
+Kadın sözü sakladı mı?
+Kadın sözü boyadı.
+Kadın sözü boyamadı.
+Kadın sözler boyadı.
+Kadın sözü boyadı mı?
+Kadın sözü açtı.
+Kadın sözü açmadı.
+Kadın sözler açtı.
+Kadın sözü açtı mı?
+Ali kapıyı aldı.
+Ali kapıyı almadı.
+Ali kapıya baktı.
+Ali kapıda durdu.
+Ali kapıdan geldi.
+Ali kapılar aldı.
+Kapım kapıda durdu.
+Ali kapıyı aldı mı?
+Ali kapıyı gördü.
+Ali kapıyı görmedi.
+Ali kapılar gördü.
+Ali kapıyı gördü mü?
+Ali kapıyı buldu.
+Ali kapıyı bulmadı.
+Ali kapılar buldu.
+Ali kapıyı buldu mu?
+Ali kapıyı sattı.
+Ali kapıyı satmadı.
+Ali kapılar sattı.
+Ali kapıyı sattı mı?
+Ali kapıyı yıkadı.
+Ali kapıyı yıkamadı.
+Ali kapılar yıkadı.
+Ali kapıyı yıkadı mı?
+Ali kapıyı okudu.
+Ali kapıyı okumadı.
+Ali kapılar okudu.
+Ali kapıyı okudu mu?
+Ali kapıyı taşıdı.
+Ali kapıyı taşımadı.
+Ali kapılar taşıdı.
+Ali kapıyı taşıdı mı?
+Ali kapıyı sakladı.
+Ali kapıyı saklamadı.
+Ali kapılar sakladı.
+Ali kapıyı sakladı mı?
+Ali kapıyı boyadı.
+Ali kapıyı boyamadı.
+Ali kapılar boyadı.
+Ali kapıyı boyadı mı?
+Ali kapıyı açtı.
+Ali kapıyı açmadı.
+Ali kapılar açtı.
+Ali kapıyı açtı mı?
+Ayşe kapıyı aldı.
+Ayşe kapıyı almadı.
+Ayşe kapıya baktı.
+Ayşe kapıda durdu.
+Ayşe kapıdan geldi.
+Ayşe kapılar aldı.
+Ayşe kapıyı aldı mı?
+Ayşe kapıyı gördü.
+Ayşe kapıyı görmedi.
+Ayşe kapılar gördü.
+Ayşe kapıyı gördü mü?
+Ayşe kapıyı buldu.
+Ayşe kapıyı bulmadı.
+Ayşe kapılar buldu.
+Ayşe kapıyı buldu mu?
+Ayşe kapıyı sattı.
+Ayşe kapıyı satmadı.
+Ayşe kapılar sattı.
+Ayşe kapıyı sattı mı?
+Ayşe kapıyı yıkadı.
+Ayşe kapıyı yıkamadı.
+Ayşe kapılar yıkadı.
+Ayşe kapıyı yıkadı mı?
+Ayşe kapıyı okudu.
+Ayşe kapıyı okumadı.
+Ayşe kapılar okudu.
+Ayşe kapıyı okudu mu?
+Ayşe kapıyı taşıdı.
+Ayşe kapıyı taşımadı.
+Ayşe kapılar taşıdı.
+Ayşe kapıyı taşıdı mı?
+Ayşe kapıyı sakladı.
+Ayşe kapıyı saklamadı.
+Ayşe kapılar sakladı.
+Ayşe kapıyı sakladı mı?
+Ayşe kapıyı boyadı.
+Ayşe kapıyı boyamadı.
+Ayşe kapılar boyadı.
+Ayşe kapıyı boyadı mı?
+Ayşe kapıyı açtı.
+Ayşe kapıyı açmadı.
+Ayşe kapılar açtı.
+Ayşe kapıyı açtı mı?
+Murat kapıyı aldı.
+Murat kapıyı almadı.
+Murat kapıya baktı.
+Murat kapıda durdu.
+Murat kapıdan geldi.
+Murat kapılar aldı.
+Murat kapıyı aldı mı?
+Murat kapıyı gördü.
+Murat kapıyı görmedi.
+Murat kapılar gördü.
+Murat kapıyı gördü mü?
+Murat kapıyı buldu.
+Murat kapıyı bulmadı.
+Murat kapılar buldu.
+Murat kapıyı buldu mu?
+Murat kapıyı sattı.
+Murat kapıyı satmadı.
+Murat kapılar sattı.
+Murat kapıyı sattı mı?
+Murat kapıyı yıkadı.
+Murat kapıyı yıkamadı.
+Murat kapılar yıkadı.
+Murat kapıyı yıkadı mı?
+Murat kapıyı okudu.
+Murat kapıyı okumadı.
+Murat kapılar okudu.
+Murat kapıyı okudu mu?
+Murat kapıyı taşıdı.
+Murat kapıyı taşımadı.
+Murat kapılar taşıdı.
+Murat kapıyı taşıdı mı?
+Murat kapıyı sakladı.
+Murat kapıyı saklamadı.
+Murat kapılar sakladı.
+Murat kapıyı sakladı mı?
+Murat kapıyı boyadı.
+Murat kapıyı boyamadı.
+Murat kapılar boyadı.
+Murat kapıyı boyadı mı?
+Murat kapıyı açtı.
+Murat kapıyı açmadı.
+Murat kapılar açtı.
+Murat kapıyı açtı mı?
+Zeynep kapıyı aldı.
+Zeynep kapıyı almadı.
+Zeynep kapıya baktı.
+Zeynep kapıda durdu.
+Zeynep kapıdan geldi.
+Zeynep kapılar aldı.
+Zeynep kapıyı aldı mı?
+Zeynep kapıyı gördü.
+Zeynep kapıyı görmedi.
+Zeynep kapılar gördü.
+Zeynep kapıyı gördü mü?
+Zeynep kapıyı buldu.
+Zeynep kapıyı bulmadı.
+Zeynep kapılar buldu.
+Zeynep kapıyı buldu mu?
+Zeynep kapıyı sattı.
+Zeynep kapıyı satmadı.
+Zeynep kapılar sattı.
+Zeynep kapıyı sattı mı?
+Zeynep kapıyı yıkadı.
+Zeynep kapıyı yıkamadı.
+Zeynep kapılar yıkadı.
+Zeynep kapıyı yıkadı mı?
+Zeynep kapıyı okudu.
+Zeynep kapıyı okumadı.
+Zeynep kapılar okudu.
+Zeynep kapıyı okudu mu?
+Zeynep kapıyı taşıdı.
+Zeynep kapıyı taşımadı.
+Zeynep kapılar taşıdı.
+Zeynep kapıyı taşıdı mı?
+Zeynep kapıyı sakladı.
+Zeynep kapıyı saklamadı.
+Zeynep kapılar sakladı.
+Zeynep kapıyı sakladı mı?
+Zeynep kapıyı boyadı.
+Zeynep kapıyı boyamadı.
+Zeynep kapılar boyadı.
+Zeynep kapıyı boyadı mı?
+Zeynep kapıyı açtı.
+Zeynep kapıyı açmadı.
+Zeynep kapılar açtı.
+Zeynep kapıyı açtı mı?
+Öğretmen kapıyı aldı.
+Öğretmen kapıyı almadı.
+Öğretmen kapıya baktı.
+Öğretmen kapıda durdu.
+Öğretmen kapıdan geldi.
+Öğretmen kapılar aldı.
+Öğretmen kapıyı aldı mı?
+Öğretmen kapıyı gördü.
+Öğretmen kapıyı görmedi.
+Öğretmen kapılar gördü.
+Öğretmen kapıyı gördü mü?
+Öğretmen kapıyı buldu.
+Öğretmen kapıyı bulmadı.
+Öğretmen kapılar buldu.
+Öğretmen kapıyı buldu mu?
+Öğretmen kapıyı sattı.
+Öğretmen kapıyı satmadı.
+Öğretmen kapılar sattı.
+Öğretmen kapıyı sattı mı?
+Öğretmen kapıyı yıkadı.
+Öğretmen kapıyı yıkamadı.
+Öğretmen kapılar yıkadı.
+Öğretmen kapıyı yıkadı mı?
+Öğretmen kapıyı okudu.
+Öğretmen kapıyı okumadı.
+Öğretmen kapılar okudu.
+Öğretmen kapıyı okudu mu?
+Öğretmen kapıyı taşıdı.
+Öğretmen kapıyı taşımadı.
+Öğretmen kapılar taşıdı.
+Öğretmen kapıyı taşıdı mı?
+Öğretmen kapıyı sakladı.
+Öğretmen kapıyı saklamadı.
+Öğretmen kapılar sakladı.
+Öğretmen kapıyı sakladı mı?
+Öğretmen kapıyı boyadı.
+Öğretmen kapıyı boyamadı.
+Öğretmen kapılar boyadı.
+Öğretmen kapıyı boyadı mı?
+Öğretmen kapıyı açtı.
+Öğretmen kapıyı açmadı.
+Öğretmen kapılar açtı.
+Öğretmen kapıyı açtı mı?
+Çocuk kapıyı aldı.
+Çocuk kapıyı almadı.
+Çocuk kapıya baktı.
+Çocuk kapıda durdu.
+Çocuk kapıdan geldi.
+Çocuk kapılar aldı.
+Çocuk kapıyı aldı mı?
+Çocuk kapıyı gördü.
+Çocuk kapıyı görmedi.
+Çocuk kapılar gördü.
+Çocuk kapıyı gördü mü?
+Çocuk kapıyı buldu.
+Çocuk kapıyı bulmadı.
+Çocuk kapılar buldu.
+Çocuk kapıyı buldu mu?
+Çocuk kapıyı sattı.
+Çocuk kapıyı satmadı.
+Çocuk kapılar sattı.
+Çocuk kapıyı sattı mı?
+Çocuk kapıyı yıkadı.
+Çocuk kapıyı yıkamadı.
+Çocuk kapılar yıkadı.
+Çocuk kapıyı yıkadı mı?
+Çocuk kapıyı okudu.
+Çocuk kapıyı okumadı.
+Çocuk kapılar okudu.
+Çocuk kapıyı okudu mu?
+Çocuk kapıyı taşıdı.
+Çocuk kapıyı taşımadı.
+Çocuk kapılar taşıdı.
+Çocuk kapıyı taşıdı mı?
+Çocuk kapıyı sakladı.
+Çocuk kapıyı saklamadı.
+Çocuk kapılar sakladı.
+Çocuk kapıyı sakladı mı?
+Çocuk kapıyı boyadı.
+Çocuk kapıyı boyamadı.
+Çocuk kapılar boyadı.
+Çocuk kapıyı boyadı mı?
+Çocuk kapıyı açtı.
+Çocuk kapıyı açmadı.
+Çocuk kapılar açtı.
+Çocuk kapıyı açtı mı?
+Kedi kapıyı aldı.
+Kedi kapıyı almadı.
+Kedi kapıya baktı.
+Kedi kapıda durdu.
+Kedi kapıdan geldi.
+Kedi kapılar aldı.
+Kedi kapıyı aldı mı?
+Kedi kapıyı gördü.
+Kedi kapıyı görmedi.
+Kedi kapılar gördü.
+Kedi kapıyı gördü mü?
+Kedi kapıyı buldu.
+Kedi kapıyı bulmadı.
+Kedi kapılar buldu.
+Kedi kapıyı buldu mu?
+Kedi kapıyı sattı.
+Kedi kapıyı satmadı.
+Kedi kapılar sattı.
+Kedi kapıyı sattı mı?
+Kedi kapıyı yıkadı.
+Kedi kapıyı yıkamadı.
+Kedi kapılar yıkadı.
+Kedi kapıyı yıkadı mı?
+Kedi kapıyı okudu.
+Kedi kapıyı okumadı.
+Kedi kapılar okudu.
+Kedi kapıyı okudu mu?
+Kedi kapıyı taşıdı.
+Kedi kapıyı taşımadı.
+Kedi kapılar taşıdı.
+Kedi kapıyı taşıdı mı?
+Kedi kapıyı sakladı.
+Kedi kapıyı saklamadı.
+Kedi kapılar sakladı.
+Kedi kapıyı sakladı mı?
+Kedi kapıyı boyadı.
+Kedi kapıyı boyamadı.
+Kedi kapılar boyadı.
+Kedi kapıyı boyadı mı?
+Kedi kapıyı açtı.
+Kedi kapıyı açmadı.
+Kedi kapılar açtı.
+Kedi kapıyı açtı mı?
+Öğrenci kapıyı aldı.
+Öğrenci kapıyı almadı.
+Öğrenci kapıya baktı.
+Öğrenci kapıda durdu.
+Öğrenci kapıdan geldi.
+Öğrenci kapılar aldı.
+Öğrenci kapıyı aldı mı?
+Öğrenci kapıyı gördü.
+Öğrenci kapıyı görmedi.
+Öğrenci kapılar gördü.
+Öğrenci kapıyı gördü mü?
+Öğrenci kapıyı buldu.
+Öğrenci kapıyı bulmadı.
+Öğrenci kapılar buldu.
+Öğrenci kapıyı buldu mu?
+Öğrenci kapıyı sattı.
+Öğrenci kapıyı satmadı.
+Öğrenci kapılar sattı.
+Öğrenci kapıyı sattı mı?
+Öğrenci kapıyı yıkadı.
+Öğrenci kapıyı yıkamadı.
+Öğrenci kapılar yıkadı.
+Öğrenci kapıyı yıkadı mı?
+Öğrenci kapıyı okudu.
+Öğrenci kapıyı okumadı.
+Öğrenci kapılar okudu.
+Öğrenci kapıyı okudu mu?
+Öğrenci kapıyı taşıdı.
+Öğrenci kapıyı taşımadı.
+Öğrenci kapılar taşıdı.
+Öğrenci kapıyı taşıdı mı?
+Öğrenci kapıyı sakladı.
+Öğrenci kapıyı saklamadı.
+Öğrenci kapılar sakladı.
+Öğrenci kapıyı sakladı mı?
+Öğrenci kapıyı boyadı.
+Öğrenci kapıyı boyamadı.
+Öğrenci kapılar boyadı.
+Öğrenci kapıyı boyadı mı?
+Öğrenci kapıyı açtı.
+Öğrenci kapıyı açmadı.
+Öğrenci kapılar açtı.
+Öğrenci kapıyı açtı mı?
+Adam kapıyı aldı.
+Adam kapıyı almadı.
+Adam kapıya baktı.
+Adam kapıda durdu.
+Adam kapıdan geldi.
+Adam kapılar aldı.
+Adam kapıyı aldı mı?
+Adam kapıyı gördü.
+Adam kapıyı görmedi.
+Adam kapılar gördü.
+Adam kapıyı gördü mü?
+Adam kapıyı buldu.
+Adam kapıyı bulmadı.
+Adam kapılar buldu.
+Adam kapıyı buldu mu?
+Adam kapıyı sattı.
+Adam kapıyı satmadı.
+Adam kapılar sattı.
+Adam kapıyı sattı mı?
+Adam kapıyı yıkadı.
+Adam kapıyı yıkamadı.
+Adam kapılar yıkadı.
+Adam kapıyı yıkadı mı?
+Adam kapıyı okudu.
+Adam kapıyı okumadı.
+Adam kapılar okudu.
+Adam kapıyı okudu mu?
+Adam kapıyı taşıdı.
+Adam kapıyı taşımadı.
+Adam kapılar taşıdı.
+Adam kapıyı taşıdı mı?
+Adam kapıyı sakladı.
+Adam kapıyı saklamadı.
+Adam kapılar sakladı.
+Adam kapıyı sakladı mı?
+Adam kapıyı boyadı.
+Adam kapıyı boyamadı.
+Adam kapılar boyadı.
+Adam kapıyı boyadı mı?
+Adam kapıyı açtı.
+Adam kapıyı açmadı.
+Adam kapılar açtı.
+Adam kapıyı açtı mı?
+Kadın kapıyı aldı.
+Kadın kapıyı almadı.
+Kadın kapıya baktı.
+Kadın kapıda durdu.
+Kadın kapıdan geldi.
+Kadın kapılar aldı.
+Kadın kapıyı aldı mı?
+Kadın kapıyı gördü.
+Kadın kapıyı görmedi.
+Kadın kapılar gördü.
+Kadın kapıyı gördü mü?
+Kadın kapıyı buldu.
+Kadın kapıyı bulmadı.
+Kadın kapılar buldu.
+Kadın kapıyı buldu mu?
+Kadın kapıyı sattı.
+Kadın kapıyı satmadı.
+Kadın kapılar sattı.
+Kadın kapıyı sattı mı?
+Kadın kapıyı yıkadı.
+Kadın kapıyı yıkamadı.
+Kadın kapılar yıkadı.
+Kadın kapıyı yıkadı mı?
+Kadın kapıyı okudu.
+Kadın kapıyı okumadı.
+Kadın kapılar okudu.
+Kadın kapıyı okudu mu?
+Kadın kapıyı taşıdı.
+Kadın kapıyı taşımadı.
+Kadın kapılar taşıdı.
+Kadın kapıyı taşıdı mı?
+Kadın kapıyı sakladı.
+Kadın kapıyı saklamadı.
+Kadın kapılar sakladı.
+Kadın kapıyı sakladı mı?
+Kadın kapıyı boyadı.
+Kadın kapıyı boyamadı.
+Kadın kapılar boyadı.
+Kadın kapıyı boyadı mı?
+Kadın kapıyı açtı.
+Kadın kapıyı açmadı.
+Kadın kapılar açtı.
+Kadın kapıyı açtı mı?
+Ali arabayı aldı.
+Ali arabayı almadı.
+Ali arabaya baktı.
+Ali arabada durdu.
+Ali arabadan geldi.
+Ali arabalar aldı.
+Arabam arabada durdu.
+Ali arabayı aldı mı?
+Ali arabayı gördü.
+Ali arabayı görmedi.
+Ali arabalar gördü.
+Ali arabayı gördü mü?
+Ali arabayı buldu.
+Ali arabayı bulmadı.
+Ali arabalar buldu.
+Ali arabayı buldu mu?
+Ali arabayı sattı.
+Ali arabayı satmadı.
+Ali arabalar sattı.
+Ali arabayı sattı mı?
+Ali arabayı yıkadı.
+Ali arabayı yıkamadı.
+Ali arabalar yıkadı.
+Ali arabayı yıkadı mı?
+Ali arabayı okudu.
+Ali arabayı okumadı.
+Ali arabalar okudu.
+Ali arabayı okudu mu?
+Ali arabayı taşıdı.
+Ali arabayı taşımadı.
+Ali arabalar taşıdı.
+Ali arabayı taşıdı mı?
+Ali arabayı sakladı.
+Ali arabayı saklamadı.
+Ali arabalar sakladı.
+Ali arabayı sakladı mı?
+Ali arabayı boyadı.
+Ali arabayı boyamadı.
+Ali arabalar boyadı.
+Ali arabayı boyadı mı?
+Ali arabayı açtı.
+Ali arabayı açmadı.
+Ali arabalar açtı.
+Ali arabayı açtı mı?
+Ayşe arabayı aldı.
+Ayşe arabayı almadı.
+Ayşe arabaya baktı.
+Ayşe arabada durdu.
+Ayşe arabadan geldi.
+Ayşe arabalar aldı.
+Ayşe arabayı aldı mı?
+Ayşe arabayı gördü.
+Ayşe arabayı görmedi.
+Ayşe arabalar gördü.
+Ayşe arabayı gördü mü?
+Ayşe arabayı buldu.
+Ayşe arabayı bulmadı.
+Ayşe arabalar buldu.
+Ayşe arabayı buldu mu?
+Ayşe arabayı sattı.
+Ayşe arabayı satmadı.
+Ayşe arabalar sattı.
+Ayşe arabayı sattı mı?
+Ayşe arabayı yıkadı.
+Ayşe arabayı yıkamadı.
+Ayşe arabalar yıkadı.
+Ayşe arabayı yıkadı mı?
+Ayşe arabayı okudu.
+Ayşe arabayı okumadı.
+Ayşe arabalar okudu.
+Ayşe arabayı okudu mu?
+Ayşe arabayı taşıdı.
+Ayşe arabayı taşımadı.
+Ayşe arabalar taşıdı.
+Ayşe arabayı taşıdı mı?
+Ayşe arabayı sakladı.
+Ayşe arabayı saklamadı.
+Ayşe arabalar sakladı.
+Ayşe arabayı sakladı mı?
+Ayşe arabayı boyadı.
+Ayşe arabayı boyamadı.
+Ayşe arabalar boyadı.
+Ayşe arabayı boyadı mı?
+Ayşe arabayı açtı.
+Ayşe arabayı açmadı.
+Ayşe arabalar açtı.
+Ayşe arabayı açtı mı?
+Murat arabayı aldı.
+Murat arabayı almadı.
+Murat arabaya baktı.
+Murat arabada durdu.
+Murat arabadan geldi.
+Murat arabalar aldı.
+Murat arabayı aldı mı?
+Murat arabayı gördü.
+Murat arabayı görmedi.
+Murat arabalar gördü.
+Murat arabayı gördü mü?
+Murat arabayı buldu.
+Murat arabayı bulmadı.
+Murat arabalar buldu.
+Murat arabayı buldu mu?
+Murat arabayı sattı.
+Murat arabayı satmadı.
+Murat arabalar sattı.
+Murat arabayı sattı mı?
+Murat arabayı yıkadı.
+Murat arabayı yıkamadı.
+Murat arabalar yıkadı.
+Murat arabayı yıkadı mı?
+Murat arabayı okudu.
+Murat arabayı okumadı.
+Murat arabalar okudu.
+Murat arabayı okudu mu?
+Murat arabayı taşıdı.
+Murat arabayı taşımadı.
+Murat arabalar taşıdı.
+Murat arabayı taşıdı mı?
+Murat arabayı sakladı.
+Murat arabayı saklamadı.
+Murat arabalar sakladı.
+Murat arabayı sakladı mı?
+Murat arabayı boyadı.
+Murat arabayı boyamadı.
+Murat arabalar boyadı.
+Murat arabayı boyadı mı?
+Murat arabayı açtı.
+Murat arabayı açmadı.
+Murat arabalar açtı.
+Murat arabayı açtı mı?
+Zeynep arabayı aldı.
+Zeynep arabayı almadı.
+Zeynep arabaya baktı.
+Zeynep arabada durdu.
+Zeynep arabadan geldi.
+Zeynep arabalar aldı.
+Zeynep arabayı aldı mı?
+Zeynep arabayı gördü.
+Zeynep arabayı görmedi.
+Zeynep arabalar gördü.
+Zeynep arabayı gördü mü?
+Zeynep arabayı buldu.
+Zeynep arabayı bulmadı.
+Zeynep arabalar buldu.
+Zeynep arabayı buldu mu?
+Zeynep arabayı sattı.
+Zeynep arabayı satmadı.
+Zeynep arabalar sattı.
+Zeynep arabayı sattı mı?
+Zeynep arabayı yıkadı.
+Zeynep arabayı yıkamadı.
+Zeynep arabalar yıkadı.
+Zeynep arabayı yıkadı mı?
+Zeynep arabayı okudu.
+Zeynep arabayı okumadı.
+Zeynep arabalar okudu.
+Zeynep arabayı okudu mu?
+Zeynep arabayı taşıdı.
+Zeynep arabayı taşımadı.
+Zeynep arabalar taşıdı.
+Zeynep arabayı taşıdı mı?
+Zeynep arabayı sakladı.
+Zeynep arabayı saklamadı.
+Zeynep arabalar sakladı.
+Zeynep arabayı sakladı mı?
+Zeynep arabayı boyadı.
+Zeynep arabayı boyamadı.
+Zeynep arabalar boyadı.
+Zeynep arabayı boyadı mı?
+Zeynep arabayı açtı.
+Zeynep arabayı açmadı.
+Zeynep arabalar açtı.
+Zeynep arabayı açtı mı?
+Öğretmen arabayı aldı.
+Öğretmen arabayı almadı.
+Öğretmen arabaya baktı.
+Öğretmen arabada durdu.
+Öğretmen arabadan geldi.
+Öğretmen arabalar aldı.
+Öğretmen arabayı aldı mı?
+Öğretmen arabayı gördü.
+Öğretmen arabayı görmedi.
+Öğretmen arabalar gördü.
+Öğretmen arabayı gördü mü?
+Öğretmen arabayı buldu.
+Öğretmen arabayı bulmadı.
+Öğretmen arabalar buldu.
+Öğretmen arabayı buldu mu?
+Öğretmen arabayı sattı.
+Öğretmen arabayı satmadı.
+Öğretmen arabalar sattı.
+Öğretmen arabayı sattı mı?
+Öğretmen arabayı yıkadı.
+Öğretmen arabayı yıkamadı.
+Öğretmen arabalar yıkadı.
+Öğretmen arabayı yıkadı mı?
+Öğretmen arabayı okudu.
+Öğretmen arabayı okumadı.
+Öğretmen arabalar okudu.
+Öğretmen arabayı okudu mu?
+Öğretmen arabayı taşıdı.
+Öğretmen arabayı taşımadı.
+Öğretmen arabalar taşıdı.
+Öğretmen arabayı taşıdı mı?
+Öğretmen arabayı sakladı.
+Öğretmen arabayı saklamadı.
+Öğretmen arabalar sakladı.
+Öğretmen arabayı sakladı mı?
+Öğretmen arabayı boyadı.
+Öğretmen arabayı boyamadı.
+Öğretmen arabalar boyadı.
+Öğretmen arabayı boyadı mı?
+Öğretmen arabayı açtı.
+Öğretmen arabayı açmadı.
+Öğretmen arabalar açtı.
+Öğretmen arabayı açtı mı?
+Çocuk arabayı aldı.
+Çocuk arabayı almadı.
+Çocuk arabaya baktı.
+Çocuk arabada durdu.
+Çocuk arabadan geldi.
+Çocuk arabalar aldı.
+Çocuk arabayı aldı mı?
+Çocuk arabayı gördü.
+Çocuk arabayı görmedi.
+Çocuk arabalar gördü.
+Çocuk arabayı gördü mü?
+Çocuk arabayı buldu.
+Çocuk arabayı bulmadı.
+Çocuk arabalar buldu.
+Çocuk arabayı buldu mu?
+Çocuk arabayı sattı.
+Çocuk arabayı satmadı.
+Çocuk arabalar sattı.
+Çocuk arabayı sattı mı?
+Çocuk arabayı yıkadı.
+Çocuk arabayı yıkamadı.
+Çocuk arabalar yıkadı.
+Çocuk arabayı yıkadı mı?
+Çocuk arabayı okudu.
+Çocuk arabayı okumadı.
+Çocuk arabalar okudu.
+Çocuk arabayı okudu mu?
+Çocuk arabayı taşıdı.
+Çocuk arabayı taşımadı.
+Çocuk arabalar taşıdı.
+Çocuk arabayı taşıdı mı?
+Çocuk arabayı sakladı.
+Çocuk arabayı saklamadı.
+Çocuk arabalar sakladı.
+Çocuk arabayı sakladı mı?
+Çocuk arabayı boyadı.
+Çocuk arabayı boyamadı.
+Çocuk arabalar boyadı.
+Çocuk arabayı boyadı mı?
+Çocuk arabayı açtı.
+Çocuk arabayı açmadı.
+Çocuk arabalar açtı.
+Çocuk arabayı açtı mı?
+Kedi arabayı aldı.
+Kedi arabayı almadı.
+Kedi arabaya baktı.
+Kedi arabada durdu.
+Kedi arabadan geldi.
+Kedi arabalar aldı.
+Kedi arabayı aldı mı?
+Kedi arabayı gördü.
+Kedi arabayı görmedi.
+Kedi arabalar gördü.
+Kedi arabayı gördü mü?
+Kedi arabayı buldu.
+Kedi arabayı bulmadı.
+Kedi arabalar buldu.
+Kedi arabayı buldu mu?
+Kedi arabayı sattı.
+Kedi arabayı satmadı.
+Kedi arabalar sattı.
+Kedi arabayı sattı mı?
+Kedi arabayı yıkadı.
+Kedi arabayı yıkamadı.
+Kedi arabalar yıkadı.
+Kedi arabayı yıkadı mı?
+Kedi arabayı okudu.
+Kedi arabayı okumadı.
+Kedi arabalar okudu.
+Kedi arabayı okudu mu?
+Kedi arabayı taşıdı.
+Kedi arabayı taşımadı.
+Kedi arabalar taşıdı.
+Kedi arabayı taşıdı mı?
+Kedi arabayı sakladı.
+Kedi arabayı saklamadı.
+Kedi arabalar sakladı.
+Kedi arabayı sakladı mı?
+Kedi arabayı boyadı.
+Kedi arabayı boyamadı.
+Kedi arabalar boyadı.
+Kedi arabayı boyadı mı?
+Kedi arabayı açtı.
+Kedi arabayı açmadı.
+Kedi arabalar açtı.
+Kedi arabayı açtı mı?
+Öğrenci arabayı aldı.
+Öğrenci arabayı almadı.
+Öğrenci arabaya baktı.
+Öğrenci arabada durdu.
+Öğrenci arabadan geldi.
+Öğrenci arabalar aldı.
+Öğrenci arabayı aldı mı?
+Öğrenci arabayı gördü.
+Öğrenci arabayı görmedi.
+Öğrenci arabalar gördü.
+Öğrenci arabayı gördü mü?
+Öğrenci arabayı buldu.
+Öğrenci arabayı bulmadı.
+Öğrenci arabalar buldu.
+Öğrenci arabayı buldu mu?
+Öğrenci arabayı sattı.
+Öğrenci arabayı satmadı.
+Öğrenci arabalar sattı.
+Öğrenci arabayı sattı mı?
+Öğrenci arabayı yıkadı.
+Öğrenci arabayı yıkamadı.
+Öğrenci arabalar yıkadı.
+Öğrenci arabayı yıkadı mı?
+Öğrenci arabayı okudu.
+Öğrenci arabayı okumadı.
+Öğrenci arabalar okudu.
+Öğrenci arabayı okudu mu?
+Öğrenci arabayı taşıdı.
+Öğrenci arabayı taşımadı.
+Öğrenci arabalar taşıdı.
+Öğrenci arabayı taşıdı mı?
+Öğrenci arabayı sakladı.
+Öğrenci arabayı saklamadı.
+Öğrenci arabalar sakladı.
+Öğrenci arabayı sakladı mı?
+Öğrenci arabayı boyadı.
+Öğrenci arabayı boyamadı.
+Öğrenci arabalar boyadı.
+Öğrenci arabayı boyadı mı?
+Öğrenci arabayı açtı.
+Öğrenci arabayı açmadı.
+Öğrenci arabalar açtı.
+Öğrenci arabayı açtı mı?
+Adam arabayı aldı.
+Adam arabayı almadı.
+Adam arabaya baktı.
+Adam arabada durdu.
+Adam arabadan geldi.
+Adam arabalar aldı.
+Adam arabayı aldı mı?
+Adam arabayı gördü.
+Adam arabayı görmedi.
+Adam arabalar gördü.
+Adam arabayı gördü mü?
+Adam arabayı buldu.
+Adam arabayı bulmadı.
+Adam arabalar buldu.
+Adam arabayı buldu mu?
+Adam arabayı sattı.
+Adam arabayı satmadı.
+Adam arabalar sattı.
+Adam arabayı sattı mı?
+Adam arabayı yıkadı.
+Adam arabayı yıkamadı.
+Adam arabalar yıkadı.
+Adam arabayı yıkadı mı?
+Adam arabayı okudu.
+Adam arabayı okumadı.
+Adam arabalar okudu.
+Adam arabayı okudu mu?
+Adam arabayı taşıdı.
+Adam arabayı taşımadı.
+Adam arabalar taşıdı.
+Adam arabayı taşıdı mı?
+Adam arabayı sakladı.
+Adam arabayı saklamadı.
+Adam arabalar sakladı.
+Adam arabayı sakladı mı?
+Adam arabayı boyadı.
+Adam arabayı boyamadı.
+Adam arabalar boyadı.
+Adam arabayı boyadı mı?
+Adam arabayı açtı.
+Adam arabayı açmadı.
+Adam arabalar açtı.
+Adam arabayı açtı mı?
+Kadın arabayı aldı.
+Kadın arabayı almadı.
+Kadın arabaya baktı.
+Kadın arabada durdu.
+Kadın arabadan geldi.
+Kadın arabalar aldı.
+Kadın arabayı aldı mı?
+Kadın arabayı gördü.
+Kadın arabayı görmedi.
+Kadın arabalar gördü.
+Kadın arabayı gördü mü?
+Kadın arabayı buldu.
+Kadın arabayı bulmadı.
+Kadın arabalar buldu.
+Kadın arabayı buldu mu?
+Kadın arabayı sattı.
+Kadın arabayı satmadı.
+Kadın arabalar sattı.
+Kadın arabayı sattı mı?
+Kadın arabayı yıkadı.
+Kadın arabayı yıkamadı.
+Kadın arabalar yıkadı.
+Kadın arabayı yıkadı mı?
+Kadın arabayı okudu.
+Kadın arabayı okumadı.
+Kadın arabalar okudu.
+Kadın arabayı okudu mu?
+Kadın arabayı taşıdı.
+Kadın arabayı taşımadı.
+Kadın arabalar taşıdı.
+Kadın arabayı taşıdı mı?
+Kadın arabayı sakladı.
+Kadın arabayı saklamadı.
+Kadın arabalar sakladı.
+Kadın arabayı sakladı mı?
+Kadın arabayı boyadı.
+Kadın arabayı boyamadı.
+Kadın arabalar boyadı.
+Kadın arabayı boyadı mı?
+Kadın arabayı açtı.
+Kadın arabayı açmadı.
+Kadın arabalar açtı.
+Kadın arabayı açtı mı?
+Ali bebeği aldı.
+Ali bebeği almadı.
+Ali bebeğe baktı.
+Ali bebekte durdu.
+Ali bebekten geldi.
+Ali bebekler aldı.
+Bebeğim bebekte durdu.
+Ali bebeği aldı mı?
+Ali bebeği gördü.
+Ali bebeği görmedi.
+Ali bebekler gördü.
+Ali bebeği gördü mü?
+Ali bebeği buldu.
+Ali bebeği bulmadı.
+Ali bebekler buldu.
+Ali bebeği buldu mu?
+Ali bebeği sattı.
+Ali bebeği satmadı.
+Ali bebekler sattı.
+Ali bebeği sattı mı?
+Ali bebeği yıkadı.
+Ali bebeği yıkamadı.
+Ali bebekler yıkadı.
+Ali bebeği yıkadı mı?
+Ali bebeği okudu.
+Ali bebeği okumadı.
+Ali bebekler okudu.
+Ali bebeği okudu mu?
+Ali bebeği taşıdı.
+Ali bebeği taşımadı.
+Ali bebekler taşıdı.
+Ali bebeği taşıdı mı?
+Ali bebeği sakladı.
+Ali bebeği saklamadı.
+Ali bebekler sakladı.
+Ali bebeği sakladı mı?
+Ali bebeği boyadı.
+Ali bebeği boyamadı.
+Ali bebekler boyadı.
+Ali bebeği boyadı mı?
+Ali bebeği açtı.
+Ali bebeği açmadı.
+Ali bebekler açtı.
+Ali bebeği açtı mı?
+Ayşe bebeği aldı.
+Ayşe bebeği almadı.
+Ayşe bebeğe baktı.
+Ayşe bebekte durdu.
+Ayşe bebekten geldi.
+Ayşe bebekler aldı.
+Ayşe bebeği aldı mı?
+Ayşe bebeği gördü.
+Ayşe bebeği görmedi.
+Ayşe bebekler gördü.
+Ayşe bebeği gördü mü?
+Ayşe bebeği buldu.
+Ayşe bebeği bulmadı.
+Ayşe bebekler buldu.
+Ayşe bebeği buldu mu?
+Ayşe bebeği sattı.
+Ayşe bebeği satmadı.
+Ayşe bebekler sattı.
+Ayşe bebeği sattı mı?
+Ayşe bebeği yıkadı.
+Ayşe bebeği yıkamadı.
+Ayşe bebekler yıkadı.
+Ayşe bebeği yıkadı mı?
+Ayşe bebeği okudu.
+Ayşe bebeği okumadı.
+Ayşe bebekler okudu.
+Ayşe bebeği okudu mu?
+Ayşe bebeği taşıdı.
+Ayşe bebeği taşımadı.
+Ayşe bebekler taşıdı.
+Ayşe bebeği taşıdı mı?
+Ayşe bebeği sakladı.
+Ayşe bebeği saklamadı.
+Ayşe bebekler sakladı.
+Ayşe bebeği sakladı mı?
+Ayşe bebeği boyadı.
+Ayşe bebeği boyamadı.
+Ayşe bebekler boyadı.
+Ayşe bebeği boyadı mı?
+Ayşe bebeği açtı.
+Ayşe bebeği açmadı.
+Ayşe bebekler açtı.
+Ayşe bebeği açtı mı?
+Murat bebeği aldı.
+Murat bebeği almadı.
+Murat bebeğe baktı.
+Murat bebekte durdu.
+Murat bebekten geldi.
+Murat bebekler aldı.
+Murat bebeği aldı mı?
+Murat bebeği gördü.
+Murat bebeği görmedi.
+Murat bebekler gördü.
+Murat bebeği gördü mü?
+Murat bebeği buldu.
+Murat bebeği bulmadı.
+Murat bebekler buldu.
+Murat bebeği buldu mu?
+Murat bebeği sattı.
+Murat bebeği satmadı.
+Murat bebekler sattı.
+Murat bebeği sattı mı?
+Murat bebeği yıkadı.
+Murat bebeği yıkamadı.
+Murat bebekler yıkadı.
+Murat bebeği yıkadı mı?
+Murat bebeği okudu.
+Murat bebeği okumadı.
+Murat bebekler okudu.
+Murat bebeği okudu mu?
+Murat bebeği taşıdı.
+Murat bebeği taşımadı.
+Murat bebekler taşıdı.
+Murat bebeği taşıdı mı?
+Murat bebeği sakladı.
+Murat bebeği saklamadı.
+Murat bebekler sakladı.
+Murat bebeği sakladı mı?
+Murat bebeği boyadı.
+Murat bebeği boyamadı.
+Murat bebekler boyadı.
+Murat bebeği boyadı mı?
+Murat bebeği açtı.
+Murat bebeği açmadı.
+Murat bebekler açtı.
+Murat bebeği açtı mı?
+Zeynep bebeği aldı.
+Zeynep bebeği almadı.
+Zeynep bebeğe baktı.
+Zeynep bebekte durdu.
+Zeynep bebekten geldi.
+Zeynep bebekler aldı.
+Zeynep bebeği aldı mı?
+Zeynep bebeği gördü.
+Zeynep bebeği görmedi.
+Zeynep bebekler gördü.
+Zeynep bebeği gördü mü?
+Zeynep bebeği buldu.
+Zeynep bebeği bulmadı.
+Zeynep bebekler buldu.
+Zeynep bebeği buldu mu?
+Zeynep bebeği sattı.
+Zeynep bebeği satmadı.
+Zeynep bebekler sattı.
+Zeynep bebeği sattı mı?
+Zeynep bebeği yıkadı.
+Zeynep bebeği yıkamadı.
+Zeynep bebekler yıkadı.
+Zeynep bebeği yıkadı mı?
+Zeynep bebeği okudu.
+Zeynep bebeği okumadı.
+Zeynep bebekler okudu.
+Zeynep bebeği okudu mu?
+Zeynep bebeği taşıdı.
+Zeynep bebeği taşımadı.
+Zeynep bebekler taşıdı.
+Zeynep bebeği taşıdı mı?
+Zeynep bebeği sakladı.
+Zeynep bebeği saklamadı.
+Zeynep bebekler sakladı.
+Zeynep bebeği sakladı mı?
+Zeynep bebeği boyadı.
+Zeynep bebeği boyamadı.
+Zeynep bebekler boyadı.
+Zeynep bebeği boyadı mı?
+Zeynep bebeği açtı.
+Zeynep bebeği açmadı.
+Zeynep bebekler açtı.
+Zeynep bebeği açtı mı?
+Öğretmen bebeği aldı.
+Öğretmen bebeği almadı.
+Öğretmen bebeğe baktı.
+Öğretmen bebekte durdu.
+Öğretmen bebekten geldi.
+Öğretmen bebekler aldı.
+Öğretmen bebeği aldı mı?
+Öğretmen bebeği gördü.
+Öğretmen bebeği görmedi.
+Öğretmen bebekler gördü.
+Öğretmen bebeği gördü mü?
+Öğretmen bebeği buldu.
+Öğretmen bebeği bulmadı.
+Öğretmen bebekler buldu.
+Öğretmen bebeği buldu mu?
+Öğretmen bebeği sattı.
+Öğretmen bebeği satmadı.
+Öğretmen bebekler sattı.
+Öğretmen bebeği sattı mı?
+Öğretmen bebeği yıkadı.
+Öğretmen bebeği yıkamadı.
+Öğretmen bebekler yıkadı.
+Öğretmen bebeği yıkadı mı?
+Öğretmen bebeği okudu.
+Öğretmen bebeği okumadı.
+Öğretmen bebekler okudu.
+Öğretmen bebeği okudu mu?
+Öğretmen bebeği taşıdı.
+Öğretmen bebeği taşımadı.
+Öğretmen bebekler taşıdı.
+Öğretmen bebeği taşıdı mı?
+Öğretmen bebeği sakladı.
+Öğretmen bebeği saklamadı.
+Öğretmen bebekler sakladı.
+Öğretmen bebeği sakladı mı?
+Öğretmen bebeği boyadı.
+Öğretmen bebeği boyamadı.
+Öğretmen bebekler boyadı.
+Öğretmen bebeği boyadı mı?
+Öğretmen bebeği açtı.
+Öğretmen bebeği açmadı.
+Öğretmen bebekler açtı.
+Öğretmen bebeği açtı mı?
+Çocuk bebeği aldı.
+Çocuk bebeği almadı.
+Çocuk bebeğe baktı.
+Çocuk bebekte durdu.
+Çocuk bebekten geldi.
+Çocuk bebekler aldı.
+Çocuk bebeği aldı mı?
+Çocuk bebeği gördü.
+Çocuk bebeği görmedi.
+Çocuk bebekler gördü.
+Çocuk bebeği gördü mü?
+Çocuk bebeği buldu.
+Çocuk bebeği bulmadı.
+Çocuk bebekler buldu.
+Çocuk bebeği buldu mu?
+Çocuk bebeği sattı.
+Çocuk bebeği satmadı.
+Çocuk bebekler sattı.
+Çocuk bebeği sattı mı?
+Çocuk bebeği yıkadı.
+Çocuk bebeği yıkamadı.
+Çocuk bebekler yıkadı.
+Çocuk bebeği yıkadı mı?
+Çocuk bebeği okudu.
+Çocuk bebeği okumadı.
+Çocuk bebekler okudu.
+Çocuk bebeği okudu mu?
+Çocuk bebeği taşıdı.
+Çocuk bebeği taşımadı.
+Çocuk bebekler taşıdı.
+Çocuk bebeği taşıdı mı?
+Çocuk bebeği sakladı.
+Çocuk bebeği saklamadı.
+Çocuk bebekler sakladı.
+Çocuk bebeği sakladı mı?
+Çocuk bebeği boyadı.
+Çocuk bebeği boyamadı.
+Çocuk bebekler boyadı.
+Çocuk bebeği boyadı mı?
+Çocuk bebeği açtı.
+Çocuk bebeği açmadı.
+Çocuk bebekler açtı.
+Çocuk bebeği açtı mı?
+Kedi bebeği aldı.
+Kedi bebeği almadı.
+Kedi bebeğe baktı.
+Kedi bebekte durdu.
+Kedi bebekten geldi.
+Kedi bebekler aldı.
+Kedi bebeği aldı mı?
+Kedi bebeği gördü.
+Kedi bebeği görmedi.
+Kedi bebekler gördü.
+Kedi bebeği gördü mü?
+Kedi bebeği buldu.
+Kedi bebeği bulmadı.
+Kedi bebekler buldu.
+Kedi bebeği buldu mu?
+Kedi bebeği sattı.
+Kedi bebeği satmadı.
+Kedi bebekler sattı.
+Kedi bebeği sattı mı?
+Kedi bebeği yıkadı.
+Kedi bebeği yıkamadı.
+Kedi bebekler yıkadı.
+Kedi bebeği yıkadı mı?
+Kedi bebeği okudu.
+Kedi bebeği okumadı.
+Kedi bebekler okudu.
+Kedi bebeği okudu mu?
+Kedi bebeği taşıdı.
+Kedi bebeği taşımadı.
+Kedi bebekler taşıdı.
+Kedi bebeği taşıdı mı?
+Kedi bebeği sakladı.
+Kedi bebeği saklamadı.
+Kedi bebekler sakladı.
+Kedi bebeği sakladı mı?
+Kedi bebeği boyadı.
+Kedi bebeği boyamadı.
+Kedi bebekler boyadı.
+Kedi bebeği boyadı mı?
+Kedi bebeği açtı.
+Kedi bebeği açmadı.
+Kedi bebekler açtı.
+Kedi bebeği açtı mı?
+Öğrenci bebeği aldı.
+Öğrenci bebeği almadı.
+Öğrenci bebeğe baktı.
+Öğrenci bebekte durdu.
+Öğrenci bebekten geldi.
+Öğrenci bebekler aldı.
+Öğrenci bebeği aldı mı?
+Öğrenci bebeği gördü.
+Öğrenci bebeği görmedi.
+Öğrenci bebekler gördü.
+Öğrenci bebeği gördü mü?
+Öğrenci bebeği buldu.
+Öğrenci bebeği bulmadı.
+Öğrenci bebekler buldu.
+Öğrenci bebeği buldu mu?
+Öğrenci bebeği sattı.
+Öğrenci bebeği satmadı.
+Öğrenci bebekler sattı.
+Öğrenci bebeği sattı mı?
+Öğrenci bebeği yıkadı.
+Öğrenci bebeği yıkamadı.
+Öğrenci bebekler yıkadı.
+Öğrenci bebeği yıkadı mı?
+Öğrenci bebeği okudu.
+Öğrenci bebeği okumadı.
+Öğrenci bebekler okudu.
+Öğrenci bebeği okudu mu?
+Öğrenci bebeği taşıdı.
+Öğrenci bebeği taşımadı.
+Öğrenci bebekler taşıdı.
+Öğrenci bebeği taşıdı mı?
+Öğrenci bebeği sakladı.
+Öğrenci bebeği saklamadı.
+Öğrenci bebekler sakladı.
+Öğrenci bebeği sakladı mı?
+Öğrenci bebeği boyadı.
+Öğrenci bebeği boyamadı.
+Öğrenci bebekler boyadı.
+Öğrenci bebeği boyadı mı?
+Öğrenci bebeği açtı.
+Öğrenci bebeği açmadı.
+Öğrenci bebekler açtı.
+Öğrenci bebeği açtı mı?
+Adam bebeği aldı.
+Adam bebeği almadı.
+Adam bebeğe baktı.
+Adam bebekte durdu.
+Adam bebekten geldi.
+Adam bebekler aldı.
+Adam bebeği aldı mı?
+Adam bebeği gördü.
+Adam bebeği görmedi.
+Adam bebekler gördü.
+Adam bebeği gördü mü?
+Adam bebeği buldu.
+Adam bebeği bulmadı.
+Adam bebekler buldu.
+Adam bebeği buldu mu?
+Adam bebeği sattı.
+Adam bebeği satmadı.
+Adam bebekler sattı.
+Adam bebeği sattı mı?
+Adam bebeği yıkadı.
+Adam bebeği yıkamadı.
+Adam bebekler yıkadı.
+Adam bebeği yıkadı mı?
+Adam bebeği okudu.
+Adam bebeği okumadı.
+Adam bebekler okudu.
+Adam bebeği okudu mu?
+Adam bebeği taşıdı.
+Adam bebeği taşımadı.
+Adam bebekler taşıdı.
+Adam bebeği taşıdı mı?
+Adam bebeği sakladı.
+Adam bebeği saklamadı.
+Adam bebekler sakladı.
+Adam bebeği sakladı mı?
+Adam bebeği boyadı.
+Adam bebeği boyamadı.
+Adam bebekler boyadı.
+Adam bebeği boyadı mı?
+Adam bebeği açtı.
+Adam bebeği açmadı.
+Adam bebekler açtı.
+Adam bebeği açtı mı?
+Kadın bebeği aldı.
+Kadın bebeği almadı.
+Kadın bebeğe baktı.
+Kadın bebekte durdu.
+Kadın bebekten geldi.
+Kadın bebekler aldı.
+Kadın bebeği aldı mı?
+Kadın bebeği gördü.
+Kadın bebeği görmedi.
+Kadın bebekler gördü.
+Kadın bebeği gördü mü?
+Kadın bebeği buldu.
+Kadın bebeği bulmadı.
+Kadın bebekler buldu.
+Kadın bebeği buldu mu?
+Kadın bebeği sattı.
+Kadın bebeği satmadı.
+Kadın bebekler sattı.
+Kadın bebeği sattı mı?
+Kadın bebeği yıkadı.
+Kadın bebeği yıkamadı.
+Kadın bebekler yıkadı.
+Kadın bebeği yıkadı mı?
+Kadın bebeği okudu.
+Kadın bebeği okumadı.
+Kadın bebekler okudu.
+Kadın bebeği okudu mu?
+Kadın bebeği taşıdı.
+Kadın bebeği taşımadı.
+Kadın bebekler taşıdı.
+Kadın bebeği taşıdı mı?
+Kadın bebeği sakladı.
+Kadın bebeği saklamadı.
+Kadın bebekler sakladı.
+Kadın bebeği sakladı mı?
+Kadın bebeği boyadı.
+Kadın bebeği boyamadı.
+Kadın bebekler boyadı.
+Kadın bebeği boyadı mı?
+Kadın bebeği açtı.
+Kadın bebeği açmadı.
+Kadın bebekler açtı.
+Kadın bebeği açtı mı?
+Ali kağıdı aldı.
+Ali kağıdı almadı.
+Ali kağıda baktı.
+Ali kağıtta durdu.
+Ali kağıttan geldi.
+Ali kağıtlar aldı.
+Kağıdım kağıtta durdu.
+Ali kağıdı aldı mı?
+Ali kağıdı gördü.
+Ali kağıdı görmedi.
+Ali kağıtlar gördü.
+Ali kağıdı gördü mü?
+Ali kağıdı buldu.
+Ali kağıdı bulmadı.
+Ali kağıtlar buldu.
+Ali kağıdı buldu mu?
+Ali kağıdı sattı.
+Ali kağıdı satmadı.
+Ali kağıtlar sattı.
+Ali kağıdı sattı mı?
+Ali kağıdı yıkadı.
+Ali kağıdı yıkamadı.
+Ali kağıtlar yıkadı.
+Ali kağıdı yıkadı mı?
+Ali kağıdı okudu.
+Ali kağıdı okumadı.
+Ali kağıtlar okudu.
+Ali kağıdı okudu mu?
+Ali kağıdı taşıdı.
+Ali kağıdı taşımadı.
+Ali kağıtlar taşıdı.
+Ali kağıdı taşıdı mı?
+Ali kağıdı sakladı.
+Ali kağıdı saklamadı.
+Ali kağıtlar sakladı.
+Ali kağıdı sakladı mı?
+Ali kağıdı boyadı.
+Ali kağıdı boyamadı.
+Ali kağıtlar boyadı.
+Ali kağıdı boyadı mı?
+Ali kağıdı açtı.
+Ali kağıdı açmadı.
+Ali kağıtlar açtı.
+Ali kağıdı açtı mı?
+Ayşe kağıdı aldı.
+Ayşe kağıdı almadı.
+Ayşe kağıda baktı.
+Ayşe kağıtta durdu.
+Ayşe kağıttan geldi.
+Ayşe kağıtlar aldı.
+Ayşe kağıdı aldı mı?
+Ayşe kağıdı gördü.
+Ayşe kağıdı görmedi.
+Ayşe kağıtlar gördü.
+Ayşe kağıdı gördü mü?
+Ayşe kağıdı buldu.
+Ayşe kağıdı bulmadı.
+Ayşe kağıtlar buldu.
+Ayşe kağıdı buldu mu?
+Ayşe kağıdı sattı.
+Ayşe kağıdı satmadı.
+Ayşe kağıtlar sattı.
+Ayşe kağıdı sattı mı?
+Ayşe kağıdı yıkadı.
+Ayşe kağıdı yıkamadı.
+Ayşe kağıtlar yıkadı.
+Ayşe kağıdı yıkadı mı?
+Ayşe kağıdı okudu.
+Ayşe kağıdı okumadı.
+Ayşe kağıtlar okudu.
+Ayşe kağıdı okudu mu?
+Ayşe kağıdı taşıdı.
+Ayşe kağıdı taşımadı.
+Ayşe kağıtlar taşıdı.
+Ayşe kağıdı taşıdı mı?
+Ayşe kağıdı sakladı.
+Ayşe kağıdı saklamadı.
+Ayşe kağıtlar sakladı.
+Ayşe kağıdı sakladı mı?
+Ayşe kağıdı boyadı.
+Ayşe kağıdı boyamadı.
+Ayşe kağıtlar boyadı.
+Ayşe kağıdı boyadı mı?
+Ayşe kağıdı açtı.
+Ayşe kağıdı açmadı.
+Ayşe kağıtlar açtı.
+Ayşe kağıdı açtı mı?
+Murat kağıdı aldı.
+Murat kağıdı almadı.
+Murat kağıda baktı.
+Murat kağıtta durdu.
+Murat kağıttan geldi.
+Murat kağıtlar aldı.
+Murat kağıdı aldı mı?
+Murat kağıdı gördü.
+Murat kağıdı görmedi.
+Murat kağıtlar gördü.
+Murat kağıdı gördü mü?
+Murat kağıdı buldu.
+Murat kağıdı bulmadı.
+Murat kağıtlar buldu.
+Murat kağıdı buldu mu?
+Murat kağıdı sattı.
+Murat kağıdı satmadı.
+Murat kağıtlar sattı.
+Murat kağıdı sattı mı?
+Murat kağıdı yıkadı.
+Murat kağıdı yıkamadı.
+Murat kağıtlar yıkadı.
+Murat kağıdı yıkadı mı?
+Murat kağıdı okudu.
+Murat kağıdı okumadı.
+Murat kağıtlar okudu.
+Murat kağıdı okudu mu?
+Murat kağıdı taşıdı.
+Murat kağıdı taşımadı.
+Murat kağıtlar taşıdı.
+Murat kağıdı taşıdı mı?
+Murat kağıdı sakladı.
+Murat kağıdı saklamadı.
+Murat kağıtlar sakladı.
+Murat kağıdı sakladı mı?
+Murat kağıdı boyadı.
+Murat kağıdı boyamadı.
+Murat kağıtlar boyadı.
+Murat kağıdı boyadı mı?
+Murat kağıdı açtı.
+Murat kağıdı açmadı.
+Murat kağıtlar açtı.
+Murat kağıdı açtı mı?
+Zeynep kağıdı aldı.
+Zeynep kağıdı almadı.
+Zeynep kağıda baktı.
+Zeynep kağıtta durdu.
+Zeynep kağıttan geldi.
+Zeynep kağıtlar aldı.
+Zeynep kağıdı aldı mı?
+Zeynep kağıdı gördü.
+Zeynep kağıdı görmedi.
+Zeynep kağıtlar gördü.
+Zeynep kağıdı gördü mü?
+Zeynep kağıdı buldu.
+Zeynep kağıdı bulmadı.
+Zeynep kağıtlar buldu.
+Zeynep kağıdı buldu mu?
+Zeynep kağıdı sattı.
+Zeynep kağıdı satmadı.
+Zeynep kağıtlar sattı.
+Zeynep kağıdı sattı mı?
+Zeynep kağıdı yıkadı.
+Zeynep kağıdı yıkamadı.
+Zeynep kağıtlar yıkadı.
+Zeynep kağıdı yıkadı mı?
+Zeynep kağıdı okudu.
+Zeynep kağıdı okumadı.
+Zeynep kağıtlar okudu.
+Zeynep kağıdı okudu mu?
+Zeynep kağıdı taşıdı.
+Zeynep kağıdı taşımadı.
+Zeynep kağıtlar taşıdı.
+Zeynep kağıdı taşıdı mı?
+Zeynep kağıdı sakladı.
+Zeynep kağıdı saklamadı.
+Zeynep kağıtlar sakladı.
+Zeynep kağıdı sakladı mı?
+Zeynep kağıdı boyadı.
+Zeynep kağıdı boyamadı.
+Zeynep kağıtlar boyadı.
+Zeynep kağıdı boyadı mı?
+Zeynep kağıdı açtı.
+Zeynep kağıdı açmadı.
+Zeynep kağıtlar açtı.
+Zeynep kağıdı açtı mı?
+Öğretmen kağıdı aldı.
+Öğretmen kağıdı almadı.
+Öğretmen kağıda baktı.
+Öğretmen kağıtta durdu.
+Öğretmen kağıttan geldi.
+Öğretmen kağıtlar aldı.
+Öğretmen kağıdı aldı mı?
+Öğretmen kağıdı gördü.
+Öğretmen kağıdı görmedi.
+Öğretmen kağıtlar gördü.
+Öğretmen kağıdı gördü mü?
+Öğretmen kağıdı buldu.
+Öğretmen kağıdı bulmadı.
+Öğretmen kağıtlar buldu.
+Öğretmen kağıdı buldu mu?
+Öğretmen kağıdı sattı.
+Öğretmen kağıdı satmadı.
+Öğretmen kağıtlar sattı.
+Öğretmen kağıdı sattı mı?
+Öğretmen kağıdı yıkadı.
+Öğretmen kağıdı yıkamadı.
+Öğretmen kağıtlar yıkadı.
+Öğretmen kağıdı yıkadı mı?
+Öğretmen kağıdı okudu.
+Öğretmen kağıdı okumadı.
+Öğretmen kağıtlar okudu.
+Öğretmen kağıdı okudu mu?
+Öğretmen kağıdı taşıdı.
+Öğretmen kağıdı taşımadı.
+Öğretmen kağıtlar taşıdı.
+Öğretmen kağıdı taşıdı mı?
+Öğretmen kağıdı sakladı.
+Öğretmen kağıdı saklamadı.
+Öğretmen kağıtlar sakladı.
+Öğretmen kağıdı sakladı mı?
+Öğretmen kağıdı boyadı.
+Öğretmen kağıdı boyamadı.
+Öğretmen kağıtlar boyadı.
+Öğretmen kağıdı boyadı mı?
+Öğretmen kağıdı açtı.
+Öğretmen kağıdı açmadı.
+Öğretmen kağıtlar açtı.
+Öğretmen kağıdı açtı mı?
+Çocuk kağıdı aldı.
+Çocuk kağıdı almadı.
+Çocuk kağıda baktı.
+Çocuk kağıtta durdu.
+Çocuk kağıttan geldi.
+Çocuk kağıtlar aldı.
+Çocuk kağıdı aldı mı?
+Çocuk kağıdı gördü.
+Çocuk kağıdı görmedi.
+Çocuk kağıtlar gördü.
+Çocuk kağıdı gördü mü?
+Çocuk kağıdı buldu.
+Çocuk kağıdı bulmadı.
+Çocuk kağıtlar buldu.
+Çocuk kağıdı buldu mu?
+Çocuk kağıdı sattı.
+Çocuk kağıdı satmadı.
+Çocuk kağıtlar sattı.
+Çocuk kağıdı sattı mı?
+Çocuk kağıdı yıkadı.
+Çocuk kağıdı yıkamadı.
+Çocuk kağıtlar yıkadı.
+Çocuk kağıdı yıkadı mı?
+Çocuk kağıdı okudu.
+Çocuk kağıdı okumadı.
+Çocuk kağıtlar okudu.
+Çocuk kağıdı okudu mu?
+Çocuk kağıdı taşıdı.
+Çocuk kağıdı taşımadı.
+Çocuk kağıtlar taşıdı.
+Çocuk kağıdı taşıdı mı?
+Çocuk kağıdı sakladı.
+Çocuk kağıdı saklamadı.
+Çocuk kağıtlar sakladı.
+Çocuk kağıdı sakladı mı?
+Çocuk kağıdı boyadı.
+Çocuk kağıdı boyamadı.
+Çocuk kağıtlar boyadı.
+Çocuk kağıdı boyadı mı?
+Çocuk kağıdı açtı.
+Çocuk kağıdı açmadı.
+Çocuk kağıtlar açtı.
+Çocuk kağıdı açtı mı?
+Kedi kağıdı aldı.
+Kedi kağıdı almadı.
+Kedi kağıda baktı.
+Kedi kağıtta durdu.
+Kedi kağıttan geldi.
+Kedi kağıtlar aldı.
+Kedi kağıdı aldı mı?
+Kedi kağıdı gördü.
+Kedi kağıdı görmedi.
+Kedi kağıtlar gördü.
+Kedi kağıdı gördü mü?
+Kedi kağıdı buldu.
+Kedi kağıdı bulmadı.
+Kedi kağıtlar buldu.
+Kedi kağıdı buldu mu?
+Kedi kağıdı sattı.
+Kedi kağıdı satmadı.
+Kedi kağıtlar sattı.
+Kedi kağıdı sattı mı?
+Kedi kağıdı yıkadı.
+Kedi kağıdı yıkamadı.
+Kedi kağıtlar yıkadı.
+Kedi kağıdı yıkadı mı?
+Kedi kağıdı okudu.
+Kedi kağıdı okumadı.
+Kedi kağıtlar okudu.
+Kedi kağıdı okudu mu?
+Kedi kağıdı taşıdı.
+Kedi kağıdı taşımadı.
+Kedi kağıtlar taşıdı.
+Kedi kağıdı taşıdı mı?
+Kedi kağıdı sakladı.
+Kedi kağıdı saklamadı.
+Kedi kağıtlar sakladı.
+Kedi kağıdı sakladı mı?
+Kedi kağıdı boyadı.
+Kedi kağıdı boyamadı.
+Kedi kağıtlar boyadı.
+Kedi kağıdı boyadı mı?
+Kedi kağıdı açtı.
+Kedi kağıdı açmadı.
+Kedi kağıtlar açtı.
+Kedi kağıdı açtı mı?
+Öğrenci kağıdı aldı.
+Öğrenci kağıdı almadı.
+Öğrenci kağıda baktı.
+Öğrenci kağıtta durdu.
+Öğrenci kağıttan geldi.
+Öğrenci kağıtlar aldı.
+Öğrenci kağıdı aldı mı?
+Öğrenci kağıdı gördü.
+Öğrenci kağıdı görmedi.
+Öğrenci kağıtlar gördü.
+Öğrenci kağıdı gördü mü?
+Öğrenci kağıdı buldu.
+Öğrenci kağıdı bulmadı.
+Öğrenci kağıtlar buldu.
+Öğrenci kağıdı buldu mu?
+Öğrenci kağıdı sattı.
+Öğrenci kağıdı satmadı.
+Öğrenci kağıtlar sattı.
+Öğrenci kağıdı sattı mı?
+Öğrenci kağıdı yıkadı.
+Öğrenci kağıdı yıkamadı.
+Öğrenci kağıtlar yıkadı.
+Öğrenci kağıdı yıkadı mı?
+Öğrenci kağıdı okudu.
+Öğrenci kağıdı okumadı.
+Öğrenci kağıtlar okudu.
+Öğrenci kağıdı okudu mu?
+Öğrenci kağıdı taşıdı.
+Öğrenci kağıdı taşımadı.
+Öğrenci kağıtlar taşıdı.
+Öğrenci kağıdı taşıdı mı?
+Öğrenci kağıdı sakladı.
+Öğrenci kağıdı saklamadı.
+Öğrenci kağıtlar sakladı.
+Öğrenci kağıdı sakladı mı?
+Öğrenci kağıdı boyadı.
+Öğrenci kağıdı boyamadı.
+Öğrenci kağıtlar boyadı.
+Öğrenci kağıdı boyadı mı?
+Öğrenci kağıdı açtı.
+Öğrenci kağıdı açmadı.
+Öğrenci kağıtlar açtı.
+Öğrenci kağıdı açtı mı?
+Adam kağıdı aldı.
+Adam kağıdı almadı.
+Adam kağıda baktı.
+Adam kağıtta durdu.
+Adam kağıttan geldi.
+Adam kağıtlar aldı.
+Adam kağıdı aldı mı?
+Adam kağıdı gördü.
+Adam kağıdı görmedi.
+Adam kağıtlar gördü.
+Adam kağıdı gördü mü?
+Adam kağıdı buldu.
+Adam kağıdı bulmadı.
+Adam kağıtlar buldu.
+Adam kağıdı buldu mu?
+Adam kağıdı sattı.
+Adam kağıdı satmadı.
+Adam kağıtlar sattı.
+Adam kağıdı sattı mı?
+Adam kağıdı yıkadı.
+Adam kağıdı yıkamadı.
+Adam kağıtlar yıkadı.
+Adam kağıdı yıkadı mı?
+Adam kağıdı okudu.
+Adam kağıdı okumadı.
+Adam kağıtlar okudu.
+Adam kağıdı okudu mu?
+Adam kağıdı taşıdı.
+Adam kağıdı taşımadı.
+Adam kağıtlar taşıdı.
+Adam kağıdı taşıdı mı?
+Adam kağıdı sakladı.
+Adam kağıdı saklamadı.
+Adam kağıtlar sakladı.
+Adam kağıdı sakladı mı?
+Adam kağıdı boyadı.
+Adam kağıdı boyamadı.
+Adam kağıtlar boyadı.
+Adam kağıdı boyadı mı?
+Adam kağıdı açtı.
+Adam kağıdı açmadı.
+Adam kağıtlar açtı.
+Adam kağıdı açtı mı?
+Kadın kağıdı aldı.
+Kadın kağıdı almadı.
+Kadın kağıda baktı.
+Kadın kağıtta durdu.
+Kadın kağıttan geldi.
+Kadın kağıtlar aldı.
+Kadın kağıdı aldı mı?
+Kadın kağıdı gördü.
+Kadın kağıdı görmedi.
+Kadın kağıtlar gördü.
+Kadın kağıdı gördü mü?
+Kadın kağıdı buldu.
+Kadın kağıdı bulmadı.
+Kadın kağıtlar buldu.
+Kadın kağıdı buldu mu?
+Kadın kağıdı sattı.
+Kadın kağıdı satmadı.
+Kadın kağıtlar sattı.
+Kadın kağıdı sattı mı?
+Kadın kağıdı yıkadı.
+Kadın kağıdı yıkamadı.
+Kadın kağıtlar yıkadı.
+Kadın kağıdı yıkadı mı?
+Kadın kağıdı okudu.
+Kadın kağıdı okumadı.
+Kadın kağıtlar okudu.
+Kadın kağıdı okudu mu?
+Kadın kağıdı taşıdı.
+Kadın kağıdı taşımadı.
+Kadın kağıtlar taşıdı.
+Kadın kağıdı taşıdı mı?
+Kadın kağıdı sakladı.
+Kadın kağıdı saklamadı.
+Kadın kağıtlar sakladı.
+Kadın kağıdı sakladı mı?
+Kadın kağıdı boyadı.
+Kadın kağıdı boyamadı.
+Kadın kağıtlar boyadı.
+Kadın kağıdı boyadı mı?
+Kadın kağıdı açtı.
+Kadın kağıdı açmadı.
+Kadın kağıtlar açtı.
+Kadın kağıdı açtı mı?
+Ali denizi aldı.
+Ali denizi almadı.
+Ali denize baktı.
+Ali denizde durdu.
+Ali denizden geldi.
+Ali denizler aldı.
+Denizim denizde durdu.
+Ali denizi aldı mı?
+Ali denizi gördü.
+Ali denizi görmedi.
+Ali denizler gördü.
+Ali denizi gördü mü?
+Ali denizi buldu.
+Ali denizi bulmadı.
+Ali denizler buldu.
+Ali denizi buldu mu?
+Ali denizi sattı.
+Ali denizi satmadı.
+Ali denizler sattı.
+Ali denizi sattı mı?
+Ali denizi yıkadı.
+Ali denizi yıkamadı.
+Ali denizler yıkadı.
+Ali denizi yıkadı mı?
+Ali denizi okudu.
+Ali denizi okumadı.
+Ali denizler okudu.
+Ali denizi okudu mu?
+Ali denizi taşıdı.
+Ali denizi taşımadı.
+Ali denizler taşıdı.
+Ali denizi taşıdı mı?
+Ali denizi sakladı.
+Ali denizi saklamadı.
+Ali denizler sakladı.
+Ali denizi sakladı mı?
+Ali denizi boyadı.
+Ali denizi boyamadı.
+Ali denizler boyadı.
+Ali denizi boyadı mı?
+Ali denizi açtı.
+Ali denizi açmadı.
+Ali denizler açtı.
+Ali denizi açtı mı?
+Ayşe denizi aldı.
+Ayşe denizi almadı.
+Ayşe denize baktı.
+Ayşe denizde durdu.
+Ayşe denizden geldi.
+Ayşe denizler aldı.
+Ayşe denizi aldı mı?
+Ayşe denizi gördü.
+Ayşe denizi görmedi.
+Ayşe denizler gördü.
+Ayşe denizi gördü mü?
+Ayşe denizi buldu.
+Ayşe denizi bulmadı.
+Ayşe denizler buldu.
+Ayşe denizi buldu mu?
+Ayşe denizi sattı.
+Ayşe denizi satmadı.
+Ayşe denizler sattı.
+Ayşe denizi sattı mı?
+Ayşe denizi yıkadı.
+Ayşe denizi yıkamadı.
+Ayşe denizler yıkadı.
+Ayşe denizi yıkadı mı?
+Ayşe denizi okudu.
+Ayşe denizi okumadı.
+Ayşe denizler okudu.
+Ayşe denizi okudu mu?
+Ayşe denizi taşıdı.
+Ayşe denizi taşımadı.
+Ayşe denizler taşıdı.
+Ayşe denizi taşıdı mı?
+Ayşe denizi sakladı.
+Ayşe denizi saklamadı.
+Ayşe denizler sakladı.
+Ayşe denizi sakladı mı?
+Ayşe denizi boyadı.
+Ayşe denizi boyamadı.
+Ayşe denizler boyadı.
+Ayşe denizi boyadı mı?
+Ayşe denizi açtı.
+Ayşe denizi açmadı.
+Ayşe denizler açtı.
+Ayşe denizi açtı mı?
+Murat denizi aldı.
+Murat denizi almadı.
+Murat denize baktı.
+Murat denizde durdu.
+Murat denizden geldi.
+Murat denizler aldı.
+Murat denizi aldı mı?
+Murat denizi gördü.
+Murat denizi görmedi.
+Murat denizler gördü.
+Murat denizi gördü mü?
+Murat denizi buldu.
+Murat denizi bulmadı.
+Murat denizler buldu.
+Murat denizi buldu mu?
+Murat denizi sattı.
+Murat denizi satmadı.
+Murat denizler sattı.
+Murat denizi sattı mı?
+Murat denizi yıkadı.
+Murat denizi yıkamadı.
+Murat denizler yıkadı.
+Murat denizi yıkadı mı?
+Murat denizi okudu.
+Murat denizi okumadı.
+Murat denizler okudu.
+Murat denizi okudu mu?
+Murat denizi taşıdı.
+Murat denizi taşımadı.
+Murat denizler taşıdı.
+Murat denizi taşıdı mı?
+Murat denizi sakladı.
+Murat denizi saklamadı.
+Murat denizler sakladı.
+Murat denizi sakladı mı?
+Murat denizi boyadı.
+Murat denizi boyamadı.
+Murat denizler boyadı.
+Murat denizi boyadı mı?
+Murat denizi açtı.
+Murat denizi açmadı.
+Murat denizler açtı.
+Murat denizi açtı mı?
+Zeynep denizi aldı.
+Zeynep denizi almadı.
+Zeynep denize baktı.
+Zeynep denizde durdu.
+Zeynep denizden geldi.
+Zeynep denizler aldı.
+Zeynep denizi aldı mı?
+Zeynep denizi gördü.
+Zeynep denizi görmedi.
+Zeynep denizler gördü.
+Zeynep denizi gördü mü?
+Zeynep denizi buldu.
+Zeynep denizi bulmadı.
+Zeynep denizler buldu.
+Zeynep denizi buldu mu?
+Zeynep denizi sattı.
+Zeynep denizi satmadı.
+Zeynep denizler sattı.
+Zeynep denizi sattı mı?
+Zeynep denizi yıkadı.
+Zeynep denizi yıkamadı.
+Zeynep denizler yıkadı.
+Zeynep denizi yıkadı mı?
+Zeynep denizi okudu.
+Zeynep denizi okumadı.
+Zeynep denizler okudu.
+Zeynep denizi okudu mu?
+Zeynep denizi taşıdı.
+Zeynep denizi taşımadı.
+Zeynep denizler taşıdı.
+Zeynep denizi taşıdı mı?
+Zeynep denizi sakladı.
+Zeynep denizi saklamadı.
+Zeynep denizler sakladı.
+Zeynep denizi sakladı mı?
+Zeynep denizi boyadı.
+Zeynep denizi boyamadı.
+Zeynep denizler boyadı.
+Zeynep denizi boyadı mı?
+Zeynep denizi açtı.
+Zeynep denizi açmadı.
+Zeynep denizler açtı.
+Zeynep denizi açtı mı?
+Öğretmen denizi aldı.
+Öğretmen denizi almadı.
+Öğretmen denize baktı.
+Öğretmen denizde durdu.
+Öğretmen denizden geldi.
+Öğretmen denizler aldı.
+Öğretmen denizi aldı mı?
+Öğretmen denizi gördü.
+Öğretmen denizi görmedi.
+Öğretmen denizler gördü.
+Öğretmen denizi gördü mü?
+Öğretmen denizi buldu.
+Öğretmen denizi bulmadı.
+Öğretmen denizler buldu.
+Öğretmen denizi buldu mu?
+Öğretmen denizi sattı.
+Öğretmen denizi satmadı.
+Öğretmen denizler sattı.
+Öğretmen denizi sattı mı?
+Öğretmen denizi yıkadı.
+Öğretmen denizi yıkamadı.
+Öğretmen denizler yıkadı.
+Öğretmen denizi yıkadı mı?
+Öğretmen denizi okudu.
+Öğretmen denizi okumadı.
+Öğretmen denizler okudu.
+Öğretmen denizi okudu mu?
+Öğretmen denizi taşıdı.
+Öğretmen denizi taşımadı.
+Öğretmen denizler taşıdı.
+Öğretmen denizi taşıdı mı?
+Öğretmen denizi sakladı.
+Öğretmen denizi saklamadı.
+Öğretmen denizler sakladı.
+Öğretmen denizi sakladı mı?
+Öğretmen denizi boyadı.
+Öğretmen denizi boyamadı.
+Öğretmen denizler boyadı.
+Öğretmen denizi boyadı mı?
+Öğretmen denizi açtı.
+Öğretmen denizi açmadı.
+Öğretmen denizler açtı.
+Öğretmen denizi açtı mı?
+Çocuk denizi aldı.
+Çocuk denizi almadı.
+Çocuk denize baktı.
+Çocuk denizde durdu.
+Çocuk denizden geldi.
+Çocuk denizler aldı.
+Çocuk denizi aldı mı?
+Çocuk denizi gördü.
+Çocuk denizi görmedi.
+Çocuk denizler gördü.
+Çocuk denizi gördü mü?
+Çocuk denizi buldu.
+Çocuk denizi bulmadı.
+Çocuk denizler buldu.
+Çocuk denizi buldu mu?
+Çocuk denizi sattı.
+Çocuk denizi satmadı.
+Çocuk denizler sattı.
+Çocuk denizi sattı mı?
+Çocuk denizi yıkadı.
+Çocuk denizi yıkamadı.
+Çocuk denizler yıkadı.
+Çocuk denizi yıkadı mı?
+Çocuk denizi okudu.
+Çocuk denizi okumadı.
+Çocuk denizler okudu.
+Çocuk denizi okudu mu?
+Çocuk denizi taşıdı.
+Çocuk denizi taşımadı.
+Çocuk denizler taşıdı.
+Çocuk denizi taşıdı mı?
+Çocuk denizi sakladı.
+Çocuk denizi saklamadı.
+Çocuk denizler sakladı.
+Çocuk denizi sakladı mı?
+Çocuk denizi boyadı.
+Çocuk denizi boyamadı.
+Çocuk denizler boyadı.
+Çocuk denizi boyadı mı?
+Çocuk denizi açtı.
+Çocuk denizi açmadı.
+Çocuk denizler açtı.
+Çocuk denizi açtı mı?
+Kedi denizi aldı.
+Kedi denizi almadı.
+Kedi denize baktı.
+Kedi denizde durdu.
+Kedi denizden geldi.
+Kedi denizler aldı.
+Kedi denizi aldı mı?
+Kedi denizi gördü.
+Kedi denizi görmedi.
+Kedi denizler gördü.
+Kedi denizi gördü mü?
+Kedi denizi buldu.
+Kedi denizi bulmadı.
+Kedi denizler buldu.
+Kedi denizi buldu mu?
+Kedi denizi sattı.
+Kedi denizi satmadı.
+Kedi denizler sattı.
+Kedi denizi sattı mı?
+Kedi denizi yıkadı.
+Kedi denizi yıkamadı.
+Kedi denizler yıkadı.
+Kedi denizi yıkadı mı?
+Kedi denizi okudu.
+Kedi denizi okumadı.
+Kedi denizler okudu.
+Kedi denizi okudu mu?
+Kedi denizi taşıdı.
+Kedi denizi taşımadı.
+Kedi denizler taşıdı.
+Kedi denizi taşıdı mı?
+Kedi denizi sakladı.
+Kedi denizi saklamadı.
+Kedi denizler sakladı.
+Kedi denizi sakladı mı?
+Kedi denizi boyadı.
+Kedi denizi boyamadı.
+Kedi denizler boyadı.
+Kedi denizi boyadı mı?
+Kedi denizi açtı.
+Kedi denizi açmadı.
+Kedi denizler açtı.
+Kedi denizi açtı mı?
+Öğrenci denizi aldı.
+Öğrenci denizi almadı.
+Öğrenci denize baktı.
+Öğrenci denizde durdu.
+Öğrenci denizden geldi.
+Öğrenci denizler aldı.
+Öğrenci denizi aldı mı?
+Öğrenci denizi gördü.
+Öğrenci denizi görmedi.
+Öğrenci denizler gördü.
+Öğrenci denizi gördü mü?
+Öğrenci denizi buldu.
+Öğrenci denizi bulmadı.
+Öğrenci denizler buldu.
+Öğrenci denizi buldu mu?
+Öğrenci denizi sattı.
+Öğrenci denizi satmadı.
+Öğrenci denizler sattı.
+Öğrenci denizi sattı mı?
+Öğrenci denizi yıkadı.
+Öğrenci denizi yıkamadı.
+Öğrenci denizler yıkadı.
+Öğrenci denizi yıkadı mı?
+Öğrenci denizi okudu.
+Öğrenci denizi okumadı.
+Öğrenci denizler okudu.
+Öğrenci denizi okudu mu?
+Öğrenci denizi taşıdı.
+Öğrenci denizi taşımadı.
+Öğrenci denizler taşıdı.
+Öğrenci denizi taşıdı mı?
+Öğrenci denizi sakladı.
+Öğrenci denizi saklamadı.
+Öğrenci denizler sakladı.
+Öğrenci denizi sakladı mı?
+Öğrenci denizi boyadı.
+Öğrenci denizi boyamadı.
+Öğrenci denizler boyadı.
+Öğrenci denizi boyadı mı?
+Öğrenci denizi açtı.
+Öğrenci denizi açmadı.
+Öğrenci denizler açtı.
+Öğrenci denizi açtı mı?
+Adam denizi aldı.
+Adam denizi almadı.
+Adam denize baktı.
+Adam denizde durdu.
+Adam denizden geldi.
+Adam denizler aldı.
+Adam denizi aldı mı?
+Adam denizi gördü.
+Adam denizi görmedi.
+Adam denizler gördü.
+Adam denizi gördü mü?
+Adam denizi buldu.
+Adam denizi bulmadı.
+Adam denizler buldu.
+Adam denizi buldu mu?
+Adam denizi sattı.
+Adam denizi satmadı.
+Adam denizler sattı.
+Adam denizi sattı mı?
+Adam denizi yıkadı.
+Adam denizi yıkamadı.
+Adam denizler yıkadı.
+Adam denizi yıkadı mı?
+Adam denizi okudu.
+Adam denizi okumadı.
+Adam denizler okudu.
+Adam denizi okudu mu?
+Adam denizi taşıdı.
+Adam denizi taşımadı.
+Adam denizler taşıdı.
+Adam denizi taşıdı mı?
+Adam denizi sakladı.
+Adam denizi saklamadı.
+Adam denizler sakladı.
+Adam denizi sakladı mı?
+Adam denizi boyadı.
+Adam denizi boyamadı.
+Adam denizler boyadı.
+Adam denizi boyadı mı?
+Adam denizi açtı.
+Adam denizi açmadı.
+Adam denizler açtı.
+Adam denizi açtı mı?
+Kadın denizi aldı.
+Kadın denizi almadı.
+Kadın denize baktı.
+Kadın denizde durdu.
+Kadın denizden geldi.
+Kadın denizler aldı.
+Kadın denizi aldı mı?
+Kadın denizi gördü.
+Kadın denizi görmedi.
+Kadın denizler gördü.
+Kadın denizi gördü mü?
+Kadın denizi buldu.
+Kadın denizi bulmadı.
+Kadın denizler buldu.
+Kadın denizi buldu mu?
+Kadın denizi sattı.
+Kadın denizi satmadı.
+Kadın denizler sattı.
+Kadın denizi sattı mı?
+Kadın denizi yıkadı.
+Kadın denizi yıkamadı.
+Kadın denizler yıkadı.
+Kadın denizi yıkadı mı?
+Kadın denizi okudu.
+Kadın denizi okumadı.
+Kadın denizler okudu.
+Kadın denizi okudu mu?
+Kadın denizi taşıdı.
+Kadın denizi taşımadı.
+Kadın denizler taşıdı.
+Kadın denizi taşıdı mı?
+Kadın denizi sakladı.
+Kadın denizi saklamadı.
+Kadın denizler sakladı.
+Kadın denizi sakladı mı?
+Kadın denizi boyadı.
+Kadın denizi boyamadı.
+Kadın denizler boyadı.
+Kadın denizi boyadı mı?
+Kadın denizi açtı.
+Kadın denizi açmadı.
+Kadın denizler açtı.
+Kadın denizi açtı mı?
+Ali üzümü aldı.
+Ali üzümü almadı.
+Ali üzüme baktı.
+Ali üzümde durdu.
+Ali üzümden geldi.
+Ali üzümler aldı.
+Üzümüm üzümde durdu.
+Ali üzümü aldı mı?
+Ali üzümü gördü.
+Ali üzümü görmedi.
+Ali üzümler gördü.
+Ali üzümü gördü mü?
+Ali üzümü buldu.
+Ali üzümü bulmadı.
+Ali üzümler buldu.
+Ali üzümü buldu mu?
+Ali üzümü sattı.
+Ali üzümü satmadı.
+Ali üzümler sattı.
+Ali üzümü sattı mı?
+Ali üzümü yıkadı.
+Ali üzümü yıkamadı.
+Ali üzümler yıkadı.
+Ali üzümü yıkadı mı?
+Ali üzümü okudu.
+Ali üzümü okumadı.
+Ali üzümler okudu.
+Ali üzümü okudu mu?
+Ali üzümü taşıdı.
+Ali üzümü taşımadı.
+Ali üzümler taşıdı.
+Ali üzümü taşıdı mı?
+Ali üzümü sakladı.
+Ali üzümü saklamadı.
+Ali üzümler sakladı.
+Ali üzümü sakladı mı?
+Ali üzümü boyadı.
+Ali üzümü boyamadı.
+Ali üzümler boyadı.
+Ali üzümü boyadı mı?
+Ali üzümü açtı.
+Ali üzümü açmadı.
+Ali üzümler açtı.
+Ali üzümü açtı mı?
+Ayşe üzümü aldı.
+Ayşe üzümü almadı.
+Ayşe üzüme baktı.
+Ayşe üzümde durdu.
+Ayşe üzümden geldi.
+Ayşe üzümler aldı.
+Ayşe üzümü aldı mı?
+Ayşe üzümü gördü.
+Ayşe üzümü görmedi.
+Ayşe üzümler gördü.
+Ayşe üzümü gördü mü?
+Ayşe üzümü buldu.
+Ayşe üzümü bulmadı.
+Ayşe üzümler buldu.
+Ayşe üzümü buldu mu?
+Ayşe üzümü sattı.
+Ayşe üzümü satmadı.
+Ayşe üzümler sattı.
+Ayşe üzümü sattı mı?
+Ayşe üzümü yıkadı.
+Ayşe üzümü yıkamadı.
+Ayşe üzümler yıkadı.
+Ayşe üzümü yıkadı mı?
+Ayşe üzümü okudu.
+Ayşe üzümü okumadı.
+Ayşe üzümler okudu.
+Ayşe üzümü okudu mu?
+Ayşe üzümü taşıdı.
+Ayşe üzümü taşımadı.
+Ayşe üzümler taşıdı.
+Ayşe üzümü taşıdı mı?
+Ayşe üzümü sakladı.
+Ayşe üzümü saklamadı.
+Ayşe üzümler sakladı.
+Ayşe üzümü sakladı mı?
+Ayşe üzümü boyadı.
+Ayşe üzümü boyamadı.
+Ayşe üzümler boyadı.
+Ayşe üzümü boyadı mı?
+Ayşe üzümü açtı.
+Ayşe üzümü açmadı.
+Ayşe üzümler açtı.
+Ayşe üzümü açtı mı?
+Murat üzümü aldı.
+Murat üzümü almadı.
+Murat üzüme baktı.
+Murat üzümde durdu.
+Murat üzümden geldi.
+Murat üzümler aldı.
+Murat üzümü aldı mı?
+Murat üzümü gördü.
+Murat üzümü görmedi.
+Murat üzümler gördü.
+Murat üzümü gördü mü?
+Murat üzümü buldu.
+Murat üzümü bulmadı.
+Murat üzümler buldu.
+Murat üzümü buldu mu?
+Murat üzümü sattı.
+Murat üzümü satmadı.
+Murat üzümler sattı.
+Murat üzümü sattı mı?
+Murat üzümü yıkadı.
+Murat üzümü yıkamadı.
+Murat üzümler yıkadı.
+Murat üzümü yıkadı mı?
+Murat üzümü okudu.
+Murat üzümü okumadı.
+Murat üzümler okudu.
+Murat üzümü okudu mu?
+Murat üzümü taşıdı.
+Murat üzümü taşımadı.
+Murat üzümler taşıdı.
+Murat üzümü taşıdı mı?
+Murat üzümü sakladı.
+Murat üzümü saklamadı.
+Murat üzümler sakladı.
+Murat üzümü sakladı mı?
+Murat üzümü boyadı.
+Murat üzümü boyamadı.
+Murat üzümler boyadı.
+Murat üzümü boyadı mı?
+Murat üzümü açtı.
+Murat üzümü açmadı.
+Murat üzümler açtı.
+Murat üzümü açtı mı?
+Zeynep üzümü aldı.
+Zeynep üzümü almadı.
+Zeynep üzüme baktı.
+Zeynep üzümde durdu.
+Zeynep üzümden geldi.
+Zeynep üzümler aldı.
+Zeynep üzümü aldı mı?
+Zeynep üzümü gördü.
+Zeynep üzümü görmedi.
+Zeynep üzümler gördü.
+Zeynep üzümü gördü mü?
+Zeynep üzümü buldu.
+Zeynep üzümü bulmadı.
+Zeynep üzümler buldu.
+Zeynep üzümü buldu mu?
+Zeynep üzümü sattı.
+Zeynep üzümü satmadı.
+Zeynep üzümler sattı.
+Zeynep üzümü sattı mı?
+Zeynep üzümü yıkadı.
+Zeynep üzümü yıkamadı.
+Zeynep üzümler yıkadı.
+Zeynep üzümü yıkadı mı?
+Zeynep üzümü okudu.
+Zeynep üzümü okumadı.
+Zeynep üzümler okudu.
+Zeynep üzümü okudu mu?
+Zeynep üzümü taşıdı.
+Zeynep üzümü taşımadı.
+Zeynep üzümler taşıdı.
+Zeynep üzümü taşıdı mı?
+Zeynep üzümü sakladı.
+Zeynep üzümü saklamadı.
+Zeynep üzümler sakladı.
+Zeynep üzümü sakladı mı?
+Zeynep üzümü boyadı.
+Zeynep üzümü boyamadı.
+Zeynep üzümler boyadı.
+Zeynep üzümü boyadı mı?
+Zeynep üzümü açtı.
+Zeynep üzümü açmadı.
+Zeynep üzümler açtı.
+Zeynep üzümü açtı mı?
+Öğretmen üzümü aldı.
+Öğretmen üzümü almadı.
+Öğretmen üzüme baktı.
+Öğretmen üzümde durdu.
+Öğretmen üzümden geldi.
+Öğretmen üzümler aldı.
+Öğretmen üzümü aldı mı?
+Öğretmen üzümü gördü.
+Öğretmen üzümü görmedi.
+Öğretmen üzümler gördü.
+Öğretmen üzümü gördü mü?
+Öğretmen üzümü buldu.
+Öğretmen üzümü bulmadı.
+Öğretmen üzümler buldu.
+Öğretmen üzümü buldu mu?
+Öğretmen üzümü sattı.
+Öğretmen üzümü satmadı.
+Öğretmen üzümler sattı.
+Öğretmen üzümü sattı mı?
+Öğretmen üzümü yıkadı.
+Öğretmen üzümü yıkamadı.
+Öğretmen üzümler yıkadı.
+Öğretmen üzümü yıkadı mı?
+Öğretmen üzümü okudu.
+Öğretmen üzümü okumadı.
+Öğretmen üzümler okudu.
+Öğretmen üzümü okudu mu?
+Öğretmen üzümü taşıdı.
+Öğretmen üzümü taşımadı.
+Öğretmen üzümler taşıdı.
+Öğretmen üzümü taşıdı mı?
+Öğretmen üzümü sakladı.
+Öğretmen üzümü saklamadı.
+Öğretmen üzümler sakladı.
+Öğretmen üzümü sakladı mı?
+Öğretmen üzümü boyadı.
+Öğretmen üzümü boyamadı.
+Öğretmen üzümler boyadı.
+Öğretmen üzümü boyadı mı?
+Öğretmen üzümü açtı.
+Öğretmen üzümü açmadı.
+Öğretmen üzümler açtı.
+Öğretmen üzümü açtı mı?
+Çocuk üzümü aldı.
+Çocuk üzümü almadı.
+Çocuk üzüme baktı.
+Çocuk üzümde durdu.
+Çocuk üzümden geldi.
+Çocuk üzümler aldı.
+Çocuk üzümü aldı mı?
+Çocuk üzümü gördü.
+Çocuk üzümü görmedi.
+Çocuk üzümler gördü.
+Çocuk üzümü gördü mü?
+Çocuk üzümü buldu.
+Çocuk üzümü bulmadı.
+Çocuk üzümler buldu.
+Çocuk üzümü buldu mu?
+Çocuk üzümü sattı.
+Çocuk üzümü satmadı.
+Çocuk üzümler sattı.
+Çocuk üzümü sattı mı?
+Çocuk üzümü yıkadı.
+Çocuk üzümü yıkamadı.
+Çocuk üzümler yıkadı.
+Çocuk üzümü yıkadı mı?
+Çocuk üzümü okudu.
+Çocuk üzümü okumadı.
+Çocuk üzümler okudu.
+Çocuk üzümü okudu mu?
+Çocuk üzümü taşıdı.
+Çocuk üzümü taşımadı.
+Çocuk üzümler taşıdı.
+Çocuk üzümü taşıdı mı?
+Çocuk üzümü sakladı.
+Çocuk üzümü saklamadı.
+Çocuk üzümler sakladı.
+Çocuk üzümü sakladı mı?
+Çocuk üzümü boyadı.
+Çocuk üzümü boyamadı.
+Çocuk üzümler boyadı.
+Çocuk üzümü boyadı mı?
+Çocuk üzümü açtı.
+Çocuk üzümü açmadı.
+Çocuk üzümler açtı.
+Çocuk üzümü açtı mı?
+Kedi üzümü aldı.
+Kedi üzümü almadı.
+Kedi üzüme baktı.
+Kedi üzümde durdu.
+Kedi üzümden geldi.
+Kedi üzümler aldı.
+Kedi üzümü aldı mı?
+Kedi üzümü gördü.
+Kedi üzümü görmedi.
+Kedi üzümler gördü.
+Kedi üzümü gördü mü?
+Kedi üzümü buldu.
+Kedi üzümü bulmadı.
+Kedi üzümler buldu.
+Kedi üzümü buldu mu?
+Kedi üzümü sattı.
+Kedi üzümü satmadı.
+Kedi üzümler sattı.
+Kedi üzümü sattı mı?
+Kedi üzümü yıkadı.
+Kedi üzümü yıkamadı.
+Kedi üzümler yıkadı.
+Kedi üzümü yıkadı mı?
+Kedi üzümü okudu.
+Kedi üzümü okumadı.
+Kedi üzümler okudu.
+Kedi üzümü okudu mu?
+Kedi üzümü taşıdı.
+Kedi üzümü taşımadı.
+Kedi üzümler taşıdı.
+Kedi üzümü taşıdı mı?
+Kedi üzümü sakladı.
+Kedi üzümü saklamadı.
+Kedi üzümler sakladı.
+Kedi üzümü sakladı mı?
+Kedi üzümü boyadı.
+Kedi üzümü boyamadı.
+Kedi üzümler boyadı.
+Kedi üzümü boyadı mı?
+Kedi üzümü açtı.
+Kedi üzümü açmadı.
+Kedi üzümler açtı.
+Kedi üzümü açtı mı?
+Öğrenci üzümü aldı.
+Öğrenci üzümü almadı.
+Öğrenci üzüme baktı.
+Öğrenci üzümde durdu.
+Öğrenci üzümden geldi.
+Öğrenci üzümler aldı.
+Öğrenci üzümü aldı mı?
+Öğrenci üzümü gördü.
+Öğrenci üzümü görmedi.
+Öğrenci üzümler gördü.
+Öğrenci üzümü gördü mü?
+Öğrenci üzümü buldu.
+Öğrenci üzümü bulmadı.
+Öğrenci üzümler buldu.
+Öğrenci üzümü buldu mu?
+Öğrenci üzümü sattı.
+Öğrenci üzümü satmadı.
+Öğrenci üzümler sattı.
+Öğrenci üzümü sattı mı?
+Öğrenci üzümü yıkadı.
+Öğrenci üzümü yıkamadı.
+Öğrenci üzümler yıkadı.
+Öğrenci üzümü yıkadı mı?
+Öğrenci üzümü okudu.
+Öğrenci üzümü okumadı.
+Öğrenci üzümler okudu.
+Öğrenci üzümü okudu mu?
+Öğrenci üzümü taşıdı.
+Öğrenci üzümü taşımadı.
+Öğrenci üzümler taşıdı.
+Öğrenci üzümü taşıdı mı?
+Öğrenci üzümü sakladı.
+Öğrenci üzümü saklamadı.
+Öğrenci üzümler sakladı.
+Öğrenci üzümü sakladı mı?
+Öğrenci üzümü boyadı.
+Öğrenci üzümü boyamadı.
+Öğrenci üzümler boyadı.
+Öğrenci üzümü boyadı mı?
+Öğrenci üzümü açtı.
+Öğrenci üzümü açmadı.
+Öğrenci üzümler açtı.
+Öğrenci üzümü açtı mı?
+Adam üzümü aldı.
+Adam üzümü almadı.
+Adam üzüme baktı.
+Adam üzümde durdu.
+Adam üzümden geldi.
+Adam üzümler aldı.
+Adam üzümü aldı mı?
+Adam üzümü gördü.
+Adam üzümü görmedi.
+Adam üzümler gördü.
+Adam üzümü gördü mü?
+Adam üzümü buldu.
+Adam üzümü bulmadı.
+Adam üzümler buldu.
+Adam üzümü buldu mu?
+Adam üzümü sattı.
+Adam üzümü satmadı.
+Adam üzümler sattı.
+Adam üzümü sattı mı?
+Adam üzümü yıkadı.
+Adam üzümü yıkamadı.
+Adam üzümler yıkadı.
+Adam üzümü yıkadı mı?
+Adam üzümü okudu.
+Adam üzümü okumadı.
+Adam üzümler okudu.
+Adam üzümü okudu mu?
+Adam üzümü taşıdı.
+Adam üzümü taşımadı.
+Adam üzümler taşıdı.
+Adam üzümü taşıdı mı?
+Adam üzümü sakladı.
+Adam üzümü saklamadı.
+Adam üzümler sakladı.
+Adam üzümü sakladı mı?
+Adam üzümü boyadı.
+Adam üzümü boyamadı.
+Adam üzümler boyadı.
+Adam üzümü boyadı mı?
+Adam üzümü açtı.
+Adam üzümü açmadı.
+Adam üzümler açtı.
+Adam üzümü açtı mı?
+Kadın üzümü aldı.
+Kadın üzümü almadı.
+Kadın üzüme baktı.
+Kadın üzümde durdu.
+Kadın üzümden geldi.
+Kadın üzümler aldı.
+Kadın üzümü aldı mı?
+Kadın üzümü gördü.
+Kadın üzümü görmedi.
+Kadın üzümler gördü.
+Kadın üzümü gördü mü?
+Kadın üzümü buldu.
+Kadın üzümü bulmadı.
+Kadın üzümler buldu.
+Kadın üzümü buldu mu?
+Kadın üzümü sattı.
+Kadın üzümü satmadı.
+Kadın üzümler sattı.
+Kadın üzümü sattı mı?
+Kadın üzümü yıkadı.
+Kadın üzümü yıkamadı.
+Kadın üzümler yıkadı.
+Kadın üzümü yıkadı mı?
+Kadın üzümü okudu.
+Kadın üzümü okumadı.
+Kadın üzümler okudu.
+Kadın üzümü okudu mu?
+Kadın üzümü taşıdı.
+Kadın üzümü taşımadı.
+Kadın üzümler taşıdı.
+Kadın üzümü taşıdı mı?
+Kadın üzümü sakladı.
+Kadın üzümü saklamadı.
+Kadın üzümler sakladı.
+Kadın üzümü sakladı mı?
+Kadın üzümü boyadı.
+Kadın üzümü boyamadı.
+Kadın üzümler boyadı.
+Kadın üzümü boyadı mı?
+Kadın üzümü açtı.
+Kadın üzümü açmadı.
+Kadın üzümler açtı.
+Kadın üzümü açtı mı?
+Ali köyü aldı.
+Ali köyü almadı.
+Ali köye baktı.
+Ali köyde durdu.
+Ali köyden geldi.
+Ali köyler aldı.
+Köyüm köyde durdu.
+Ali köyü aldı mı?
+Ali köyü gördü.
+Ali köyü görmedi.
+Ali köyler gördü.
+Ali köyü gördü mü?
+Ali köyü buldu.
+Ali köyü bulmadı.
+Ali köyler buldu.
+Ali köyü buldu mu?
+Ali köyü sattı.
+Ali köyü satmadı.
+Ali köyler sattı.
+Ali köyü sattı mı?
+Ali köyü yıkadı.
+Ali köyü yıkamadı.
+Ali köyler yıkadı.
+Ali köyü yıkadı mı?
+Ali köyü okudu.
+Ali köyü okumadı.
+Ali köyler okudu.
+Ali köyü okudu mu?
+Ali köyü taşıdı.
+Ali köyü taşımadı.
+Ali köyler taşıdı.
+Ali köyü taşıdı mı?
+Ali köyü sakladı.
+Ali köyü saklamadı.
+Ali köyler sakladı.
+Ali köyü sakladı mı?
+Ali köyü boyadı.
+Ali köyü boyamadı.
+Ali köyler boyadı.
+Ali köyü boyadı mı?
+Ali köyü açtı.
+Ali köyü açmadı.
+Ali köyler açtı.
+Ali köyü açtı mı?
+Ayşe köyü aldı.
+Ayşe köyü almadı.
+Ayşe köye baktı.
+Ayşe köyde durdu.
+Ayşe köyden geldi.
+Ayşe köyler aldı.
+Ayşe köyü aldı mı?
+Ayşe köyü gördü.
+Ayşe köyü görmedi.
+Ayşe köyler gördü.
+Ayşe köyü gördü mü?
+Ayşe köyü buldu.
+Ayşe köyü bulmadı.
+Ayşe köyler buldu.
+Ayşe köyü buldu mu?
+Ayşe köyü sattı.
+Ayşe köyü satmadı.
+Ayşe köyler sattı.
+Ayşe köyü sattı mı?
+Ayşe köyü yıkadı.
+Ayşe köyü yıkamadı.
+Ayşe köyler yıkadı.
+Ayşe köyü yıkadı mı?
+Ayşe köyü okudu.
+Ayşe köyü okumadı.
+Ayşe köyler okudu.
+Ayşe köyü okudu mu?
+Ayşe köyü taşıdı.
+Ayşe köyü taşımadı.
+Ayşe köyler taşıdı.
+Ayşe köyü taşıdı mı?
+Ayşe köyü sakladı.
+Ayşe köyü saklamadı.
+Ayşe köyler sakladı.
+Ayşe köyü sakladı mı?
+Ayşe köyü boyadı.
+Ayşe köyü boyamadı.
+Ayşe köyler boyadı.
+Ayşe köyü boyadı mı?
+Ayşe köyü açtı.
+Ayşe köyü açmadı.
+Ayşe köyler açtı.
+Ayşe köyü açtı mı?
+Murat köyü aldı.
+Murat köyü almadı.
+Murat köye baktı.
+Murat köyde durdu.
+Murat köyden geldi.
+Murat köyler aldı.
+Murat köyü aldı mı?
+Murat köyü gördü.
+Murat köyü görmedi.
+Murat köyler gördü.
+Murat köyü gördü mü?
+Murat köyü buldu.
+Murat köyü bulmadı.
+Murat köyler buldu.
+Murat köyü buldu mu?
+Murat köyü sattı.
+Murat köyü satmadı.
+Murat köyler sattı.
+Murat köyü sattı mı?
+Murat köyü yıkadı.
+Murat köyü yıkamadı.
+Murat köyler yıkadı.
+Murat köyü yıkadı mı?
+Murat köyü okudu.
+Murat köyü okumadı.
+Murat köyler okudu.
+Murat köyü okudu mu?
+Murat köyü taşıdı.
+Murat köyü taşımadı.
+Murat köyler taşıdı.
+Murat köyü taşıdı mı?
+Murat köyü sakladı.
+Murat köyü saklamadı.
+Murat köyler sakladı.
+Murat köyü sakladı mı?
+Murat köyü boyadı.
+Murat köyü boyamadı.
+Murat köyler boyadı.
+Murat köyü boyadı mı?
+Murat köyü açtı.
+Murat köyü açmadı.
+Murat köyler açtı.
+Murat köyü açtı mı?
+Zeynep köyü aldı.
+Zeynep köyü almadı.
+Zeynep köye baktı.
+Zeynep köyde durdu.
+Zeynep köyden geldi.
+Zeynep köyler aldı.
+Zeynep köyü aldı mı?
+Zeynep köyü gördü.
+Zeynep köyü görmedi.
+Zeynep köyler gördü.
+Zeynep köyü gördü mü?
+Zeynep köyü buldu.
+Zeynep köyü bulmadı.
+Zeynep köyler buldu.
+Zeynep köyü buldu mu?
+Zeynep köyü sattı.
+Zeynep köyü satmadı.
+Zeynep köyler sattı.
+Zeynep köyü sattı mı?
+Zeynep köyü yıkadı.
+Zeynep köyü yıkamadı.
+Zeynep köyler yıkadı.
+Zeynep köyü yıkadı mı?
+Zeynep köyü okudu.
+Zeynep köyü okumadı.
+Zeynep köyler okudu.
+Zeynep köyü okudu mu?
+Zeynep köyü taşıdı.
+Zeynep köyü taşımadı.
+Zeynep köyler taşıdı.
+Zeynep köyü taşıdı mı?
+Zeynep köyü sakladı.
+Zeynep köyü saklamadı.
+Zeynep köyler sakladı.
+Zeynep köyü sakladı mı?
+Zeynep köyü boyadı.
+Zeynep köyü boyamadı.
+Zeynep köyler boyadı.
+Zeynep köyü boyadı mı?
+Zeynep köyü açtı.
+Zeynep köyü açmadı.
+Zeynep köyler açtı.
+Zeynep köyü açtı mı?
+Öğretmen köyü aldı.
+Öğretmen köyü almadı.
+Öğretmen köye baktı.
+Öğretmen köyde durdu.
+Öğretmen köyden geldi.
+Öğretmen köyler aldı.
+Öğretmen köyü aldı mı?
+Öğretmen köyü gördü.
+Öğretmen köyü görmedi.
+Öğretmen köyler gördü.
+Öğretmen köyü gördü mü?
+Öğretmen köyü buldu.
+Öğretmen köyü bulmadı.
+Öğretmen köyler buldu.
+Öğretmen köyü buldu mu?
+Öğretmen köyü sattı.
+Öğretmen köyü satmadı.
+Öğretmen köyler sattı.
+Öğretmen köyü sattı mı?
+Öğretmen köyü yıkadı.
+Öğretmen köyü yıkamadı.
+Öğretmen köyler yıkadı.
+Öğretmen köyü yıkadı mı?
+Öğretmen köyü okudu.
+Öğretmen köyü okumadı.
+Öğretmen köyler okudu.
+Öğretmen köyü okudu mu?
+Öğretmen köyü taşıdı.
+Öğretmen köyü taşımadı.
+Öğretmen köyler taşıdı.
+Öğretmen köyü taşıdı mı?
+Öğretmen köyü sakladı.
+Öğretmen köyü saklamadı.
+Öğretmen köyler sakladı.
+Öğretmen köyü sakladı mı?
+Öğretmen köyü boyadı.
+Öğretmen köyü boyamadı.
+Öğretmen köyler boyadı.
+Öğretmen köyü boyadı mı?
+Öğretmen köyü açtı.
+Öğretmen köyü açmadı.
+Öğretmen köyler açtı.
+Öğretmen köyü açtı mı?
+Çocuk köyü aldı.
+Çocuk köyü almadı.
+Çocuk köye baktı.
+Çocuk köyde durdu.
+Çocuk köyden geldi.
+Çocuk köyler aldı.
+Çocuk köyü aldı mı?
+Çocuk köyü gördü.
+Çocuk köyü görmedi.
+Çocuk köyler gördü.
+Çocuk köyü gördü mü?
+Çocuk köyü buldu.
+Çocuk köyü bulmadı.
+Çocuk köyler buldu.
+Çocuk köyü buldu mu?
+Çocuk köyü sattı.
+Çocuk köyü satmadı.
+Çocuk köyler sattı.
+Çocuk köyü sattı mı?
+Çocuk köyü yıkadı.
+Çocuk köyü yıkamadı.
+Çocuk köyler yıkadı.
+Çocuk köyü yıkadı mı?
+Çocuk köyü okudu.
+Çocuk köyü okumadı.
+Çocuk köyler okudu.
+Çocuk köyü okudu mu?
+Çocuk köyü taşıdı.
+Çocuk köyü taşımadı.
+Çocuk köyler taşıdı.
+Çocuk köyü taşıdı mı?
+Çocuk köyü sakladı.
+Çocuk köyü saklamadı.
+Çocuk köyler sakladı.
+Çocuk köyü sakladı mı?
+Çocuk köyü boyadı.
+Çocuk köyü boyamadı.
+Çocuk köyler boyadı.
+Çocuk köyü boyadı mı?
+Çocuk köyü açtı.
+Çocuk köyü açmadı.
+Çocuk köyler açtı.
+Çocuk köyü açtı mı?
+Kedi köyü aldı.
+Kedi köyü almadı.
+Kedi köye baktı.
+Kedi köyde durdu.
+Kedi köyden geldi.
+Kedi köyler aldı.
+Kedi köyü aldı mı?
+Kedi köyü gördü.
+Kedi köyü görmedi.
+Kedi köyler gördü.
+Kedi köyü gördü mü?
+Kedi köyü buldu.
+Kedi köyü bulmadı.
+Kedi köyler buldu.
+Kedi köyü buldu mu?
+Kedi köyü sattı.
+Kedi köyü satmadı.
+Kedi köyler sattı.
+Kedi köyü sattı mı?
+Kedi köyü yıkadı.
+Kedi köyü yıkamadı.
+Kedi köyler yıkadı.
+Kedi köyü yıkadı mı?
+Kedi köyü okudu.
+Kedi köyü okumadı.
+Kedi köyler okudu.
+Kedi köyü okudu mu?
+Kedi köyü taşıdı.
+Kedi köyü taşımadı.
+Kedi köyler taşıdı.
+Kedi köyü taşıdı mı?
+Kedi köyü sakladı.
+Kedi köyü saklamadı.
+Kedi köyler sakladı.
+Kedi köyü sakladı mı?
+Kedi köyü boyadı.
+Kedi köyü boyamadı.
+Kedi köyler boyadı.
+Kedi köyü boyadı mı?
+Kedi köyü açtı.
+Kedi köyü açmadı.
+Kedi köyler açtı.
+Kedi köyü açtı mı?
+Öğrenci köyü aldı.
+Öğrenci köyü almadı.
+Öğrenci köye baktı.
+Öğrenci köyde durdu.
+Öğrenci köyden geldi.
+Öğrenci köyler aldı.
+Öğrenci köyü aldı mı?
+Öğrenci köyü gördü.
+Öğrenci köyü görmedi.
+Öğrenci köyler gördü.
+Öğrenci köyü gördü mü?
+Öğrenci köyü buldu.
+Öğrenci köyü bulmadı.
+Öğrenci köyler buldu.
+Öğrenci köyü buldu mu?
+Öğrenci köyü sattı.
+Öğrenci köyü satmadı.
+Öğrenci köyler sattı.
+Öğrenci köyü sattı mı?
+Öğrenci köyü yıkadı.
+Öğrenci köyü yıkamadı.
+Öğrenci köyler yıkadı.
+Öğrenci köyü yıkadı mı?
+Öğrenci köyü okudu.
+Öğrenci köyü okumadı.
+Öğrenci köyler okudu.
+Öğrenci köyü okudu mu?
+Öğrenci köyü taşıdı.
+Öğrenci köyü taşımadı.
+Öğrenci köyler taşıdı.
+Öğrenci köyü taşıdı mı?
+Öğrenci köyü sakladı.
+Öğrenci köyü saklamadı.
+Öğrenci köyler sakladı.
+Öğrenci köyü sakladı mı?
+Öğrenci köyü boyadı.
+Öğrenci köyü boyamadı.
+Öğrenci köyler boyadı.
+Öğrenci köyü boyadı mı?
+Öğrenci köyü açtı.
+Öğrenci köyü açmadı.
+Öğrenci köyler açtı.
+Öğrenci köyü açtı mı?
+Adam köyü aldı.
+Adam köyü almadı.
+Adam köye baktı.
+Adam köyde durdu.
+Adam köyden geldi.
+Adam köyler aldı.
+Adam köyü aldı mı?
+Adam köyü gördü.
+Adam köyü görmedi.
+Adam köyler gördü.
+Adam köyü gördü mü?
+Adam köyü buldu.
+Adam köyü bulmadı.
+Adam köyler buldu.
+Adam köyü buldu mu?
+Adam köyü sattı.
+Adam köyü satmadı.
+Adam köyler sattı.
+Adam köyü sattı mı?
+Adam köyü yıkadı.
+Adam köyü yıkamadı.
+Adam köyler yıkadı.
+Adam köyü yıkadı mı?
+Adam köyü okudu.
+Adam köyü okumadı.
+Adam köyler okudu.
+Adam köyü okudu mu?
+Adam köyü taşıdı.
+Adam köyü taşımadı.
+Adam köyler taşıdı.
+Adam köyü taşıdı mı?
+Adam köyü sakladı.
+Adam köyü saklamadı.
+Adam köyler sakladı.
+Adam köyü sakladı mı?
+Adam köyü boyadı.
+Adam köyü boyamadı.
+Adam köyler boyadı.
+Adam köyü boyadı mı?
+Adam köyü açtı.
+Adam köyü açmadı.
+Adam köyler açtı.
+Adam köyü açtı mı?
+Kadın köyü aldı.
+Kadın köyü almadı.
+Kadın köye baktı.
+Kadın köyde durdu.
+Kadın köyden geldi.
+Kadın köyler aldı.
+Kadın köyü aldı mı?
+Kadın köyü gördü.
+Kadın köyü görmedi.
+Kadın köyler gördü.
+Kadın köyü gördü mü?
+Kadın köyü buldu.
+Kadın köyü bulmadı.
+Kadın köyler buldu.
+Kadın köyü buldu mu?
+Kadın köyü sattı.
+Kadın köyü satmadı.
+Kadın köyler sattı.
+Kadın köyü sattı mı?
+Kadın köyü yıkadı.
+Kadın köyü yıkamadı.
+Kadın köyler yıkadı.
+Kadın köyü yıkadı mı?
+Kadın köyü okudu.
+Kadın köyü okumadı.
+Kadın köyler okudu.
+Kadın köyü okudu mu?
+Kadın köyü taşıdı.
+Kadın köyü taşımadı.
+Kadın köyler taşıdı.
+Kadın köyü taşıdı mı?
+Kadın köyü sakladı.
+Kadın köyü saklamadı.
+Kadın köyler sakladı.
+Kadın köyü sakladı mı?
+Kadın köyü boyadı.
+Kadın köyü boyamadı.
+Kadın köyler boyadı.
+Kadın köyü boyadı mı?
+Kadın köyü açtı.
+Kadın köyü açmadı.
+Kadın köyler açtı.
+Kadın köyü açtı mı?
+Ali gülü aldı.
+Ali gülü almadı.
+Ali güle baktı.
+Ali gülde durdu.
+Ali gülden geldi.
+Ali güller aldı.
+Gülüm gülde durdu.
+Ali gülü aldı mı?
+Ali gülü gördü.
+Ali gülü görmedi.
+Ali güller gördü.
+Ali gülü gördü mü?
+Ali gülü buldu.
+Ali gülü bulmadı.
+Ali güller buldu.
+Ali gülü buldu mu?
+Ali gülü sattı.
+Ali gülü satmadı.
+Ali güller sattı.
+Ali gülü sattı mı?
+Ali gülü yıkadı.
+Ali gülü yıkamadı.
+Ali güller yıkadı.
+Ali gülü yıkadı mı?
+Ali gülü okudu.
+Ali gülü okumadı.
+Ali güller okudu.
+Ali gülü okudu mu?
+Ali gülü taşıdı.
+Ali gülü taşımadı.
+Ali güller taşıdı.
+Ali gülü taşıdı mı?
+Ali gülü sakladı.
+Ali gülü saklamadı.
+Ali güller sakladı.
+Ali gülü sakladı mı?
+Ali gülü boyadı.
+Ali gülü boyamadı.
+Ali güller boyadı.
+Ali gülü boyadı mı?
+Ali gülü açtı.
+Ali gülü açmadı.
+Ali güller açtı.
+Ali gülü açtı mı?
+Ayşe gülü aldı.
+Ayşe gülü almadı.
+Ayşe güle baktı.
+Ayşe gülde durdu.
+Ayşe gülden geldi.
+Ayşe güller aldı.
+Ayşe gülü aldı mı?
+Ayşe gülü gördü.
+Ayşe gülü görmedi.
+Ayşe güller gördü.
+Ayşe gülü gördü mü?
+Ayşe gülü buldu.
+Ayşe gülü bulmadı.
+Ayşe güller buldu.
+Ayşe gülü buldu mu?
+Ayşe gülü sattı.
+Ayşe gülü satmadı.
+Ayşe güller sattı.
+Ayşe gülü sattı mı?
+Ayşe gülü yıkadı.
+Ayşe gülü yıkamadı.
+Ayşe güller yıkadı.
+Ayşe gülü yıkadı mı?
+Ayşe gülü okudu.
+Ayşe gülü okumadı.
+Ayşe güller okudu.
+Ayşe gülü okudu mu?
+Ayşe gülü taşıdı.
+Ayşe gülü taşımadı.
+Ayşe güller taşıdı.
+Ayşe gülü taşıdı mı?
+Ayşe gülü sakladı.
+Ayşe gülü saklamadı.
+Ayşe güller sakladı.
+Ayşe gülü sakladı mı?
+Ayşe gülü boyadı.
+Ayşe gülü boyamadı.
+Ayşe güller boyadı.
+Ayşe gülü boyadı mı?
+Ayşe gülü açtı.
+Ayşe gülü açmadı.
+Ayşe güller açtı.
+Ayşe gülü açtı mı?
+Murat gülü aldı.
+Murat gülü almadı.
+Murat güle baktı.
+Murat gülde durdu.
+Murat gülden geldi.
+Murat güller aldı.
+Murat gülü aldı mı?
+Murat gülü gördü.
+Murat gülü görmedi.
+Murat güller gördü.
+Murat gülü gördü mü?
+Murat gülü buldu.
+Murat gülü bulmadı.
+Murat güller buldu.
+Murat gülü buldu mu?
+Murat gülü sattı.
+Murat gülü satmadı.
+Murat güller sattı.
+Murat gülü sattı mı?
+Murat gülü yıkadı.
+Murat gülü yıkamadı.
+Murat güller yıkadı.
+Murat gülü yıkadı mı?
+Murat gülü okudu.
+Murat gülü okumadı.
+Murat güller okudu.
+Murat gülü okudu mu?
+Murat gülü taşıdı.
+Murat gülü taşımadı.
+Murat güller taşıdı.
+Murat gülü taşıdı mı?
+Murat gülü sakladı.
+Murat gülü saklamadı.
+Murat güller sakladı.
+Murat gülü sakladı mı?
+Murat gülü boyadı.
+Murat gülü boyamadı.
+Murat güller boyadı.
+Murat gülü boyadı mı?
+Murat gülü açtı.
+Murat gülü açmadı.
+Murat güller açtı.
+Murat gülü açtı mı?
+Zeynep gülü aldı.
+Zeynep gülü almadı.
+Zeynep güle baktı.
+Zeynep gülde durdu.
+Zeynep gülden geldi.
+Zeynep güller aldı.
+Zeynep gülü aldı mı?
+Zeynep gülü gördü.
+Zeynep gülü görmedi.
+Zeynep güller gördü.
+Zeynep gülü gördü mü?
+Zeynep gülü buldu.
+Zeynep gülü bulmadı.
+Zeynep güller buldu.
+Zeynep gülü buldu mu?
+Zeynep gülü sattı.
+Zeynep gülü satmadı.
+Zeynep güller sattı.
+Zeynep gülü sattı mı?
+Zeynep gülü yıkadı.
+Zeynep gülü yıkamadı.
+Zeynep güller yıkadı.
+Zeynep gülü yıkadı mı?
+Zeynep gülü okudu.
+Zeynep gülü okumadı.
+Zeynep güller okudu.
+Zeynep gülü okudu mu?
+Zeynep gülü taşıdı.
+Zeynep gülü taşımadı.
+Zeynep güller taşıdı.
+Zeynep gülü taşıdı mı?
+Zeynep gülü sakladı.
+Zeynep gülü saklamadı.
+Zeynep güller sakladı.
+Zeynep gülü sakladı mı?
+Zeynep gülü boyadı.
+Zeynep gülü boyamadı.
+Zeynep güller boyadı.
+Zeynep gülü boyadı mı?
+Zeynep gülü açtı.
+Zeynep gülü açmadı.
+Zeynep güller açtı.
+Zeynep gülü açtı mı?
+Öğretmen gülü aldı.
+Öğretmen gülü almadı.
+Öğretmen güle baktı.
+Öğretmen gülde durdu.
+Öğretmen gülden geldi.
+Öğretmen güller aldı.
+Öğretmen gülü aldı mı?
+Öğretmen gülü gördü.
+Öğretmen gülü görmedi.
+Öğretmen güller gördü.
+Öğretmen gülü gördü mü?
+Öğretmen gülü buldu.
+Öğretmen gülü bulmadı.
+Öğretmen güller buldu.
+Öğretmen gülü buldu mu?
+Öğretmen gülü sattı.
+Öğretmen gülü satmadı.
+Öğretmen güller sattı.
+Öğretmen gülü sattı mı?
+Öğretmen gülü yıkadı.
+Öğretmen gülü yıkamadı.
+Öğretmen güller yıkadı.
+Öğretmen gülü yıkadı mı?
+Öğretmen gülü okudu.
+Öğretmen gülü okumadı.
+Öğretmen güller okudu.
+Öğretmen gülü okudu mu?
+Öğretmen gülü taşıdı.
+Öğretmen gülü taşımadı.
+Öğretmen güller taşıdı.
+Öğretmen gülü taşıdı mı?
+Öğretmen gülü sakladı.
+Öğretmen gülü saklamadı.
+Öğretmen güller sakladı.
+Öğretmen gülü sakladı mı?
+Öğretmen gülü boyadı.
+Öğretmen gülü boyamadı.
+Öğretmen güller boyadı.
+Öğretmen gülü boyadı mı?
+Öğretmen gülü açtı.
+Öğretmen gülü açmadı.
+Öğretmen güller açtı.
+Öğretmen gülü açtı mı?
+Çocuk gülü aldı.
+Çocuk gülü almadı.
+Çocuk güle baktı.
+Çocuk gülde durdu.
+Çocuk gülden geldi.
+Çocuk güller aldı.
+Çocuk gülü aldı mı?
+Çocuk gülü gördü.
+Çocuk gülü görmedi.
+Çocuk güller gördü.
+Çocuk gülü gördü mü?
+Çocuk gülü buldu.
+Çocuk gülü bulmadı.
+Çocuk güller buldu.
+Çocuk gülü buldu mu?
+Çocuk gülü sattı.
+Çocuk gülü satmadı.
+Çocuk güller sattı.
+Çocuk gülü sattı mı?
+Çocuk gülü yıkadı.
+Çocuk gülü yıkamadı.
+Çocuk güller yıkadı.
+Çocuk gülü yıkadı mı?
+Çocuk gülü okudu.
+Çocuk gülü okumadı.
+Çocuk güller okudu.
+Çocuk gülü okudu mu?
+Çocuk gülü taşıdı.
+Çocuk gülü taşımadı.
+Çocuk güller taşıdı.
+Çocuk gülü taşıdı mı?
+Çocuk gülü sakladı.
+Çocuk gülü saklamadı.
+Çocuk güller sakladı.
+Çocuk gülü sakladı mı?
+Çocuk gülü boyadı.
+Çocuk gülü boyamadı.
+Çocuk güller boyadı.
+Çocuk gülü boyadı mı?
+Çocuk gülü açtı.
+Çocuk gülü açmadı.
+Çocuk güller açtı.
+Çocuk gülü açtı mı?
+Kedi gülü aldı.
+Kedi gülü almadı.
+Kedi güle baktı.
+Kedi gülde durdu.
+Kedi gülden geldi.
+Kedi güller aldı.
+Kedi gülü aldı mı?
+Kedi gülü gördü.
+Kedi gülü görmedi.
+Kedi güller gördü.
+Kedi gülü gördü mü?
+Kedi gülü buldu.
+Kedi gülü bulmadı.
+Kedi güller buldu.
+Kedi gülü buldu mu?
+Kedi gülü sattı.
+Kedi gülü satmadı.
+Kedi güller sattı.
+Kedi gülü sattı mı?
+Kedi gülü yıkadı.
+Kedi gülü yıkamadı.
+Kedi güller yıkadı.
+Kedi gülü yıkadı mı?
+Kedi gülü okudu.
+Kedi gülü okumadı.
+Kedi güller okudu.
+Kedi gülü okudu mu?
+Kedi gülü taşıdı.
+Kedi gülü taşımadı.
+Kedi güller taşıdı.
+Kedi gülü taşıdı mı?
+Kedi gülü sakladı.
+Kedi gülü saklamadı.
+Kedi güller sakladı.
+Kedi gülü sakladı mı?
+Kedi gülü boyadı.
+Kedi gülü boyamadı.
+Kedi güller boyadı.
+Kedi gülü boyadı mı?
+Kedi gülü açtı.
+Kedi gülü açmadı.
+Kedi güller açtı.
+Kedi gülü açtı mı?
+Öğrenci gülü aldı.
+Öğrenci gülü almadı.
+Öğrenci güle baktı.
+Öğrenci gülde durdu.
+Öğrenci gülden geldi.
+Öğrenci güller aldı.
+Öğrenci gülü aldı mı?
+Öğrenci gülü gördü.
+Öğrenci gülü görmedi.
+Öğrenci güller gördü.
+Öğrenci gülü gördü mü?
+Öğrenci gülü buldu.
+Öğrenci gülü bulmadı.
+Öğrenci güller buldu.
+Öğrenci gülü buldu mu?
+Öğrenci gülü sattı.
+Öğrenci gülü satmadı.
+Öğrenci güller sattı.
+Öğrenci gülü sattı mı?
+Öğrenci gülü yıkadı.
+Öğrenci gülü yıkamadı.
+Öğrenci güller yıkadı.
+Öğrenci gülü yıkadı mı?
+Öğrenci gülü okudu.
+Öğrenci gülü okumadı.
+Öğrenci güller okudu.
+Öğrenci gülü okudu mu?
+Öğrenci gülü taşıdı.
+Öğrenci gülü taşımadı.
+Öğrenci güller taşıdı.
+Öğrenci gülü taşıdı mı?
+Öğrenci gülü sakladı.
+Öğrenci gülü saklamadı.
+Öğrenci güller sakladı.
+Öğrenci gülü sakladı mı?
+Öğrenci gülü boyadı.
+Öğrenci gülü boyamadı.
+Öğrenci güller boyadı.
+Öğrenci gülü boyadı mı?
+Öğrenci gülü açtı.
+Öğrenci gülü açmadı.
+Öğrenci güller açtı.
+Öğrenci gülü açtı mı?
+Adam gülü aldı.
+Adam gülü almadı.
+Adam güle baktı.
+Adam gülde durdu.
+Adam gülden geldi.
+Adam güller aldı.
+Adam gülü aldı mı?
+Adam gülü gördü.
+Adam gülü görmedi.
+Adam güller gördü.
+Adam gülü gördü mü?
+Adam gülü buldu.
+Adam gülü bulmadı.
+Adam güller buldu.
+Adam gülü buldu mu?
+Adam gülü sattı.
+Adam gülü satmadı.
+Adam güller sattı.
+Adam gülü sattı mı?
+Adam gülü yıkadı.
+Adam gülü yıkamadı.
+Adam güller yıkadı.
+Adam gülü yıkadı mı?
+Adam gülü okudu.
+Adam gülü okumadı.
+Adam güller okudu.
+Adam gülü okudu mu?
+Adam gülü taşıdı.
+Adam gülü taşımadı.
+Adam güller taşıdı.
+Adam gülü taşıdı mı?
+Adam gülü sakladı.
+Adam gülü saklamadı.
+Adam güller sakladı.
+Adam gülü sakladı mı?
+Adam gülü boyadı.
+Adam gülü boyamadı.
+Adam güller boyadı.
+Adam gülü boyadı mı?
+Adam gülü açtı.
+Adam gülü açmadı.
+Adam güller açtı.
+Adam gülü açtı mı?
+Kadın gülü aldı.
+Kadın gülü almadı.
+Kadın güle baktı.
+Kadın gülde durdu.
+Kadın gülden geldi.
+Kadın güller aldı.
+Kadın gülü aldı mı?
+Kadın gülü gördü.
+Kadın gülü görmedi.
+Kadın güller gördü.
+Kadın gülü gördü mü?
+Kadın gülü buldu.
+Kadın gülü bulmadı.
+Kadın güller buldu.
+Kadın gülü buldu mu?
+Kadın gülü sattı.
+Kadın gülü satmadı.
+Kadın güller sattı.
+Kadın gülü sattı mı?
+Kadın gülü yıkadı.
+Kadın gülü yıkamadı.
+Kadın güller yıkadı.
+Kadın gülü yıkadı mı?
+Kadın gülü okudu.
+Kadın gülü okumadı.
+Kadın güller okudu.
+Kadın gülü okudu mu?
+Kadın gülü taşıdı.
+Kadın gülü taşımadı.
+Kadın güller taşıdı.
+Kadın gülü taşıdı mı?
+Kadın gülü sakladı.
+Kadın gülü saklamadı.
+Kadın güller sakladı.
+Kadın gülü sakladı mı?
+Kadın gülü boyadı.
+Kadın gülü boyamadı.
+Kadın güller boyadı.
+Kadın gülü boyadı mı?
+Kadın gülü açtı.
+Kadın gülü açmadı.
+Kadın güller açtı.
+Kadın gülü açtı mı?
+Ali kuşu aldı.
+Ali kuşu almadı.
+Ali kuşa baktı.
+Ali kuşta durdu.
+Ali kuştan geldi.
+Ali kuşlar aldı.
+Kuşum kuşta durdu.
+Ali kuşu aldı mı?
+Ali kuşu gördü.
+Ali kuşu görmedi.
+Ali kuşlar gördü.
+Ali kuşu gördü mü?
+Ali kuşu buldu.
+Ali kuşu bulmadı.
+Ali kuşlar buldu.
+Ali kuşu buldu mu?
+Ali kuşu sattı.
+Ali kuşu satmadı.
+Ali kuşlar sattı.
+Ali kuşu sattı mı?
+Ali kuşu yıkadı.
+Ali kuşu yıkamadı.
+Ali kuşlar yıkadı.
+Ali kuşu yıkadı mı?
+Ali kuşu okudu.
+Ali kuşu okumadı.
+Ali kuşlar okudu.
+Ali kuşu okudu mu?
+Ali kuşu taşıdı.
+Ali kuşu taşımadı.
+Ali kuşlar taşıdı.
+Ali kuşu taşıdı mı?
+Ali kuşu sakladı.
+Ali kuşu saklamadı.
+Ali kuşlar sakladı.
+Ali kuşu sakladı mı?
+Ali kuşu boyadı.
+Ali kuşu boyamadı.
+Ali kuşlar boyadı.
+Ali kuşu boyadı mı?
+Ali kuşu açtı.
+Ali kuşu açmadı.
+Ali kuşlar açtı.
+Ali kuşu açtı mı?
+Ayşe kuşu aldı.
+Ayşe kuşu almadı.
+Ayşe kuşa baktı.
+Ayşe kuşta durdu.
+Ayşe kuştan geldi.
+Ayşe kuşlar aldı.
+Ayşe kuşu aldı mı?
+Ayşe kuşu gördü.
+Ayşe kuşu görmedi.
+Ayşe kuşlar gördü.
+Ayşe kuşu gördü mü?
+Ayşe kuşu buldu.
+Ayşe kuşu bulmadı.
+Ayşe kuşlar buldu.
+Ayşe kuşu buldu mu?
+Ayşe kuşu sattı.
+Ayşe kuşu satmadı.
+Ayşe kuşlar sattı.
+Ayşe kuşu sattı mı?
+Ayşe kuşu yıkadı.
+Ayşe kuşu yıkamadı.
+Ayşe kuşlar yıkadı.
+Ayşe kuşu yıkadı mı?
+Ayşe kuşu okudu.
+Ayşe kuşu okumadı.
+Ayşe kuşlar okudu.
+Ayşe kuşu okudu mu?
+Ayşe kuşu taşıdı.
+Ayşe kuşu taşımadı.
+Ayşe kuşlar taşıdı.
+Ayşe kuşu taşıdı mı?
+Ayşe kuşu sakladı.
+Ayşe kuşu saklamadı.
+Ayşe kuşlar sakladı.
+Ayşe kuşu sakladı mı?
+Ayşe kuşu boyadı.
+Ayşe kuşu boyamadı.
+Ayşe kuşlar boyadı.
+Ayşe kuşu boyadı mı?
+Ayşe kuşu açtı.
+Ayşe kuşu açmadı.
+Ayşe kuşlar açtı.
+Ayşe kuşu açtı mı?
+Murat kuşu aldı.
+Murat kuşu almadı.
+Murat kuşa baktı.
+Murat kuşta durdu.
+Murat kuştan geldi.
+Murat kuşlar aldı.
+Murat kuşu aldı mı?
+Murat kuşu gördü.
+Murat kuşu görmedi.
+Murat kuşlar gördü.
+Murat kuşu gördü mü?
+Murat kuşu buldu.
+Murat kuşu bulmadı.
+Murat kuşlar buldu.
+Murat kuşu buldu mu?
+Murat kuşu sattı.
+Murat kuşu satmadı.
+Murat kuşlar sattı.
+Murat kuşu sattı mı?
+Murat kuşu yıkadı.
+Murat kuşu yıkamadı.
+Murat kuşlar yıkadı.
+Murat kuşu yıkadı mı?
+Murat kuşu okudu.
+Murat kuşu okumadı.
+Murat kuşlar okudu.
+Murat kuşu okudu mu?
+Murat kuşu taşıdı.
+Murat kuşu taşımadı.
+Murat kuşlar taşıdı.
+Murat kuşu taşıdı mı?
+Murat kuşu sakladı.
+Murat kuşu saklamadı.
+Murat kuşlar sakladı.
+Murat kuşu sakladı mı?
+Murat kuşu boyadı.
+Murat kuşu boyamadı.
+Murat kuşlar boyadı.
+Murat kuşu boyadı mı?
+Murat kuşu açtı.
+Murat kuşu açmadı.
+Murat kuşlar açtı.
+Murat kuşu açtı mı?
+Zeynep kuşu aldı.
+Zeynep kuşu almadı.
+Zeynep kuşa baktı.
+Zeynep kuşta durdu.
+Zeynep kuştan geldi.
+Zeynep kuşlar aldı.
+Zeynep kuşu aldı mı?
+Zeynep kuşu gördü.
+Zeynep kuşu görmedi.
+Zeynep kuşlar gördü.
+Zeynep kuşu gördü mü?
+Zeynep kuşu buldu.
+Zeynep kuşu bulmadı.
+Zeynep kuşlar buldu.
+Zeynep kuşu buldu mu?
+Zeynep kuşu sattı.
+Zeynep kuşu satmadı.
+Zeynep kuşlar sattı.
+Zeynep kuşu sattı mı?
+Zeynep kuşu yıkadı.
+Zeynep kuşu yıkamadı.
+Zeynep kuşlar yıkadı.
+Zeynep kuşu yıkadı mı?
+Zeynep kuşu okudu.
+Zeynep kuşu okumadı.
+Zeynep kuşlar okudu.
+Zeynep kuşu okudu mu?
+Zeynep kuşu taşıdı.
+Zeynep kuşu taşımadı.
+Zeynep kuşlar taşıdı.
+Zeynep kuşu taşıdı mı?
+Zeynep kuşu sakladı.
+Zeynep kuşu saklamadı.
+Zeynep kuşlar sakladı.
+Zeynep kuşu sakladı mı?
+Zeynep kuşu boyadı.
+Zeynep kuşu boyamadı.
+Zeynep kuşlar boyadı.
+Zeynep kuşu boyadı mı?
+Zeynep kuşu açtı.
+Zeynep kuşu açmadı.
+Zeynep kuşlar açtı.
+Zeynep kuşu açtı mı?
+Öğretmen kuşu aldı.
+Öğretmen kuşu almadı.
+Öğretmen kuşa baktı.
+Öğretmen kuşta durdu.
+Öğretmen kuştan geldi.
+Öğretmen kuşlar aldı.
+Öğretmen kuşu aldı mı?
+Öğretmen kuşu gördü.
+Öğretmen kuşu görmedi.
+Öğretmen kuşlar gördü.
+Öğretmen kuşu gördü mü?
+Öğretmen kuşu buldu.
+Öğretmen kuşu bulmadı.
+Öğretmen kuşlar buldu.
+Öğretmen kuşu buldu mu?
+Öğretmen kuşu sattı.
+Öğretmen kuşu satmadı.
+Öğretmen kuşlar sattı.
+Öğretmen kuşu sattı mı?
+Öğretmen kuşu yıkadı.
+Öğretmen kuşu yıkamadı.
+Öğretmen kuşlar yıkadı.
+Öğretmen kuşu yıkadı mı?
+Öğretmen kuşu okudu.
+Öğretmen kuşu okumadı.
+Öğretmen kuşlar okudu.
+Öğretmen kuşu okudu mu?
+Öğretmen kuşu taşıdı.
+Öğretmen kuşu taşımadı.
+Öğretmen kuşlar taşıdı.
+Öğretmen kuşu taşıdı mı?
+Öğretmen kuşu sakladı.
+Öğretmen kuşu saklamadı.
+Öğretmen kuşlar sakladı.
+Öğretmen kuşu sakladı mı?
+Öğretmen kuşu boyadı.
+Öğretmen kuşu boyamadı.
+Öğretmen kuşlar boyadı.
+Öğretmen kuşu boyadı mı?
+Öğretmen kuşu açtı.
+Öğretmen kuşu açmadı.
+Öğretmen kuşlar açtı.
+Öğretmen kuşu açtı mı?
+Çocuk kuşu aldı.
+Çocuk kuşu almadı.
+Çocuk kuşa baktı.
+Çocuk kuşta durdu.
+Çocuk kuştan geldi.
+Çocuk kuşlar aldı.
+Çocuk kuşu aldı mı?
+Çocuk kuşu gördü.
+Çocuk kuşu görmedi.
+Çocuk kuşlar gördü.
+Çocuk kuşu gördü mü?
+Çocuk kuşu buldu.
+Çocuk kuşu bulmadı.
+Çocuk kuşlar buldu.
+Çocuk kuşu buldu mu?
+Çocuk kuşu sattı.
+Çocuk kuşu satmadı.
+Çocuk kuşlar sattı.
+Çocuk kuşu sattı mı?
+Çocuk kuşu yıkadı.
+Çocuk kuşu yıkamadı.
+Çocuk kuşlar yıkadı.
+Çocuk kuşu yıkadı mı?
+Çocuk kuşu okudu.
+Çocuk kuşu okumadı.
+Çocuk kuşlar okudu.
+Çocuk kuşu okudu mu?
+Çocuk kuşu taşıdı.
+Çocuk kuşu taşımadı.
+Çocuk kuşlar taşıdı.
+Çocuk kuşu taşıdı mı?
+Çocuk kuşu sakladı.
+Çocuk kuşu saklamadı.
+Çocuk kuşlar sakladı.
+Çocuk kuşu sakladı mı?
+Çocuk kuşu boyadı.
+Çocuk kuşu boyamadı.
+Çocuk kuşlar boyadı.
+Çocuk kuşu boyadı mı?
+Çocuk kuşu açtı.
+Çocuk kuşu açmadı.
+Çocuk kuşlar açtı.
+Çocuk kuşu açtı mı?
+Kedi kuşu aldı.
+Kedi kuşu almadı.
+Kedi kuşa baktı.
+Kedi kuşta durdu.
+Kedi kuştan geldi.
+Kedi kuşlar aldı.
+Kedi kuşu aldı mı?
+Kedi kuşu gördü.
+Kedi kuşu görmedi.
+Kedi kuşlar gördü.
+Kedi kuşu gördü mü?
+Kedi kuşu buldu.
+Kedi kuşu bulmadı.
+Kedi kuşlar buldu.
+Kedi kuşu buldu mu?
+Kedi kuşu sattı.
+Kedi kuşu satmadı.
+Kedi kuşlar sattı.
+Kedi kuşu sattı mı?
+Kedi kuşu yıkadı.
+Kedi kuşu yıkamadı.
+Kedi kuşlar yıkadı.
+Kedi kuşu yıkadı mı?
+Kedi kuşu okudu.
+Kedi kuşu okumadı.
+Kedi kuşlar okudu.
+Kedi kuşu okudu mu?
+Kedi kuşu taşıdı.
+Kedi kuşu taşımadı.
+Kedi kuşlar taşıdı.
+Kedi kuşu taşıdı mı?
+Kedi kuşu sakladı.
+Kedi kuşu saklamadı.
+Kedi kuşlar sakladı.
+Kedi kuşu sakladı mı?
+Kedi kuşu boyadı.
+Kedi kuşu boyamadı.
+Kedi kuşlar boyadı.
+Kedi kuşu boyadı mı?
+Kedi kuşu açtı.
+Kedi kuşu açmadı.
+Kedi kuşlar açtı.
+Kedi kuşu açtı mı?
+Öğrenci kuşu aldı.
+Öğrenci kuşu almadı.
+Öğrenci kuşa baktı.
+Öğrenci kuşta durdu.
+Öğrenci kuştan geldi.
+Öğrenci kuşlar aldı.
+Öğrenci kuşu aldı mı?
+Öğrenci kuşu gördü.
+Öğrenci kuşu görmedi.
+Öğrenci kuşlar gördü.
+Öğrenci kuşu gördü mü?
+Öğrenci kuşu buldu.
+Öğrenci kuşu bulmadı.
+Öğrenci kuşlar buldu.
+Öğrenci kuşu buldu mu?
+Öğrenci kuşu sattı.
+Öğrenci kuşu satmadı.
+Öğrenci kuşlar sattı.
+Öğrenci kuşu sattı mı?
+Öğrenci kuşu yıkadı.
+Öğrenci kuşu yıkamadı.
+Öğrenci kuşlar yıkadı.
+Öğrenci kuşu yıkadı mı?
+Öğrenci kuşu okudu.
+Öğrenci kuşu okumadı.
+Öğrenci kuşlar okudu.
+Öğrenci kuşu okudu mu?
+Öğrenci kuşu taşıdı.
+Öğrenci kuşu taşımadı.
+Öğrenci kuşlar taşıdı.
+Öğrenci kuşu taşıdı mı?
+Öğrenci kuşu sakladı.
+Öğrenci kuşu saklamadı.
+Öğrenci kuşlar sakladı.
+Öğrenci kuşu sakladı mı?
+Öğrenci kuşu boyadı.
+Öğrenci kuşu boyamadı.
+Öğrenci kuşlar boyadı.
+Öğrenci kuşu boyadı mı?
+Öğrenci kuşu açtı.
+Öğrenci kuşu açmadı.
+Öğrenci kuşlar açtı.
+Öğrenci kuşu açtı mı?
+Adam kuşu aldı.
+Adam kuşu almadı.
+Adam kuşa baktı.
+Adam kuşta durdu.
+Adam kuştan geldi.
+Adam kuşlar aldı.
+Adam kuşu aldı mı?
+Adam kuşu gördü.
+Adam kuşu görmedi.
+Adam kuşlar gördü.
+Adam kuşu gördü mü?
+Adam kuşu buldu.
+Adam kuşu bulmadı.
+Adam kuşlar buldu.
+Adam kuşu buldu mu?
+Adam kuşu sattı.
+Adam kuşu satmadı.
+Adam kuşlar sattı.
+Adam kuşu sattı mı?
+Adam kuşu yıkadı.
+Adam kuşu yıkamadı.
+Adam kuşlar yıkadı.
+Adam kuşu yıkadı mı?
+Adam kuşu okudu.
+Adam kuşu okumadı.
+Adam kuşlar okudu.
+Adam kuşu okudu mu?
+Adam kuşu taşıdı.
+Adam kuşu taşımadı.
+Adam kuşlar taşıdı.
+Adam kuşu taşıdı mı?
+Adam kuşu sakladı.
+Adam kuşu saklamadı.
+Adam kuşlar sakladı.
+Adam kuşu sakladı mı?
+Adam kuşu boyadı.
+Adam kuşu boyamadı.
+Adam kuşlar boyadı.
+Adam kuşu boyadı mı?
+Adam kuşu açtı.
+Adam kuşu açmadı.
+Adam kuşlar açtı.
+Adam kuşu açtı mı?
+Kadın kuşu aldı.
+Kadın kuşu almadı.
+Kadın kuşa baktı.
+Kadın kuşta durdu.
+Kadın kuştan geldi.
+Kadın kuşlar aldı.
+Kadın kuşu aldı mı?
+Kadın kuşu gördü.
+Kadın kuşu görmedi.
+Kadın kuşlar gördü.
+Kadın kuşu gördü mü?
+Kadın kuşu buldu.
+Kadın kuşu bulmadı.
+Kadın kuşlar buldu.
+Kadın kuşu buldu mu?
+Kadın kuşu sattı.
+Kadın kuşu satmadı.
+Kadın kuşlar sattı.
+Kadın kuşu sattı mı?
+Kadın kuşu yıkadı.
+Kadın kuşu yıkamadı.
+Kadın kuşlar yıkadı.
+Kadın kuşu yıkadı mı?
+Kadın kuşu okudu.
+Kadın kuşu okumadı.
+Kadın kuşlar okudu.
+Kadın kuşu okudu mu?
+Kadın kuşu taşıdı.
+Kadın kuşu taşımadı.
+Kadın kuşlar taşıdı.
+Kadın kuşu taşıdı mı?
+Kadın kuşu sakladı.
+Kadın kuşu saklamadı.
+Kadın kuşlar sakladı.
+Kadın kuşu sakladı mı?
+Kadın kuşu boyadı.
+Kadın kuşu boyamadı.
+Kadın kuşlar boyadı.
+Kadın kuşu boyadı mı?
+Kadın kuşu açtı.
+Kadın kuşu açmadı.
+Kadın kuşlar açtı.
+Kadın kuşu açtı mı?
